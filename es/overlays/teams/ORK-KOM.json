@@ -8,17 +8,20 @@
   },
   "ploys": {
     "ORK-KOM-S-DD": {
-      "description": "Las armas a distancia de los agentes ORKOMANDO amigos tienen la regla de arma Castigadora."
+      "description": "Las armas a distancia de los agentes ORKOMANDO amigos tienen la regla de arma Castigadora.",
+      "ployName": "¡DAKKA! ¡DAKKA! ¡DAKKA!"
     },
     "ORK-KOM-S-SA": {
       "description": "Cada vez que un agente enemigo dispara a un agente ORKOMANDO amigo que tenga una orden de ocultarse, puedes guardar uno de tus dados de defensa como éxito normal sin tirarlo (además de la salvación por cobertura, si dispones de ella).",
       "ployName": "EZKONDIDOZ"
     },
     "ORK-KOM-S-SHHH": {
-      "description": "Cada agente ORKOMANDO amigo que no sea un blanco válido para los agentes enemigos, o que tenga una orden de ocultarse y se encuentre a más de 6\" de todo agente enemigo, puede realizar inmediatamente una acción libre de Correr. No puedes usar este ardid durante el primer punto de inflexión."
+      "description": "Cada agente ORKOMANDO amigo que no sea un blanco válido para los agentes enemigos, o que tenga una orden de ocultarse y se encuentre a más de 6\" de todo agente enemigo, puede realizar inmediatamente una acción libre de Correr. No puedes usar este ardid durante el primer punto de inflexión.",
+      "ployName": "¡SSSSHHHH!"
     },
     "ORK-KOM-S-WAAGH": {
-      "description": "Las armas de combate de los agentes ORKOMANDO amigos tienen la regla de arma Equilibrada."
+      "description": "Las armas de combate de los agentes ORKOMANDO amigos tienen la regla de arma Equilibrada.",
+      "ployName": "¡WAAAGH!"
     },
     "ORK-KOM-T-JAS": {
       "description": "Usa este ardid de tiroteo cuando un dado de ataque inflige Daño normal a un agente ORKOMANDO amigo (que no sea GARRAPATO BOMBA o GROT). Ignora ese daño infligido",
@@ -41,7 +44,12 @@
     "ORK-KOM-CHP": {
       "eqName": "REBANADORAZ",
       "description": "Los agentes ORKOMANDO amigos (salvo **GARRAPATO BOMBA** o **GROT**) tienen la siguiente arma de combate. Ten en cuenta que algunos agentes ya tienen esta arma pero con mejores atributos; en ese caso, usa la versión que sea mejor.",
-      "effects": "ADDWEP:Rebanadora|M|3|3+|4/5|"
+      "effects": "ADDWEP:Rebanadora|M|3|3+|4/5|",
+      "weapons": {
+        "ORK-KOM-CHP-CHOPPA": {
+          "wepName": "Rebanadora"
+        }
+      }
     },
     "ORK-KOM-CS": {
       "eqName": "CULATA PLEGABLE",
@@ -376,6 +384,10 @@
         "ORK-KOM-SQUIG-A-STP": {
           "description": " Durante la fase de tiroteo, al determinar la orden de este agente, no puedes elegir ocultarse.\n Este agente no puede realizar otras acciones que no sean Cargar, Combatir, Correr, Disparar o Reposicionarse, ni usar armas que no figuren en su tarjeta de datos.",
           "abilityName": "Eztúpido"
+        },
+        "ORK-KOM-SQUIG-A-BOOM": {
+          "abilityName": "¡Bum!",
+          "description": "Siempre que este agente quede incapacitado durante una batalla en la que no haya usado sus explozivoz, tira 1D6, o 2D6 si lo deseas.\nSi algún resultado es 4+, este agente realiza una acción Disparar gratuita con sus explozivoz antes de ser retirado de la zona de aniquilación."
         }
       }
     }

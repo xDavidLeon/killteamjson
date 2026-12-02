@@ -4,7 +4,7 @@
   "version": "November '26",
   "classified": true,
   "season": "BHETA-DECIMA",
-  "file": "https://assets.warhammer-community.com/eng_brood_brothers_online_rules-ztviivggwv-tdvilxxaue.pdf",
+  "file": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_brood_brothers-zwwvkzz8wq-qhbgw1izoi.pdf",
   "killteamName": "Brood Brothers",
   "description": "Brood Brothers are the humans of the Genestealer Cults, who have been implanted by Genestealers and have served as hosts for their Genestealer Hybrid offspring.  \n\nMany of these Brood Brothers may be members of the local civil or military authorities, continuing to carry out their normal duties in society. They remain hidden until the cult/clan is powerful enough to completely take control of the host society. They regard and often venerate the Genestealer Patriarch as a grandfather or deity. They are especially fanatic members of the clan, motivated by intense, instinctual bonds to their Genestealer and Hybrid relatives. ",
   "composition": "A BROOD BROTHER KillTeam is composed of:\n\n- 1 BROOD BROTHER Commander operative with one of the following options:\n  - Bolt pistol, chainsword and claw\n  - Drum-fed autogun, bayonet\n  - Laspistol, power weapon and claw\n- 9 BROOD BROTHER operatives selected from the following list:\n  - Agitator\n  - Gunner with Flamer and bayonet (1)\n  - Gunner with Grenade Launcher and bayonet (1)\n  - Gunner with Meltagun and bayonet (1)\n  - Gunner with Plasma gun and bayonet (1)\n  - Iconward\n  - Knife Fighter\n  - Medic\n  - Sapper\n  - Sniper (1)\n  - Trooper\n  - Veteran\n  - Vox-Operator\n- 3 Brood Brother operatives selected from the following list (3):\n  - 2 Psychic Familiar operatives (Still count as one selection)\n  - Magus (Count as two selections) (2)\n  - Patriarch (Count as three selections) (2)\n  - Primus (Count as two selections) (2)\n  - Trooper\n\nOther than Trooper operatives, your kill team can only include each option on this list once.  \n\n(1) You cannot select more than three of these operatives combined.  \n\n(2) Your Kill team can only include up to one BROODCOVEN operative. If one of these operatives is selected for deployment, your Commander operative loses the Leader keyword for the battle.  \n\n(3) Up to three times, instead of selecting one of these operatives, you can select one BROOD BROTHER ploy to cost you 0CP for the battle. Note that \"count as\" selections still apply; for example, if you select a Patriarch operative, you could not do this.",
@@ -35,7 +35,7 @@
       "ployType": "S",
       "seq": 1,
       "ployName": "Pervasive",
-      "description": "During friendly BROOD BROTHER operative's activation, you can ignore the first vertical distance of 2\" they move during one climb up."
+      "description": "During each friendly BROOD BROTHER operative's activation, you can ignore the first vertical distance of 2\" they move during one climb up."
     },
     {
       "ployId": "TYR-BBRO-S-UPR",
@@ -141,7 +141,7 @@
       "APL": 2,
       "SAVE": "5+",
       "WOUNDS": 8,
-      "keywords": "BROOD BROTHER, GENESTEALER CULT, BROODGUARD, LEADER, COMMANDER",
+      "keywords": "BROOD BROTHER, TYRANID, GENESTEALER CULT, BROODGUARD, LEADER, COMMANDER",
       "basesize": 25,
       "weapons": [
         {
@@ -293,7 +293,7 @@
           "abilityId": "TYR-BBRO-CMDR-A-COORD",
           "opTypeId": "TYR-BBRO-CMDR",
           "abilityName": "Coordinate",
-          "description": "STRATEGIC GAMBIT. Select one enemy operative to gain one of your Crossfire tokens."
+          "description": "STRATEGIC GAMBIT if this operative is in the killzone. Select one enemy operative to gain one of your Crossfire tokens."
         }
       ]
     },
@@ -306,7 +306,7 @@
       "APL": 2,
       "SAVE": "5+",
       "WOUNDS": 7,
-      "keywords": "BROOD BROTHER, GENESTEALER CULT, BROODGUARD, AGITATOR",
+      "keywords": "BROOD BROTHER, TYRANID, GENESTEALER CULT, BROODGUARD, AGITATOR",
       "basesize": 25,
       "weapons": [
         {
@@ -357,7 +357,7 @@
       "APL": 2,
       "SAVE": "5+",
       "WOUNDS": 7,
-      "keywords": "BROOD BROTHER, GENESTEALER CULT, BROODGUARD, GUNNER",
+      "keywords": "BROOD BROTHER, TYRANID, GENESTEALER CULT, BROODGUARD, GUNNER",
       "basesize": 25,
       "weapons": [
         {
@@ -541,7 +541,7 @@
       "APL": 2,
       "SAVE": "5+",
       "WOUNDS": 7,
-      "keywords": "BROOD BROTHER, GENESTEALER CULT, BROODGUARD, ICONWARD",
+      "keywords": "BROOD BROTHER, TYRANID, GENESTEALER CULT, BROODGUARD, ICONWARD",
       "basesize": 25,
       "weapons": [
         {
@@ -569,7 +569,7 @@
           "abilityId": "TYR-BBRO-IW-A-BMD",
           "opTypeId": "TYR-BBRO-IW",
           "abilityName": "Broodmind Devotion",
-          "description": "Once per turning point when a ready friendly BROOD BROTHER BROODGUARD operative is incapacitated while visible to and within 6\" of this operative, you can use this rule.\r If you do, before that operative is removed from the killzone, it can perform a 1AP action for free (excluding Fight and Explosives) and you can change its order to do so.\r It is then incapacitated as normal.   \r You cannot use this rule and the Medic! Rule (See MEDIC datacard) on the same operative at the same time."
+          "description": "Once per turning point, when a ready friendly BROOD BROTHER BROODGUARD operative is incapacitated while visible to and within 6\" of this operative, you can use this rule.\r If you do, before that operative is removed from the killzone, it can perform a 1AP action for free (excluding Fight, Explosives and Mind Control), and you can change its order to do so.\r It is then incapacitated as normal.   \r You cannot use this rule and the Medic! Rule (See MEDIC datacard) on the same operative at the same time."
         },
         {
           "abilityId": "TYR-BBRO-IW-A-CI",
@@ -588,7 +588,7 @@
       "APL": 2,
       "SAVE": "5+",
       "WOUNDS": 7,
-      "keywords": "BROOD BROTHER, GENESTEALER CULT, BROODGUARD, KNIFE FIGHTER",
+      "keywords": "BROOD BROTHER, TYRANID, GENESTEALER CULT, BROODGUARD, KNIFE FIGHTER",
       "basesize": 25,
       "weapons": [
         {
@@ -643,7 +643,7 @@
       "APL": 2,
       "SAVE": "5+",
       "WOUNDS": 7,
-      "keywords": "BROOD BROTHER, GENESTEALER CULT, BROODGUARD, MEDIC",
+      "keywords": "BROOD BROTHER, TYRANID, GENESTEALER CULT, BROODGUARD, MEDIC",
       "basesize": 25,
       "weapons": [
         {
@@ -748,7 +748,7 @@
       "APL": 2,
       "SAVE": "5+",
       "WOUNDS": 7,
-      "keywords": "BROOD BROTHER, GENESTEALER CULT, BROODGUARD, SAPPER",
+      "keywords": "BROOD BROTHER, TYRANID, GENESTEALER CULT, BROODGUARD, SAPPER",
       "basesize": 25,
       "weapons": [
         {
@@ -855,7 +855,7 @@
       "APL": 2,
       "SAVE": "5+",
       "WOUNDS": 7,
-      "keywords": "BROOD BROTHER, GENESTEALER CULT, BROODGUARD, SNIPER",
+      "keywords": "BROOD BROTHER, TYRANID, GENESTEALER CULT, BROODGUARD, SNIPER",
       "basesize": 25,
       "weapons": [
         {
@@ -952,7 +952,7 @@
       "APL": 2,
       "SAVE": "5+",
       "WOUNDS": 7,
-      "keywords": "BROOD BROTHER, GENESTEALER CULT, BROODGUARD, VETERAN",
+      "keywords": "BROOD BROTHER, TYRANID, GENESTEALER CULT, BROODGUARD, VETERAN",
       "basesize": 25,
       "weapons": [
         {
@@ -1038,7 +1038,7 @@
       "APL": 2,
       "SAVE": "5+",
       "WOUNDS": 7,
-      "keywords": "BROOD BROTHER, GENESTEALER CULT, BROODGUARD, VOX OPERATOR",
+      "keywords": "BROOD BROTHER, TYRANID, GENESTEALER CULT, BROODGUARD, VOX OPERATOR",
       "basesize": 25,
       "weapons": [
         {
@@ -1123,7 +1123,7 @@
       "APL": 2,
       "SAVE": "5+",
       "WOUNDS": 7,
-      "keywords": "BROOD BROTHER, GENESTEALER CULT, BROODGUARD, TROOPER",
+      "keywords": "BROOD BROTHER, TYRANID, GENESTEALER CULT, BROODGUARD, TROOPER",
       "basesize": 25,
       "weapons": [
         {
@@ -1183,7 +1183,7 @@
       "APL": 3,
       "SAVE": "4+",
       "WOUNDS": 9,
-      "keywords": "BROOD BROTHER, GENESTEALER CULT, BROODCOVEN, LEADER, PSYKER, MAGUS",
+      "keywords": "BROOD BROTHER, TYRANID, GENESTEALER CULT, BROODCOVEN, LEADER, PSYKER, MAGUS",
       "basesize": 32,
       "weapons": [
         {
@@ -1297,7 +1297,7 @@
           "description": null,
           "effects": [
             "*PSYCHIC*",
-            "Select one enemy operative that's a valid target for this operative. Until the end of that operative's next activation, subtract 1 from its APL stat."
+            "Select one enemy operative that's a valid target for this operative. Until the end of that operative's activation, subtract 1 from its APL stat."
           ],
           "conditions": [
             "This operative cannot perform this action while within control range of an enemy operative."
@@ -1314,7 +1314,7 @@
       "APL": 2,
       "SAVE": "5+",
       "WOUNDS": 3,
-      "keywords": "BROOD BROTHER, GENESTEALER CULT, PSYCHIC FAMILIAR",
+      "keywords": "BROOD BROTHER, TYRANID, GENESTEALER CULT, PSYCHIC FAMILIAR",
       "basesize": 25,
       "weapons": [
         {
@@ -1371,7 +1371,7 @@
       "APL": 4,
       "SAVE": "4+",
       "WOUNDS": 21,
-      "keywords": "BROOD BROTHER, GENESTEALER CULT, BROODCOVEN, LEADER, PSYKER, PATRIARCH",
+      "keywords": "BROOD BROTHER, TYRANID, GENESTEALER CULT, BROODCOVEN, LEADER, PSYKER, PATRIARCH",
       "basesize": 50,
       "weapons": [
         {
@@ -1461,7 +1461,7 @@
       "APL": 3,
       "SAVE": "4+",
       "WOUNDS": 9,
-      "keywords": "BROOD BROTHER, GENESTEALER CULT, BROODCOVEN, LEADER, PRIMUS",
+      "keywords": "BROOD BROTHER, TYRANID, GENESTEALER CULT, BROODCOVEN, LEADER, PRIMUS",
       "basesize": 32,
       "weapons": [
         {

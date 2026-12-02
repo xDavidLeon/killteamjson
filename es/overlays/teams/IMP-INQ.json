@@ -77,7 +77,7 @@
       "abilities": {
         "IMP-INQ-INQ24-INT-A-IT": {
           "abilityName": "Tomos Inquisitoriales",
-          "description": "GAMBITO ESTRATÉGICO si este agente está en la zona de aniquilación. Elige una de las siguientes reglas de TOMO INQUISITORIAL para que la tenga este agente,\r y otra para que la tenga un agente CRÁNEO-TOMO AGENTE INQUISITORIAL amigo (no pueden ser la misma, e ignora la regla que no hayas elegido para cada agente):\r \r - **Denuncia:** Siempre que un agente AGENTE INQUISITORIAL amigo dispare, combata o contraataque contra un agente enemigo a 2\" o menos de agentes amigos con esta regla, suma 1 al atributo Ataques de las armas de ese agente amigo.\r - **Santificación:** Siempre que un agente enemigo dispare, combata o contraataque contra un agente AGENTE INQUISITORIAL amigo a 2\" o menos de agentes amigos con esta regla, resta 1 al atributo Ataques de las armas de ese agente enemigo (hasta un mínimo de 2).\r "
+          "description": "GAMBITO ESTRATÉGICO si este agente está en la zona de aniquilación y/o cuando este agente se active. Elige una de las siguientes reglas de TOMO INQUISITORIAL para que la tenga este agente,\r y otra para que la tenga un agente CRÁNEO-TOMO AGENTE INQUISITORIAL amigo (no pueden ser la misma, e ignora la regla que no hayas elegido para cada agente):\r \r - **Denuncia:** Siempre que un agente AGENTE INQUISITORIAL amigo dispare, combata o contraataque contra un agente enemigo a 2\" o menos de agentes amigos con esta regla, suma 1 al atributo Ataques de las armas de ese agente amigo.\r - **Santificación:** Siempre que un agente enemigo dispare, combata o contraataque contra un agente AGENTE INQUISITORIAL amigo a 2\" o menos de agentes amigos con esta regla, resta 1 al atributo Ataques de las armas de ese agente enemigo (hasta un mínimo de 2).\r "
         }
       }
     },
@@ -120,7 +120,7 @@
         },
         "IMP-INQ-INQ24-AS-A-SC": {
           "abilityName": "Escribano",
-          "description": "Cada vez posterior que tu oponente use cada ardid durante la batalla (excepto Repetición de Mando), ganas 1PM (hasta un máximo de 2PM por punto de inflexión)."
+          "description": "Cada vez posterior que tu oponente use cada ardid durante la batalla (excepto Repetición de Mando), si este agente está en la zona de aniquilación, ganas 1PM (hasta un máximo de 2PM por punto de inflexión)."
         }
       }
     },
@@ -249,7 +249,7 @@
         "IMP-INQ-INQ24-HEX-CHA": {
           "name": "Escarmentar",
           "effects": [
-            "Elige un agente enemigo que sea un objetivo válido para este agente y esté a 6\" o menos de él; a continuación, elige una regla adicional (incluida una acción única) que ese agente enemigo tenga en su hoja de datos (excepto una regla de armas).",
+            "Elige un agente enemigo que sea un objetivo válido para este agente y esté a 6\" o menos de él; a continuación, elige una regla adicional (incluida una acción única) que ese agente enemigo tenga en su hoja de datos (excepto una regla de armas o una regla que indique que se ignora para la operación de exterminio/eliminación).",
             "Hasta el final de la siguiente activación de ese agente enemigo, se considera que no tiene esa regla adicional."
           ],
           "conditions": [

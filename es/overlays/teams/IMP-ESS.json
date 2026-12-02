@@ -271,7 +271,7 @@
             "Realiza dos acciones libres de Disparar con este agente (esto tiene preferencia sobre las restricciones de acciones). Debes seleccionar su pistola láser reliquia para una acción y su escopeta de artífice (corto alcance) para la otra (en cualquier orden)."
           ],
           "conditions": [
-            "Este agente no puede realizar esta acción mientras tenga una orden de Ocultarse, ni durante una activación en la que haya realizado la acción Disparar (ni viceversa)."
+            "Este agente no puede realizar esta acción mientras tenga una orden de Ocultarse, ni mientras esté dentro de la zona de control de un agente enemigo, ni durante una activación en la que haya realizado la acción Disparar (ni viceversa)."
           ]
         }
       }

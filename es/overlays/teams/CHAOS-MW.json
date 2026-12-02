@@ -195,7 +195,7 @@
             "Inflige 2D3 daños a cada otro agente visible para este agente y a 2\" o menos de él en el orden que elijas (tira por separado para cada uno)."
           ],
           "conditions": [
-            "Este agente no puede realizar esta acción mientras tenga una orden de ocultarse, ni durante la misma activación en la que realizara la acción Rebanar desde lo alto (ver equipo de facción Filoaletas), la acción Cargar con garras (ver equipo de facción Armadura con garras) o dos acciones de Combatir (y viceversa)."
+            "A efectos de las restricciones de acciones y de la regla de facción Astartes, esta acción se considera una acción Combatir. Este agente no puede realizar esta acción mientras tenga una orden de ocultarse, ni durante la misma activación en la que realizara la acción Rebanar desde lo alto (ver equipo de facción Filoaletas), la acción Cargar con garras (ver equipo de facción Armadura con garras) o dos acciones de Combatir (y viceversa)."
           ],
           "name": "GOLPE CERCENADOR"
         }
@@ -310,6 +310,9 @@
               "profileName": "Sobrecarga"
             }
           }
+        },
+        "CHAOS-MW-SKY-F": {
+          "wepName": "Puños"
         }
       }
     },
@@ -322,7 +325,7 @@
       },
       "abilities": {
         "CHAOS-MW-WT-STV": {
-          "description": " Al desplegar a este agente antes de la batalla, en lugar de ello puedes desplegarlo en la disformidad: sitúalo a un lado en lugar de en la zona de aniquilación. En la primera fase de tiroteo, cuando se active a este agente, coloca uno de tus marcadores de Disformidad completamente dentro de tu territorio, y a continuación este agente queda usado.\n\nEn la segunda fase de tiroteo, cuando actives a este agente, despliégalo con una orden de tu elección en una ubicación en la que pueda colocarse, o bien completamente dentro de tu zona de descenso, o completamente dentro de tu territorio disputando tu marcador de Disformidad. Continúa con su activación de manera normal, pero durante esa activación no puede gastar más de 2AP en ella y no puede usar más de 4\" de distancia de movimiento.\n\nCuando este agente se encuentre en la disformidad, no puede ser el agente ALA ASESINA amigo apostado de cara al ardid de tiroteo Narcisismo malicioso.",
+          "description": " Al desplegar a este agente antes de la batalla, en lugar de ello puedes desplegarlo en la disformidad: sitúalo a un lado en lugar de en la zona de aniquilación. En la primera fase de tiroteo, cuando se active a este agente, coloca uno de tus marcadores de Disformidad completamente dentro de tu territorio, y a continuación este agente queda usado.\n\nEn la segunda fase de tiroteo, cuando actives a este agente, despliégalo con una orden de tu elección en una ubicación en la que pueda colocarse, o bien completamente dentro de tu zona de descenso, o completamente dentro de tu territorio disputando tu marcador de Disformidad. Continúa con su activación de manera normal, pero durante esa activación no puede gastar más de 2PA en ella y no puede usar más de 4\" de distancia de movimiento. Hasta el paso de Preparación de la siguiente fase de estrategia, este agente está ofuscado para los agentes que estén a más de 3\" de él.\n\nCuando este agente se encuentre en la disformidad, no puede ser el agente ALA ASESINA amigo apostado de cara al ardid de tiroteo Narcisismo malicioso.",
           "abilityName": "Rajar el velo:"
         }
       }

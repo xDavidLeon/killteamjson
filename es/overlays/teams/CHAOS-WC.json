@@ -17,7 +17,7 @@
     },
     "CHAOS-WC-S-FIIMW": {
       "ployName": "El propio destino es mi arma",
-      "description": "Tira 2D6 y resérvalos (ponlos a un lado).\r En la siguiente fase de tiroteo, siempre que un agente dispare, combata o contraataque, después de que tú o tu oponente tiréis los dados de ataque, pero antes de las repeticiones,\r puedes usar uno de tus dados reservados para sustituir uno de los D6 tirados en esa secuencia (tuyos o de tu oponente);\r ese dado de sustitución no puede repetirse ni guardarse como éxito o éxito crítico si no lo es, y se descarta al final de esa secuencia.\r Después, si el resultado combinado de ambos dados reservados era menor que 9, descarta el otro dado.\r No puedes usar más de un dado reservado por secuencia. Descarta los dados reservados que queden al final del punto de inflexión."
+      "description": "Tira 2D6 y resérvalos (ponlos a un lado).\r En la siguiente fase de tiroteo, siempre que un agente dispare, combata o contraataque, después de que tú o tu oponente tiréis los dados de ataque, pero antes de las repeticiones,\r puedes usar uno de tus dados reservados para sustituir uno de los D6 tirados en esa secuencia (tuyos o de tu oponente);\r ese dado de sustitución no puede cambiarse, repetirse ni guardarse como éxito o éxito crítico si no lo es, y se descarta al final de esa secuencia.\r Después, si el resultado combinado de ambos dados reservados era menor que 9, descarta el otro dado.\r No puedes usar más de un dado reservado por secuencia. Descarta los dados reservados que queden al final del punto de inflexión."
     },
     "CHAOS-WC-S-SH": {
       "ployName": "Manada salvaje",
@@ -29,7 +29,7 @@
     },
     "CHAOS-WC-T-CP": {
       "ployName": "Plan caprichoso",
-      "description": "Usa este ardid de tiroteo al final de la activación de un agente AQUELARRE DISFORME HECHICERO amigo.\r Ese agente amigo puede realizar inmediatamente una acción gratuita de Correr (incluso si ha realizado una acción que le impida realizar la acción Correr), o en su lugar puedes cambiar su orden."
+      "description": "Usa este ardid de tiroteo al final de la activación de un agente AQUELARRE DISFORME HECHICERO amigo.\r Ese agente amigo puede realizar inmediatamente una acción gratuita de Correr (incluso si ha realizado una acción que le impida realizar la acción Correr), y/o en su lugar puedes cambiar su orden."
     },
     "CHAOS-WC-T-MH": {
       "ployName": "Manada mutante",
