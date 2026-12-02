@@ -100,7 +100,8 @@
           "abilityName": "Astucia"
         },
         "AEL-HOTA-KAS-A-RIF": {
-          "description": "Siempre que un agente **MANO DEL ARCONTE** amigo dispara con un rifle cristalino durante una activación en la que no haya realizado una acción de **Cargar**, **Retroceder** o **Reposicionarse**, \n esa arma tiene la regla de armas Certera 1. Ten en cuenta que el agente no se ve impedido de realizar esas acciones después de disparar."
+          "description": "Siempre que un agente **MANO DEL ARCONTE** amigo dispara con un rifle cristalino durante una activación en la que no haya realizado una acción de **Cargar**, **Retroceder** o **Reposicionarse**, \n esa arma tiene la regla de armas Certera 1. Ten en cuenta que el agente no se ve impedido de realizar esas acciones después de disparar.",
+          "abilityName": "Fusileros"
         },
         "AEL-HOTA-KAS-A-TV": {
           "description": "Una vez durante cada activación de este operativo, si no tiene ninguna de tus fichas de Dolor cuando realice una acción de Combatir o Disparar, puede ganar una de tus fichas de Dolor cuando selecciones un objetivo válido o un agente enemigo contra el cual combatir.",
@@ -120,7 +121,8 @@
       },
       "abilities": {
         "AEL-HOTA-KAG-A-RIF": {
-          "description": "Siempre que un agente **MANO DEL ARCONTE** amigo dispara con un rifle cristalino durante una activación en la que no haya realizado una acción de **Cargar**, **Retroceder** o **Reposicionarse**, \n esa arma tiene la regla de armas Certera 1. Ten en cuenta que el agente no se ve impedido de realizar esas acciones después de disparar."
+          "description": "Siempre que un agente **MANO DEL ARCONTE** amigo dispara con un rifle cristalino durante una activación en la que no haya realizado una acción de **Cargar**, **Retroceder** o **Reposicionarse**, \n esa arma tiene la regla de armas Certera 1. Ten en cuenta que el agente no se ve impedido de realizar esas acciones después de disparar.",
+          "abilityName": "Fusileros"
         },
         "AEL-HOTA-KAG-A-SC": {
           "description": " Una vez por punto de inflexión que otro agente MANO DEL ARCONTE amigo obtenga una de tus fichas de Dolor, un ESPÍA MANO DEL ARCONTE amigo que no tenga una de tus fichas de Dolor puede también obtener una.",
@@ -188,7 +190,8 @@
           "abilityName": "Drogas de combate"
         },
         "AEL-HOTA-KELX-A-RIF": {
-          "description": "Siempre que un agente **MANO DEL ARCONTE** amigo dispara con un rifle cristalino durante una activación en la que no haya realizado una acción de **Cargar**, **Retroceder** o **Reposicionarse**, \n esa arma tiene la regla de armas Certera 1. Ten en cuenta que el agente no se ve impedido de realizar esas acciones después de disparar."
+          "description": "Siempre que un agente **MANO DEL ARCONTE** amigo dispara con un rifle cristalino durante una activación en la que no haya realizado una acción de **Cargar**, **Retroceder** o **Reposicionarse**, \n esa arma tiene la regla de armas Certera 1. Ten en cuenta que el agente no se ve impedido de realizar esas acciones después de disparar.",
+          "abilityName": "Fusileros"
         }
       },
       "actions": {
@@ -227,6 +230,9 @@
         },
         "AEL-HOTA-KGNR-AOB": {
           "wepName": "Cuchillas por doquier"
+        },
+        "AEL-HOTA-KGNR-BL": {
+          "wepName": "Bláster"
         }
       }
     },
