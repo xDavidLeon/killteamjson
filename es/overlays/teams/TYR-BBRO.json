@@ -17,7 +17,7 @@
     },
     "TYR-BBRO-S-PER": {
       "ployName": "Omnipresentes",
-      "description": "Durante la activación de un agente HERMANO DE PROLE amigo, puedes ignorar la primera distancia vertical de 2\" que mueva durante una escalada."
+      "description": "Durante la activación de cada agente HERMANO DE PROLE amigo, puedes ignorar la primera distancia vertical de 2\" que mueva durante una escalada."
     },
     "TYR-BBRO-S-UPR": {
       "ployName": "Alzamiento",
@@ -95,7 +95,7 @@
       "abilities": {
         "TYR-BBRO-CMDR-A-COORD": {
           "abilityName": "Coordinar",
-          "description": "GAMBITO ESTRATÉGICO. Elige un agente enemigo para que gane una de tus fichas de Fuego Cruzado."
+          "description": "GAMBITO ESTRATÉGICO si este agente está en la zona de aniquilación. Elige un agente enemigo para que gane una de tus fichas de Fuego Cruzado."
         }
       }
     },
@@ -163,7 +163,7 @@
       "abilities": {
         "TYR-BBRO-IW-A-BMD": {
           "abilityName": "Devoción a la Mente de Prole",
-          "description": "Una vez por punto de inflexión, cuando un agente GUARDIA DE PROLE HERMANO DE PROLE amigo preparado quede incapacitado mientras es visible para este agente y está a 6\" o menos de él, puedes usar esta regla.\r Si lo haces, antes de que ese agente sea retirado de la zona de aniquilación, puede realizar una acción de 1PA gratis (salvo Combatir y Explosivos) y puedes cambiar su orden para ello.\r Después queda incapacitado de forma normal.   \r No puedes usar esta regla y la regla ¡Médico! (consulta la hoja de datos de MÉDICO) sobre el mismo agente al mismo tiempo."
+          "description": "Una vez por punto de inflexión, cuando un agente GUARDIA DE PROLE HERMANO DE PROLE amigo preparado quede incapacitado mientras es visible para este agente y está a 6\" o menos de él, puedes usar esta regla.\r Si lo haces, antes de que ese agente sea retirado de la zona de aniquilación, puede realizar una acción de 1PA gratis (salvo Combatir, Explosivos y Control Mental), y puedes cambiar su orden para ello.\r Después queda incapacitado de forma normal.   \r No puedes usar esta regla y la regla ¡Médico! (consulta la hoja de datos de MÉDICO) sobre el mismo agente al mismo tiempo."
         },
         "TYR-BBRO-IW-A-CI": {
           "abilityName": "Icono del Culto",
@@ -392,7 +392,7 @@
           "name": "Sobrecarga Telepática",
           "effects": [
             "*PSÍQUICA*",
-            "Elige un agente enemigo que sea un objetivo válido para este agente. Hasta el final de la siguiente activación de ese agente, resta 1 a su atributo LPA."
+            "Elige un agente enemigo que sea un objetivo válido para este agente. Hasta el final de la activación de ese agente, resta 1 a su atributo LPA."
           ],
           "conditions": [
             "Este agente no puede realizar esta acción mientras esté dentro de la zona de control de un agente enemigo."

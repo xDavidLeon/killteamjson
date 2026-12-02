@@ -102,7 +102,7 @@
         },
         "VOT-HKY-THEYN-A-VETA": {
           "abilityName": "Aventurero veterano",
-          "description": "En el paso de Preparación de cada fase de estrategia después de la primera, si este agente no está dentro de la zona de control de agentes enemigos, ganas 1 punto de Ingenio."
+          "description": "En el paso de Preparación de cada fase de estrategia después de la primera, si este agente está en la zona de aniquilación y no está dentro de la zona de control de agentes enemigos, ganas 1 punto de Ingenio."
         }
       }
     },

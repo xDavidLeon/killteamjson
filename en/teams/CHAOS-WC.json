@@ -4,7 +4,7 @@
   "version": "November '26",
   "classified": false,
   "season": "Octarius",
-  "file": "https://assets.warhammer-community.com/eng_29-04_kt_teamrules_warpcoven-dlvflmyfdc-tqfq81iy7v.pdf",
+  "file": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_warpcoven-i14kodeunw-u2jzvy7oef.pdf",
   "killteamName": "Warpcoven",
   "description": "Many are the dark and terrible secrets of the galaxy, and the Thousand Sons seek to learn them all. Gathering\nrelentless Rubricae and degenerate mutants, Warpcoven kill teams employ sorcery and savagery alike as they sweep\naside those who stand in their way.",
   "composition": "A WARP COVEN KillTeam is composed of 5 WARPCOVEN operatives selected from the following list:\n\n- SORCERER OF DESTIN *(1)*\n- SORCERER OF TEMPYRION *(1)*\n- SORCERER OF WARPFIRE *(1)*\n- RUBRIC MARINE GUNNER with one of the following options:\n  - Warpflamer; fists\n  - Soulreaper cannon *(2)*; fists\n- RUBRIC MARINE ICON BEARER\n- RUBRIC MARINE WARRIOR\n- TZAANGOR CHAMPION *(3)* with one of the following options:\n  - Greataxe\n  - Greatblade\n- TZAANGOR HORN BEARER *(3)*\n- TZAANGOR ICON BEARER *(3)*\n- TZAANGOR WARRIOR *(3)* with one of the following options:\n- Tzaangor blades\n  - Tzaangor blade & shield\n  - Autopistol; chainsword\n\n**(1):** With force stave, PSYCHIC weapons on their datacard and one of the following options:\n- Inferno bolt pistol\n- Prosperine khopesh\n- Warpflame pistol\n\n**(2):** Your kill team can only include up to one warpflame pistol and up to one soulreaper cannon.  \n\n**(3):** These operatives count as half a selection each.  \n\nYou must select at least one friendly SORCERER operative.\n\nOther than WARRIOR and GUNNER operatives, your kill team can only include each operative on this list once.",
@@ -35,7 +35,7 @@
       "ployType": "S",
       "seq": 1,
       "ployName": "Fate Itself Is My Weapon",
-      "description": "Roll 2D6 and reserve them (put them to one side).\r In the following Firefight phase, whenever an operative is shooting, fighting or retaliating, after you or your opponent roll their attack dice, but before re-rolls,\r you can use one of your reserved dice to replace one of the D6 rolled for that sequence (yours or your opponent's);\r that replacement die cannot be re-rolled or retained as a success or critical success if it is not, and is discarded at the end of that sequence.\r Then, if the combined result of both reserved dice was less than 9, discard the other die.\r You cannot use more than one reserved dice per sequence. Discard any remaining reserved dice at the end of the turning point."
+      "description": "Roll 2D6 and reserve them (put them to one side).\r In the following Firefight phase, whenever an operative is shooting, fighting or retaliating, after you or your opponent roll their attack dice, but before re-rolls,\r you can use one of your reserved dice to replace one of the D6 rolled for that sequence (yours or your opponent's);\r that replacement die cannot be changed or re-rolled or retained as a success or critical success if it is not, and is discarded at the end of that sequence.\r Then, if the combined result of both reserved dice was less than 9, discard the other die.\r You cannot use more than one reserved dice per sequence. Discard any remaining reserved dice at the end of the turning point."
     },
     {
       "ployId": "CHAOS-WC-S-SH",
@@ -59,7 +59,7 @@
       "ployType": "T",
       "seq": 1,
       "ployName": "Capricious Plan",
-      "description": "Use this firefight ploy at the end of a friendly WARPCOVEN SORCERER operative's activation.\r That friendly operative can immediately perform a free Dash action (even if it's performed an action that prevents it from performing the Dash action), or you can change its order instead."
+      "description": "Use this firefight ploy at the end of a friendly WARPCOVEN SORCERER operative's activation.\r That friendly operative can immediately perform a free Dash action (even if it's performed an action that prevents it from performing the Dash action), and/or you can change its order instead."
     },
     {
       "ployId": "CHAOS-WC-T-MH",
