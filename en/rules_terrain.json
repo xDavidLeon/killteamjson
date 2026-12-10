@@ -1163,6 +1163,137 @@
       "packs": [
         "Killzone: Hivesprawl"
       ]
+    },
+    {
+      "id": "ramshackle-wall",
+      "name": "Ramshackle Wall",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "A The upper level is Vantage and Ceiling terrain.\n\nB The door is Accessible and Heavy terrain. For the purposes of control range, ignore the door when determining visibility.\n\nC The gap in the wall on the lower level and all gaps in the upper level's floors are Blocking terrain.\n\nThe upper rampart is Light terrain.\n\nAll other parts of it are Heavy terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "wall",
+        "vantage"
+      ],
+      "references": [
+        "vantage",
+        "ceiling",
+        "accessible",
+        "heavy",
+        "light",
+        "blocking",
+        "control-range",
+        "visible"
+      ],
+      "packs": [
+        "Killzone: Octarius"
+      ]
+    },
+    {
+      "id": "ramshackle-barricade",
+      "name": "Ramshackle Barricade",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "This is Light terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "light"
+      ],
+      "references": [
+        "light"
+      ],
+      "packs": [
+        "Killzone: Octarius"
+      ]
+    },
+    {
+      "id": "scrap-pile",
+      "name": "Scrap Pile",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "This is Light terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "light"
+      ],
+      "references": [
+        "light"
+      ],
+      "packs": [
+        "Killzone: Octarius"
+      ]
+    },
+    {
+      "id": "oil-pump",
+      "name": "Oil Pump",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "A The upper level is Vantage and Ceiling terrain.\n\nB The pumpjack's horse head is Exposed terrain.\n\nC The small spigot is Insignificant and Exposed terrain.\n\nAll other parts of it are Heavy terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "vantage",
+        "heavy"
+      ],
+      "references": [
+        "vantage",
+        "ceiling",
+        "exposed",
+        "insignificant",
+        "heavy"
+      ],
+      "packs": [
+        "Killzone: Octarius"
+      ]
+    },
+    {
+      "id": "connecting-walkway",
+      "name": "Connecting Walkway",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "This is Vantage and Ceiling terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "vantage"
+      ],
+      "references": [
+        "vantage",
+        "ceiling"
+      ],
+      "packs": [
+        "Killzone: Octarius"
+      ]
+    },
+    {
+      "id": "pillars",
+      "name": "Pillars",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "This is Light, Vantage, and Ceiling terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "light",
+        "vantage"
+      ],
+      "references": [
+        "light",
+        "vantage",
+        "ceiling"
+      ],
+      "packs": [
+        "Killzone: Octarius"
+      ]
     }
   ]
 }

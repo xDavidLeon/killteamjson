@@ -228,6 +228,30 @@
     "rockcrete-barricade": {
       "text": "Es terreno Ligero. Los pies son terreno Expuesto e Insignificante.",
       "name": "Barricada de Rococemento"
+    },
+    "ramshackle-wall": {
+      "text": "A El nivel superior es terreno Aventajado y Techo.\n\nB La puerta es terreno Accesible y Pesado. A efectos de la zona de control, ignora la puerta al determinar la visibilidad.\n\nC El hueco del muro en el nivel inferior y todos los huecos en los suelos del nivel superior son terreno Bloqueado.\n\nLa almena superior es terreno Ligero.\n\nTodas las demás partes del mismo son terreno Pesado.",
+      "name": "Muro Destartalado"
+    },
+    "ramshackle-barricade": {
+      "text": "Es terreno Ligero.",
+      "name": "Barricada Destartalada"
+    },
+    "scrap-pile": {
+      "text": "Es terreno Ligero.",
+      "name": "Pila de Chatarra"
+    },
+    "oil-pump": {
+      "text": "A El nivel superior es terreno Aventajado y Techo.\n\nB La cabeza de caballo del balancín de bombeo es terreno Expuesto.\n\nC La pequeña espita es terreno Insignificante y Expuesto.\n\nTodas las demás partes del mismo son terreno Pesado.",
+      "name": "Bomba de Petróleo"
+    },
+    "connecting-walkway": {
+      "text": "Es terreno Aventajado y Techo.",
+      "name": "Pasarela de Conexión"
+    },
+    "pillars": {
+      "text": "Es terreno Ligero, Aventajado y Techo.",
+      "name": "Pilares"
     }
   }
 }
