@@ -145,6 +145,24 @@
       "packs": [
         "Mission Pack: Blood and Zeal"
       ]
+    },
+    {
+      "id": "ACTION-BUNKER-FIGHT",
+      "type": "universal",
+      "seq": 113,
+      "AP": 1,
+      "name": "Bunker Fight",
+      "description": null,
+      "effects": [
+        "Fight with the active operative.",
+        "In the Select Enemy Operative step, instead select an enemy operative as follows (for the duration of this action, the operatives are treated as being within each other's control range):\n- If the active operative is not garrisoning a bunker, is on the killzone floor and has the entrance of a bunker within its control range, select an enemy operative garrisoning that bunker.\n- If the active operative is garrisoning a bunker, select an enemy operative on the killzone floor that's within 2\" of that bunker's entrance."
+      ],
+      "conditions": [
+        "This action is treated as a Fight action. An operative cannot perform this action while within control range of an enemy operative. It cannot perform this action unless it's either garrisoning a bunker, or it's on the killzone floor and the entrance of a bunker is within its control range."
+      ],
+      "packs": [
+        "Killzone: Armageddon"
+      ]
     }
   ]
 }
