@@ -151,6 +151,10 @@ Approved Operations (Tac Ops and Crit Ops) for 2025. Root object contains:
   - `victoryPoints` - *string | string[]* - Victory point scoring conditions. May be a single string or an array of strings.
 - `actions` - *array* - Array of action objects associated with operations. Each action object follows the same structure as `universal_actions.json`.
 
+### `ops_2026.json`
+
+Approved Operations for 2026 (pack name `Approved Ops: 2026`). Same structure as `ops_2025.json`; IDs use `2026` (`OP-TAC-2026-*`, `OP-CRIT-2026-*`, `ACTION-TAC-2026-*`, `ACTION-CRIT-2026-*`). Its Spanish overlay (`es/overlays/packs/ops_2026.json`) also translates the pack's `actions`.
+
 ### `packs/packs_actions.json`
 
 Mission pack-specific actions. Root object contains an `actions` array. Each action object follows the same structure as `universal_actions.json`:
