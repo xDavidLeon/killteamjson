@@ -2,7 +2,7 @@
   "factionId": "NEC",
   "killteamId": "NEC-HIER",
   "version": "November '26",
-  "classified": true,
+  "classified": false,
   "season": "Gallowdark",
   "file": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_hierotek_circle-hvibgju874-tpilpli4bp.pdf",
   "killteamName": "Hierotek Circle",

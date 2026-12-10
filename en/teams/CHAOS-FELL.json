@@ -2,7 +2,7 @@
   "factionId": "CHAOS",
   "killteamId": "CHAOS-FELL",
   "version": "August '26",
-  "classified": true,
+  "classified": false,
   "season": "Gallowdark",
   "file": "https://assets.warhammer-community.com/eng_fellgor_ravagers_online_rules-98ktzb7tza-d8lud7bdhh.pdf",
   "killteamName": "Fellgor Ravagers",

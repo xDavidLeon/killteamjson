@@ -2,7 +2,7 @@
   "factionId": "IMP",
   "killteamId": "IMP-KAS",
   "version": "April '26",
-  "classified": true,
+  "classified": false,
   "season": "Gallowdark",
   "file": "https://assets.warhammer-community.com/eng_29-04_kt_teamrules_kasrkin-9s2gsy4iq7-hexyjwjqrx.pdf",
   "killteamName": "Kasrkin",
