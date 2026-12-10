@@ -3,15 +3,43 @@
   "ops": {
     "OP-CRIT-2026-01": {
       "title": "Asegurar",
-      "victoryPoints": "Al final de cada punto de inflexión tras el primero:\n - Si algún marcador de objetivo está asegurado por tu comando, obtienes 1PV.\n - Si hay más marcadores de objetivo asegurados por tu comando que por el comando de tu oponente, obtienes 1PV."
+      "victoryPoints": "Al final de cada punto de inflexión tras el primero:\n - Si algún marcador de objetivo está asegurado por tu comando, ganas 1PV.\n - Si hay más marcadores de objetivo asegurados por tu comando que por el comando de tu oponente, ganas 1PV."
     },
     "OP-CRIT-2026-02": {
       "title": "Saquear",
-      "victoryPoints": "Cada vez que un agente amigo realiza la acción de Saquear, obtienes 1PV, hasta un máximo de 2PV por punto de inflexión."
+      "victoryPoints": "Cada vez que un agente amigo realiza la acción Saquear, ganas 1PV (hasta un máximo de 2PV por punto de inflexión)."
     },
     "OP-CRIT-2026-03": {
       "title": "Transmisión",
-      "victoryPoints": "Al final de cada punto de inflexión tras el primero:\n - Si los agentes amigos controlan algún marcador de objetivo que esté transmitiendo, obtienes 1PV.\n - Si los agentes amigos controlan más marcadores de objetivo que estén transmitiendo que los agentes enemigos, obtienes 1PV.\nNo puedes obtener más de 2PV por esta operación por punto de inflexión."
+      "victoryPoints": "Al final de cada punto de inflexión tras el primero:\n - Si los agentes amigos controlan algún marcador de objetivo que esté transmitiendo, ganas 1PV.\n - Si los agentes amigos controlan más marcadores de objetivo que estén transmitiendo que los agentes enemigos, ganas 1PV."
+    },
+    "OP-CRIT-2026-04": {
+      "title": "Alinear espíritus de datos",
+      "additionalRules": "En el paso de Preparación de cada punto de inflexión tras el primero, cada marcador de objetivo controlado por agentes amigos queda alineado con tu comando durante este punto de inflexión.",
+      "victoryPoints": "Al final de cada punto de inflexión tras el primero, por cada marcador de objetivo alineado con tu comando, ganas 1PV.\nNo puedes ganar más de 2PV por esta operación en cada punto de inflexión."
+    },
+    "OP-CRIT-2026-05": {
+      "title": "Suelo sagrado",
+      "additionalRules": "Al final de cada punto de inflexión tras el primero, cada marcador de objetivo que controlen agentes amigos y que no esté consagrado queda consagrado por los agentes amigos.",
+      "victoryPoints": "Al final de cada punto de inflexión, tras consagrar marcadores de objetivo, ganas 1PV por cada marcador de objetivo que controlen agentes amigos y esté consagrado por agentes amigos.\nCada vez que un agente amigo realiza la acción Profanar, ganas 1PV."
+    },
+    "OP-CRIT-2026-06": {
+      "title": "Extracción de la llave",
+      "victoryPoints": "Al final de cada punto de inflexión tras el primero, si los agentes amigos controlan más marcadores de objetivo que los agentes enemigos, ganas 1PV.\nCada vez que un agente amigo realiza la acción Extraer llave, ganas 1PV.\nAl final de la batalla, si los agentes amigos disputan tu marcador de misión de Llave (o el marcador de objetivo de tu oponente si los agentes amigos no realizaron la acción Extraer llave), ganas 1PV; si lo controlan, ganas 2PV en su lugar."
+    },
+    "OP-CRIT-2026-07": {
+      "title": "Pulso de señal",
+      "victoryPoints": "Cada vez que un agente amigo realiza la acción Dirigir señal, si los agentes amigos controlan 2 marcadores de objetivo, ganas 1PV; si controlan 3 marcadores de objetivo, ganas 2PV en su lugar.\nAl final de cada punto de inflexión tras el primero, si los agentes amigos controlan algún marcador de objetivo activado, ganas 1PV."
+    },
+    "OP-CRIT-2026-08": {
+      "title": "Desbloquear arqueotecnología",
+      "additionalRules": "El marcador de objetivo de cada jugador empieza la batalla con la ficha de Desbloqueo de ese jugador.",
+      "victoryPoints": "Al final de cada punto de inflexión tras el primero, si los agentes amigos controlan más marcadores de objetivo que los agentes enemigos, ganas 1PV.\nLa primera vez durante la batalla que un agente amigo realiza la acción Introducir código, ganas 1PV si asignas tu ficha de Desbloqueo al marcador de objetivo central, o 2PV si la asignas al marcador de objetivo de tu oponente.\nAl final de la batalla, si los agentes amigos controlan un marcador de objetivo con tu ficha de Desbloqueo, ganas 2PV si es el marcador de objetivo central, o 3PV si es el marcador de objetivo de tu oponente."
+    },
+    "OP-CRIT-2026-09": {
+      "title": "Código de secuencia",
+      "additionalRules": "En el paso de Preparación de cada punto de inflexión tras el primero, empezando por el jugador que tenga la iniciativa, cada jugador asigna un número de Código a su marcador de objetivo y, después, el jugador con la iniciativa asigna uno al objetivo central. Cada número de Código debe estar entre 1 y 6, y un jugador no puede asignar un número de Código que ya se haya asignado en este punto de inflexión.\nAl final de cada punto de inflexión, retira cada número de Código de los marcadores de objetivo que controlen agentes amigos y apártalo en tu Secuencia de código. Después, retira los números de Código de los marcadores de objetivo (si los hay).",
+      "victoryPoints": "Al final de la batalla, elimina los números repetidos de tu Secuencia de código y ordénalos de menor a mayor.\nDespués ganas tantos PV como la escalera continua más larga de números que quede. Por ejemplo, si tu Secuencia de código está formada por los números 1, 6, 4, 5, 5, ganarías 3PV."
     },
     "OP-TAC-2026-INFILTRATION-01": {
       "title": "Sabotaje",
@@ -106,6 +134,53 @@
       "name": "Iniciar transmisión",
       "effects": [
         "Un marcador de objetivo que controle el agente activo está transmitiendo hasta el inicio del siguiente punto de inflexión."
+      ],
+      "conditions": [
+        "Un agente no puede realizar esta acción durante el primer punto de inflexión, o estando en la zona de control de un agente enemigo."
+      ]
+    },
+    "ACTION-CRIT-2026-CONVERT-DATA-SPIRIT": {
+      "name": "Convertir espíritu de datos",
+      "effects": [
+        "Un marcador de objetivo que controle el agente activo y que esté alineado con tu oponente deja de estar alineado.",
+        "Como alternativa, un marcador de objetivo que controle el agente activo y que no esté alineado queda alineado con tu comando durante ese punto de inflexión."
+      ],
+      "conditions": [
+        "Un agente no puede realizar esta acción durante el primer punto de inflexión, o estando en la zona de control de un agente enemigo."
+      ]
+    },
+    "ACTION-CRIT-2026-DESECRATE": {
+      "name": "Profanar",
+      "effects": [
+        "Un marcador de objetivo que controle el agente activo y que esté consagrado por agentes enemigos deja de estar consagrado."
+      ],
+      "conditions": [
+        "Un agente no puede realizar esta acción durante el primer punto de inflexión, si un agente enemigo disputa ese marcador, o estando en la zona de control de un agente enemigo."
+      ]
+    },
+    "ACTION-CRIT-2026-EXTRACT-KEY": {
+      "name": "Extraer llave",
+      "effects": [
+        "Si el agente activo controla el marcador de objetivo de tu oponente, pasa a transportar tu marcador de misión de Llave. Los agentes amigos pueden realizar la acción Recoger marcador sobre tu marcador de misión de Llave durante el resto de la batalla.",
+        "Mientras un agente transporte tu marcador de misión de Llave, no puede realizar la acción Correr ni ser retirado y volver a desplegarse a más de 6\" de distancia."
+      ],
+      "conditions": [
+        "Un agente no puede realizar esta acción durante el primer punto de inflexión, estando en la zona de control de un agente enemigo, o si un agente amigo ya ha realizado esta acción durante la batalla."
+      ]
+    },
+    "ACTION-CRIT-2026-DIRECT-SIGNAL": {
+      "name": "Dirigir señal",
+      "effects": [
+        "Un marcador de objetivo que controle el agente activo queda activado durante este punto de inflexión."
+      ],
+      "conditions": [
+        "Un agente no puede realizar esta acción durante el primer punto de inflexión, estando en la zona de control de un agente enemigo, si un agente amigo ha realizado esta acción durante este punto de inflexión, o si ese marcador de objetivo está activado."
+      ]
+    },
+    "ACTION-CRIT-2026-INPUT-CODE": {
+      "name": "Introducir código",
+      "effects": [
+        "Si el agente activo controla tu marcador de objetivo, retira de él tu ficha de Desbloqueo y asígnala al marcador de objetivo central o al marcador de objetivo de tu oponente."
       ],
       "conditions": [
         "Un agente no puede realizar esta acción durante el primer punto de inflexión, o estando en la zona de control de un agente enemigo."
