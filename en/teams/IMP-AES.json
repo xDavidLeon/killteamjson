@@ -2,7 +2,7 @@
   "factionId": "IMP",
   "killteamId": "IMP-AES",
   "version": "June '26",
-  "classified": true,
+  "classified": false,
   "season": "Gallowdark",
   "file": "https://assets.warhammer-community.com/eng_17-06_kill_team_team_rules_exaction_squad_online_rules-w6tqairoed-qhpndqu8fq.pdf",
   "killteamName": "Exaction Squad",

@@ -283,7 +283,9 @@
     {
       "id": "wall",
       "name": "Wall",
-      "aliases": ["Wall terrain"],
+      "aliases": [
+        "Wall terrain"
+      ],
       "category": "terrain_rule",
       "text": "Operatives cannot move over or through Wall terrain (this takes precedence over all other rules).\n\nVisibility cannot be determined over or through Wall terrain.\n\nOther than to areas of the killzone (centre of the killzone, drop zones, etc.), distances cannot be\nmeasured over or through Wall terrain; they must be measured around it using the shortest\npossible route.\n\nFor the purposes of cover and obscured, only the corners and ends of Wall terrain can intervene,\nunless the active operative has passed it.",
       "examples": [],
@@ -779,6 +781,387 @@
       ],
       "packs": [
         "Killzone: Tomb World"
+      ]
+    },
+    {
+      "id": "armageddon-large-ruin",
+      "name": "Large Ruin (Armageddon)",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "A The upper level of a large ruin terrain feature is Ceiling and Vantage terrain. For the purposes of intervening and targeting lines, treat this level as the same height as the upper level of a bunker terrain feature.\n\nB The door is Accessible and Heavy terrain. For the purposes of control range, ignore the door when determining visibility.\n\nC The open window above the fan is Barred terrain.\n\nBarred terrain: Visibility cannot be drawn through this terrain unless the operative or what they're trying to see is horizontally within 1\" of it.\n\nD The gaps in the fans and sealed windows are Blocking terrain.\n\nAll other parts of it are Heavy terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "ruin",
+        "vantage"
+      ],
+      "references": [
+        "ceiling",
+        "vantage",
+        "accessible",
+        "blocking",
+        "heavy",
+        "visible",
+        "intervening",
+        "control-range",
+        "bunker"
+      ],
+      "packs": [
+        "Killzone: Armageddon"
+      ]
+    },
+    {
+      "id": "armageddon-small-ruin",
+      "name": "Small Ruin (Armageddon)",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "This is Heavy terrain.\n\nA The gaps in the sealed windows are Blocking terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "ruin",
+        "heavy"
+      ],
+      "references": [
+        "heavy",
+        "blocking"
+      ],
+      "packs": [
+        "Killzone: Armageddon"
+      ]
+    },
+    {
+      "id": "light-debris",
+      "name": "Light Debris",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "This is Light terrain.\n\nA The gaps in the fan and barricades are Blocking terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "debris",
+        "light"
+      ],
+      "references": [
+        "light",
+        "blocking"
+      ],
+      "packs": [
+        "Killzone: Armageddon"
+      ]
+    },
+    {
+      "id": "heavy-wreck",
+      "name": "Heavy Wreck",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "This is Heavy terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "wreck",
+        "heavy"
+      ],
+      "references": [
+        "heavy"
+      ],
+      "packs": [
+        "Killzone: Armageddon"
+      ]
+    },
+    {
+      "id": "light-wreck",
+      "name": "Light Wreck",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "This is Light terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "wreck",
+        "light"
+      ],
+      "references": [
+        "light"
+      ],
+      "packs": [
+        "Killzone: Armageddon"
+      ]
+    },
+    {
+      "id": "bunker",
+      "name": "Bunker",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "A The upper level of a bunker terrain feature is Vantage terrain. For the purposes of intervening and targeting lines, treat this level as the same height as the upper level of the large ruin terrain feature.\n\nB The open areas of the windows are Blocking terrain. Visibility cannot be determined through this area, but can be to and from it (see Garrisoning a Bunker).\n\nC The reinforced rampart is Heavy terrain. The lowest part of it (D) is also Insignificant terrain. Whenever an operative's base is touching the inside of the reinforced rampart, it has the Searchlight rule. Note that bases larger than 32mm cannot be placed in this manner, but if such a base can be placed touching both D parts, that operative has the Searchlight rule if no other operatives do from that rampart.\n\nAll other parts of it are Heavy terrain.\n\nDuring the battle, operatives cannot enter a bunker except as a result of the Garrisoning a Bunker rule. Operatives with a round base larger than 50mm, or an oval base larger than 60x35mm, cannot enter a bunker at all.\n\nEquipment terrain features cannot be set up before or during the battle within 2\" of the bunker entrance (E) or window alcoves (F), and neither can markers that are set up during the Set Up Operatives step (e.g. Minefield markers, Trip Alarm markers, etc.).",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "bunker",
+        "vantage"
+      ],
+      "references": [
+        "vantage",
+        "blocking",
+        "heavy",
+        "insignificant",
+        "visible",
+        "intervening",
+        "searchlight",
+        "garrisoning-a-bunker",
+        "equipment-terrain-placement"
+      ],
+      "packs": [
+        "Killzone: Armageddon"
+      ]
+    },
+    {
+      "id": "searchlight",
+      "name": "Searchlight",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "Whenever an operative has the Searchlight rule, instead of determining visibility to or from that operative, you can do so to or from the searchlight (G). Additionally, it cannot be obscured, and other operatives cannot be obscured for it.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "bunker",
+        "visibility"
+      ],
+      "references": [
+        "bunker",
+        "visible",
+        "obscured"
+      ],
+      "packs": [
+        "Killzone: Armageddon"
+      ]
+    },
+    {
+      "id": "garrisoning-a-bunker",
+      "name": "Garrisoning a Bunker",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "ENTERING AND EXITING\n\n**Entering:** Whenever a friendly operative ends a Dash, Fall Back or Reposition action either touching the inside of the reinforced rampart, or with the bunker entrance within its control range, it can garrison that bunker. If it does, assign it to a window in that bunker that no other operative is assigned to by removing it from the killzone and setting it back up within that bunker, directly underneath the selected window. If the operative cannot be placed there because it won't fit, place it to one side instead and treat it as being there (place a marker the same size as the operative's base for determining distances). An operative cannot garrison a bunker if enemy operatives or four friendly operatives are already garrisoning it.\n\n**Exiting:** Whenever a friendly operative garrisoning a bunker would perform an action in which it moves, it can exit the bunker. If an operative exits a bunker, remove it from the killzone and set it back up outside the bunker, either touching the inside of the reinforced rampart or with the bunker entrance within its control range, then continue the action (it's no longer garrisoning that bunker). If it cannot be set up in either of these ways, the action is cancelled.\n\nAn operative cannot enter and exit a bunker during the same activation/counteraction.\n\nOPERATIVES INSIDE\n\nWhenever a friendly operative garrisoning a bunker performs an action in which it moves, it can either exit that bunker (see above) or be assigned to another window within that bunker that no other operatives are assigned to. Other than this, operatives garrisoning a bunker cannot move (or use rules instead of moving, e.g. FLY).\n\nWhenever either player is determining visibility to or from an operative garrisoning a bunker, they can do so to or from the open area of the window the operative is assigned to (note that intervening is still determined with bases as normal). Whenever determining distance to or from an operative garrisoning a bunker, if the alcove of the window it's assigned to is closer, determine the distance (including control range) to or from that alcove instead. An operative garrisoning a bunker isn't visible to or within control range of an operative on that bunker's upper level (or vice versa).\n\nWhenever an operative is shooting a friendly operative that's garrisoning a bunker, if you can retain any cover saves, you can retain one additional cover save, or you can retain one cover save as a critical success instead. This isn't cumulative with improved cover saves from Vantage terrain.\n\nWhenever a friendly operative that's garrisoning a bunker is retaliating, if Heavy terrain is wholly intervening (e.g. it's retaliating through a window), you resolve the first attack dice (i.e. defender instead of attacker).\n\nOperatives can perform the Bunker Fight universal action.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "bunker",
+        "garrison",
+        "movement",
+        "cover",
+        "fight"
+      ],
+      "references": [
+        "bunker",
+        "control-range",
+        "visible",
+        "intervening",
+        "cover",
+        "vantage",
+        "heavy"
+      ],
+      "packs": [
+        "Killzone: Armageddon"
+      ]
+    },
+    {
+      "id": "manufactorum-ruin",
+      "name": "Manufactorum Ruin",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "A The upper level is Vantage and Ceiling terrain.\n\nB The door is Accessible and Heavy terrain. For the purposes of control range, ignore the door when determining visibility.\n\nC The upper rampart is Light terrain.\n\nD The small broken ramparts on the edge of the Vantage terrain on manufactorum ruins A and C are Insignificant and Exposed terrain.\n\nThe small gaps in the upper level's floors are Blocking terrain.\n\nAll other parts of it are Heavy terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "ruin",
+        "vantage"
+      ],
+      "references": [
+        "vantage",
+        "ceiling",
+        "accessible",
+        "heavy",
+        "light",
+        "insignificant",
+        "exposed",
+        "blocking",
+        "control-range",
+        "visible"
+      ],
+      "packs": [
+        "Killzone: Hivesprawl"
+      ]
+    },
+    {
+      "id": "electrified",
+      "name": "Electrified",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "Whenever an operative climbs this terrain feature, inflict D3+1 damage on it.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "hazard",
+        "movement"
+      ],
+      "references": [
+        "climb"
+      ],
+      "packs": [
+        "Killzone: Hivesprawl"
+      ]
+    },
+    {
+      "id": "obscuring",
+      "name": "Obscuring",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "Whenever an operative is shooting, if this feature is wholly intervening, the target is obscured.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "obscuring",
+        "shooting"
+      ],
+      "references": [
+        "obscured",
+        "intervening"
+      ],
+      "packs": [
+        "Killzone: Hivesprawl"
+      ]
+    },
+    {
+      "id": "generator-shrine",
+      "name": "Generator Shrine",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "This is Heavy and Electrified terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "heavy",
+        "hazard"
+      ],
+      "references": [
+        "heavy",
+        "electrified"
+      ],
+      "packs": [
+        "Killzone: Hivesprawl"
+      ]
+    },
+    {
+      "id": "shock-array",
+      "name": "Shock Array",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "This is Electrified and Obscuring terrain. Note that this terrain is neither Light or Heavy, and cannot provide cover.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "hazard",
+        "obscuring"
+      ],
+      "references": [
+        "electrified",
+        "obscuring",
+        "cover"
+      ],
+      "packs": [
+        "Killzone: Hivesprawl"
+      ]
+    },
+    {
+      "id": "capacitor-cluster",
+      "name": "Capacitor Cluster",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "This is Heavy terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "heavy"
+      ],
+      "references": [
+        "heavy"
+      ],
+      "packs": [
+        "Killzone: Hivesprawl"
+      ]
+    },
+    {
+      "id": "ruin-corner",
+      "name": "Ruin Corner",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "This is Light terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "ruin",
+        "light"
+      ],
+      "references": [
+        "light"
+      ],
+      "packs": [
+        "Killzone: Hivesprawl"
+      ]
+    },
+    {
+      "id": "galvanic-pylon",
+      "name": "Galvanic Pylon",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "A The pipes and wires between each pylon are Ceiling terrain.\n\nAll other parts of it are Heavy terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "heavy"
+      ],
+      "references": [
+        "ceiling",
+        "heavy"
+      ],
+      "packs": [
+        "Killzone: Hivesprawl"
+      ]
+    },
+    {
+      "id": "rockcrete-barricade",
+      "name": "Rockcrete Barricade",
+      "aliases": [],
+      "category": "terrain_rule",
+      "text": "This is Light terrain. The feet are Exposed and Insignificant terrain.",
+      "examples": [],
+      "actions": [],
+      "tags": [
+        "terrain",
+        "light"
+      ],
+      "references": [
+        "light",
+        "exposed",
+        "insignificant"
+      ],
+      "packs": [
+        "Killzone: Hivesprawl"
       ]
     }
   ]

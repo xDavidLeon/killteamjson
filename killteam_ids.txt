@@ -28,6 +28,7 @@ IMP-HC	Hunter Clade
 IMP-INB	Imperial Navy Breachers
 IMP-INQ	Inquisitorial Agents
 IMP-KAS	Kasrkin
+IMP-LOTD	Legion Of The Damned
 IMP-NOV	Novitiates
 IMP-PHO	Phobos Strike Team
 IMP-RAT	Ratlings
@@ -39,6 +40,7 @@ IMP-WS	Wolf Scouts
 NEC-CAN	Canoptek Circle
 NEC-HIER	Hierotek Circle
 ORK-KOM	Kommandos
+ORK-NOBZ	Nobz Mob
 ORK-WK	Wrecka Krew
 SPEC-NPO	Non-Player Operatives
 SPEC-DEVLAN	Terror on Devlan
@@ -54,4 +56,4 @@ TYR-WB	Wyrmblade
 VOT-HKS	Hearthkyn Salvagers
 VOT-HKY	Hernkyn Yaegirs
 
-Total: 52 teams
+Total: 54 teams

@@ -2,7 +2,7 @@
   "factionId": "VOT",
   "killteamId": "VOT-HKS",
   "version": "April '26",
-  "classified": true,
+  "classified": false,
   "season": "Gallowdark",
   "file": "https://assets.warhammer-community.com/eng_29-04_kill_team_team_rules_hearthkyn_salvagers-7ih6r2u7u4-sof3ovjopi.pdf",
   "killteamName": "Hearthkyn Salvagers",

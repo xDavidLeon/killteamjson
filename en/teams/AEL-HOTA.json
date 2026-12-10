@@ -2,7 +2,7 @@
   "factionId": "AEL",
   "killteamId": "AEL-HOTA",
   "version": "January '26",
-  "classified": true,
+  "classified": false,
   "season": "Gallowdark",
   "file": "https://assets.warhammer-community.com/eng_28-01_kill_team_team_rules_hand_of_the_archon-ijq4ui6dxc-qnz6k5jaxl.pdf",
   "killteamName": "Hand Of The Archon",

@@ -2,7 +2,7 @@
   "factionId": "TAU",
   "killteamId": "TAU-FSKB",
   "version": "July '26",
-  "classified": true,
+  "classified": false,
   "season": "Gallowdark",
   "file": "https://assets.warhammer-community.com/eng_22-07_kill_team_team_rules_farstalker_kinband-d5j2c72vs0-mulu2ghc6b.pdf",
   "killteamName": "Farstalker Kinband",

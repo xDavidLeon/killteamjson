@@ -160,6 +160,74 @@
     },
     "sarcophagus-and-debris-light": {
       "name": "Sarcófago y escombros (terreno ligero)"
+    },
+    "armageddon-large-ruin": {
+      "text": "A El nivel superior de un elemento de terreno ruina grande es terreno Techo y Aventajado. A efectos de interposición y líneas de tiro, se considera que este nivel tiene la misma altura que el nivel superior de un elemento de terreno búnker.\n\nB La puerta es terreno Accesible y Pesado. A efectos de la zona de control, ignora la puerta al determinar la visibilidad.\n\nC La ventana abierta sobre el ventilador es terreno con Barrotes.\n\n**Terreno con Barrotes:** No se puede trazar visibilidad a través de este terreno a menos que el agente o lo que intenta ver estén a 1\" o menos en horizontal de él.\n\nD Los huecos de los ventiladores y las ventanas selladas son terreno Bloqueado.\n\nTodas las demás partes del mismo son terreno Pesado.",
+      "name": "Ruina Grande (Armageddon)"
+    },
+    "armageddon-small-ruin": {
+      "text": "Es terreno Pesado.\n\nA Los huecos de las ventanas selladas son terreno Bloqueado.",
+      "name": "Ruina Pequeña (Armageddon)"
+    },
+    "light-debris": {
+      "text": "Es terreno Ligero.\n\nA Los huecos del ventilador y de las barricadas son terreno Bloqueado.",
+      "name": "Restos Ligeros"
+    },
+    "heavy-wreck": {
+      "text": "Es terreno Pesado.",
+      "name": "Chatarra Pesada"
+    },
+    "light-wreck": {
+      "text": "Es terreno Ligero.",
+      "name": "Chatarra Ligera"
+    },
+    "bunker": {
+      "text": "A El nivel superior de un elemento de terreno búnker es terreno Aventajado. A efectos de interposición y líneas de tiro, se considera que este nivel tiene la misma altura que el nivel superior del elemento de terreno ruina grande.\n\nB Las zonas abiertas de las ventanas son terreno Bloqueado. No se puede determinar la visibilidad a través de esta zona, pero sí hacia ella y desde ella (ver Guarnecer un búnker).\n\nC La almena reforzada es terreno Pesado. Su parte más baja (D) es además terreno Insignificante. Siempre que la peana de un agente esté tocando el interior de la almena reforzada, tiene la regla Foco reflector. Ten en cuenta que las peanas de más de 32 mm no pueden colocarse de este modo, pero si una peana así puede colocarse tocando ambas partes D, ese agente tiene la regla Foco reflector si ningún otro agente la tiene por esa almena.\n\nTodas las demás partes del mismo son terreno Pesado.\n\nDurante la batalla, los agentes no pueden entrar en un búnker salvo como resultado de la regla Guarnecer un búnker. Los agentes con una peana redonda de más de 50 mm, o una peana ovalada de más de 60x35 mm, no pueden entrar en un búnker de ningún modo.\n\nLos elementos de terreno de equipo no pueden colocarse antes ni durante la batalla a 2\" o menos de la entrada del búnker (E) ni de los huecos de las ventanas (F), y tampoco los marcadores que se colocan durante el paso de Desplegar agentes (p. ej. marcadores de Campo de minas, marcadores de Alarma trampa, etc.).",
+      "name": "Búnker"
+    },
+    "searchlight": {
+      "text": "Siempre que un agente tenga la regla Foco reflector, en lugar de determinar la visibilidad hacia o desde ese agente, puedes hacerlo hacia o desde el foco reflector (G). Además, no puede estar oscurecido, y los demás agentes no pueden estar oscurecidos para él.",
+      "name": "Foco reflector"
+    },
+    "garrisoning-a-bunker": {
+      "text": "ENTRAR Y SALIR\n\n**Entrar:** Siempre que un agente amigo termine una acción Correr, Retroceder o Reposicionarse tocando el interior de la almena reforzada, o con la entrada del búnker en su zona de control, puede guarnecer ese búnker. Si lo hace, asígnalo a una ventana de ese búnker a la que no esté asignado ningún otro agente: retíralo de la zona de aniquilación y vuelve a colocarlo dentro de ese búnker, justo debajo de la ventana seleccionada. Si el agente no puede colocarse allí porque no cabe, déjalo a un lado y considera que está allí (coloca un marcador del mismo tamaño que la peana del agente para determinar las distancias). Un agente no puede guarnecer un búnker si ya lo guarnecen agentes enemigos o cuatro agentes amigos.\n\n**Salir:** Siempre que un agente amigo que guarnece un búnker fuera a realizar una acción en la que se mueva, puede salir del búnker. Si un agente sale de un búnker, retíralo de la zona de aniquilación y vuelve a colocarlo fuera del búnker, tocando el interior de la almena reforzada o con la entrada del búnker en su zona de control, y después continúa la acción (deja de guarnecer ese búnker). Si no puede colocarse de ninguna de estas formas, la acción se cancela.\n\nUn agente no puede entrar en un búnker y salir de él durante la misma activación/reacción.\n\nAGENTES EN EL INTERIOR\n\nSiempre que un agente amigo que guarnece un búnker realice una acción en la que se mueva, puede salir de ese búnker (ver arriba) o ser asignado a otra ventana de ese búnker a la que no esté asignado ningún otro agente. Aparte de esto, los agentes que guarnecen un búnker no pueden mover (ni usar reglas en lugar de mover, p. ej. VOLAR).\n\nSiempre que cualquier jugador determine la visibilidad hacia o desde un agente que guarnece un búnker, puede hacerlo hacia o desde la zona abierta de la ventana a la que está asignado el agente (ten en cuenta que la interposición se sigue determinando con las peanas de la forma habitual). Siempre que se determine la distancia hacia o desde un agente que guarnece un búnker, si el hueco de la ventana a la que está asignado está más cerca, determina la distancia (incluida la zona de control) hacia o desde ese hueco en su lugar. Un agente que guarnece un búnker no es visible para un agente situado en el nivel superior de ese búnker ni está en su zona de control (o viceversa).\n\nSiempre que un agente dispare contra un agente amigo que guarnece un búnker, si puedes guardar alguna salvación por cobertura, puedes guardar una salvación por cobertura adicional, o puedes guardar una salvación por cobertura como éxito crítico en su lugar. Esto no es acumulativo con las salvaciones por cobertura mejoradas del terreno Aventajado.\n\nSiempre que un agente amigo que guarnece un búnker esté contraatacando, si hay terreno Pesado completamente interpuesto (p. ej. contraataca a través de una ventana), tú resuelves el primer dado de ataque (es decir, el defensor en lugar del atacante).\n\nLos agentes pueden realizar la acción universal Combate en búnker.",
+      "name": "Guarnecer un búnker"
+    },
+    "manufactorum-ruin": {
+      "text": "A El nivel superior es terreno Aventajado y Techo.\n\nB La puerta es terreno Accesible y Pesado. A efectos de la zona de control, ignora la puerta al determinar la visibilidad.\n\nC La almena superior es terreno Ligero.\n\nD Las pequeñas almenas rotas en el borde del terreno Aventajado de las ruinas de manufactorum A y C son terreno Insignificante y Expuesto.\n\nLos pequeños huecos en los suelos del nivel superior son terreno Bloqueado.\n\nTodas las demás partes del mismo son terreno Pesado.",
+      "name": "Ruina de Manufactorum"
+    },
+    "electrified": {
+      "text": "Siempre que un agente trepe por este elemento de terreno, inflígele D3+1 daños.",
+      "name": "Electrificado"
+    },
+    "obscuring": {
+      "text": "Siempre que un agente dispare, si este elemento está completamente interpuesto, el objetivo está oscurecido.",
+      "name": "Oscurecedor"
+    },
+    "generator-shrine": {
+      "text": "Es terreno Pesado y Electrificado.",
+      "name": "Santuario Generador"
+    },
+    "shock-array": {
+      "text": "Es terreno Electrificado y Oscurecedor. Ten en cuenta que este terreno no es Ligero ni Pesado, y no puede proporcionar cobertura.",
+      "name": "Matriz de Descargas"
+    },
+    "capacitor-cluster": {
+      "text": "Es terreno Pesado.",
+      "name": "Grupo de Condensadores"
+    },
+    "ruin-corner": {
+      "text": "Es terreno Ligero.",
+      "name": "Esquina de Ruina"
+    },
+    "galvanic-pylon": {
+      "text": "A Las tuberías y los cables entre cada pilón son terreno Techo.\n\nTodas las demás partes del mismo son terreno Pesado.",
+      "name": "Pilón Galvánico"
+    },
+    "rockcrete-barricade": {
+      "text": "Es terreno Ligero. Los pies son terreno Expuesto e Insignificante.",
+      "name": "Barricada de Rococemento"
     }
   }
 }

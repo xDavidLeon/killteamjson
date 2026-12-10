@@ -1,0 +1,204 @@
+{
+  "killteamId": "IMP-LOTD",
+  "locale": "es",
+  "team": {
+    "killteamName": "Legión de los Condenados",
+    "description": "Los testimonios fiables sobre la Legión de los Condenados en batalla son escasos. Sin embargo, los informes fragmentarios que existen coinciden en su descripción de los guerreros espectrales que forman sus filas.\nSe dice que la Legión de los Condenados aparece como si se materializara de la nada cuando los ciudadanos y soldados del Imperio se hallan en el mayor de los peligros, envuelta en sulfuroso fuego brujo.",
+    "composition": "Un equipo de exterminio LEGIÓN DE LOS CONDENADOS está compuesto por:\n\n- 1 agente LEGIÓN DE LOS CONDENADOS SARGENTO con una de las siguientes opciones:\n  - Pistola bólter; hoja llameante\n  - Pistola de plasma; espada sierra\n- 7 agentes LEGIÓN DE LOS CONDENADOS elegidos de la siguiente lista:\n  - ARTILLERO con una de las siguientes opciones:\n    - Pistola bólter; rifle de fusión; armas espectrales\n    - Pistola bólter; rifle de plasma; armas espectrales\n  - ANCIANO\n  - INCINERADOR\n  - ESPECTRAL\n\nSalvo los agentes ESPECTRAL, tu equipo de exterminio solo puede incluir a cada agente de esta lista una vez."
+  },
+  "ploys": {
+    "IMP-LOTD-S-DB": {
+      "ployName": "Proyectiles de condenación",
+      "description": "Siempre que un agente LEGIÓN DE LOS CONDENADOS amigo dispare con una pistola bólter o un bólter, si su nivel de PIROMORTIS es igual o superior al atributo LPA del objetivo, las armas de ese agente amigo tienen la regla de armas Letal 5+."
+    },
+    "IMP-LOTD-S-BM": {
+      "ployName": "Malicia ardiente",
+      "description": "Obtienes un número de puntos de Malicia igual al número del punto de inflexión (hasta un máximo de 4). Siempre que un agente LEGIÓN DE LOS CONDENADOS amigo dispare o combata contra un agente enemigo, después de tirar tus dados de ataque pero antes de repetir tiradas, si el número de tus éxitos es inferior al nivel de PIROMORTIS de ese agente amigo, puedes gastar uno de tus puntos de Malicia para repetir uno de tus dados de ataque. Al final del punto de inflexión, descarta tus puntos de Malicia."
+    },
+    "IMP-LOTD-S-UR": {
+      "ployName": "Espectros imperecederos",
+      "description": "Un agente LEGIÓN DE LOS CONDENADOS amigo puede recuperar inmediatamente hasta x heridas perdidas. X es el nivel de PIROMORTIS de ese agente."
+    },
+    "IMP-LOTD-S-SM": {
+      "ployName": "Poder sobrenatural",
+      "description": "Siempre que un agente LEGIÓN DE LOS CONDENADOS amigo combata, suma 1 al atributo Ataques de sus armas de combate (hasta un máximo de 5)."
+    },
+    "IMP-LOTD-T-SF": {
+      "ployName": "Infundir miedo",
+      "description": "Usa este ardid de tiroteo cuando un agente LEGIÓN DE LOS CONDENADOS amigo incapacite a un agente enemigo. Selecciona otro agente enemigo visible para ese agente enemigo incapacitado y a 3\" o menos de él (o viceversa). Resta 1 al atributo LPA del agente enemigo seleccionado hasta el final de su siguiente activación."
+    },
+    "IMP-LOTD-T-EM": {
+      "ployName": "Mártires eternos",
+      "description": "Usa este ardid de tiroteo al final de la activación de un agente LEGIÓN DE LOS CONDENADOS amigo si tiene una orden de Trabarse y no ha fallado un chequeo de desmaterialización (regla de facción Piromortis; realiza antes ese chequeo si procede). Inflige D3 daños PSÍQUICA a ese agente amigo y a cada agente enemigo visible para él y a 2\" o menos de él (tira por separado para cada uno)."
+    },
+    "IMP-LOTD-T-SPF": {
+      "ployName": "Formas espectrales",
+      "description": "Usa este ardid de tiroteo durante la activación de un agente LEGIÓN DE LOS CONDENADOS amigo, cuando realice una acción en la que se mueva. Hasta el final de esa acción, resta 2\" a su atributo Movimiento y ese agente puede mover a través de partes de elementos de terreno como si no estuvieran allí, pero debe terminar esos movimientos en un lugar donde pueda colocarse."
+    },
+    "IMP-LOTD-T-TEW": {
+      "ployName": "La ira del Emperador",
+      "description": "Usa este ardid de tiroteo después de tirar tus dados de ataque por un agente LEGIÓN DE LOS CONDENADOS amigo, si está disparando, combatiendo o contraatacando contra un agente enemigo que esté dentro de tu territorio. Las armas de ese agente amigo tienen la regla de armas Incesante hasta el final de esa secuencia; si es una activación durante la cual ese agente amigo también se ha materializado, sus armas tienen en su lugar la regla de armas Implacable hasta el final de esa secuencia."
+    }
+  },
+  "equipments": {
+    "IMP-LOTD-EQ-GS": {
+      "eqName": "Proyectiles gheist",
+      "description": "Una vez por punto de inflexión, cuando un agente LEGIÓN DE LOS CONDENADOS amigo esté realizando la acción Disparar y selecciones una pistola bólter o un bólter, puedes usar esta regla. Si lo haces, hasta el final de la acción, esa arma tiene las reglas de armas Saturación y 1\" Devastadora 1."
+    },
+    "IMP-LOTD-EQ-ITS": {
+      "eqName": "Escrutador del Tarot Imperial",
+      "description": "En el paso de Preparación de cada fase de estrategia, tira tres D6: si dos o más resultados son iguales, obtienes 1PM. Después, si los tres resultados son iguales, o una vez hayas obtenido 2PM con esta regla, no puedes usar esta regla durante el resto de la batalla."
+    },
+    "IMP-LOTD-EQ-SOE": {
+      "eqName": "Sellos de execración",
+      "description": "Una vez por punto de inflexión, cuando un agente LEGIÓN DE LOS CONDENADOS amigo esté disparando, combatiendo o contraatacando, si obtienes dos o más fallos, puedes descartar uno de ellos para guardar otro como un éxito normal en su lugar."
+    },
+    "IMP-LOTD-EQ-GF": {
+      "eqName": "Llamas fantasmales",
+      "description": "Una vez por punto de inflexión, cuando un agente enemigo termine la acción Cargar con agentes LEGIÓN DE LOS CONDENADOS amigos en su zona de control, puedes usar esta regla. Si lo haces, inflige D3 daños a ese agente enemigo."
+    }
+  },
+  "teamAbilities": {
+    "IMP-LOTD-TA-AITON": {
+      "abilityName": "Llegar en la hora de necesidad",
+      "description": "Al desplegar un equipo de exterminio LEGIÓN DE LOS CONDENADOS antes de la batalla, un agente LEGIÓN DE LOS CONDENADOS SARGENTO amigo y otro agente LEGIÓN DE LOS CONDENADOS amigo deben desplegarse de la forma habitual. Todos los demás agentes LEGIÓN DE LOS CONDENADOS amigos deben desplegarse en reserva: déjalos a un lado en lugar de colocarlos en la zona de aniquilación.\n\nComo GAMBITO ESTRATÉGICO en el primer, segundo y tercer punto de inflexión, coloca dos de tus marcadores de Manifestación completamente dentro de tu alcance de manifestación. Tu alcance de manifestación es un número de pulgadas en horizontal desde tu zona de despliegue igual al doble del número del punto de inflexión.\n\nEn la fase de tiroteo, los agentes LEGIÓN DE LOS CONDENADOS amigos en reserva se activan de la forma habitual, pero no pueden hacerlo hasta que no queden otros agentes amigos en la zona de aniquilación que puedan ser activados. Siempre que actives a uno de esos agentes en reserva, se materializa. Para ello, colócalo en la zona de aniquilación en un lugar donde pueda situarse, como sigue (deja de estar en reserva):\n- Completamente dentro de tu alcance de manifestación y disputando uno de tus marcadores de Manifestación, o completamente dentro de tu zona de despliegue.\n- Si se coloca fuera de tu zona de despliegue o en la zona de control de un agente enemigo, dale una orden de Trabarse; de lo contrario, dale la orden que elijas.\n\nSe considera que el agente realiza la acción Reposicionarse (gasta los PA correspondientes). Después, retira uno de tus marcadores de Manifestación (debe ser el que esté en la zona de control de ese agente, a menos que el agente se haya colocado completamente dentro de tu zona de despliegue) y continúa su activación de la forma habitual.\n\nNo puedes colocar más de dos agentes por punto de inflexión como resultado de esta regla y, una vez lo hayas hecho, todos los demás agentes LEGIÓN DE LOS CONDENADOS amigos en reserva pasan a estar gastados."
+    },
+    "IMP-LOTD-TA-PYRO": {
+      "abilityName": "Piromortis",
+      "description": "Cada agente LEGIÓN DE LOS CONDENADOS amigo tiene un nivel de PIROMORTIS. El nivel es igual al número del punto de inflexión (hasta un máximo de 4). Cada agente LEGIÓN DE LOS CONDENADOS amigo tiene reglas adicionales determinadas por su nivel de PIROMORTIS. Son acumulativas, de modo que si un agente amigo tiene un nivel de PIROMORTIS de 3, también tiene las reglas adicionales de los niveles 1 y 2. El nivel de PIROMORTIS de un agente LEGIÓN DE LOS CONDENADOS amigo no puede ser superior a 4, y no puede aumentarse en más de 1 por encima del número del punto de inflexión.\n\n**Nivel de PIROMORTIS 1**  \nNinguna.\n\n**Nivel de PIROMORTIS 2**  \nEl atributo LPA de este agente pasa a ser 3 (cualquier cambio actual y futuro se aplica a este nuevo atributo).\n\nEste agente puede reaccionar sea cual sea su orden.\n\n**Nivel de PIROMORTIS 3**  \nDurante la activación de este agente, puede realizar dos acciones Disparar o dos acciones Combatir. Si son dos acciones Disparar, debe seleccionarse una pistola bólter o un bólter para al menos una de ellas.\n\n**Nivel de PIROMORTIS 4**  \nSuma 1 a ambos atributos de Daño de las armas de este agente.\n\nAl final de cada activación/reacción, si este agente ha incapacitado a uno o más agentes, realiza un chequeo de desmaterialización. Para ello, tira un D3 por cada agente enemigo que haya incapacitado durante esa activación/reacción. Si algún resultado es un 1, haz lo siguiente en orden:\n- PSÍQUICA. Inflige D3 daños a cada agente enemigo visible para este agente y a 2\" o menos de él (tira por separado para cada uno).\n- Incapacita a este agente."
+    }
+  },
+  "opTypes": {
+    "IMP-LOTD-SGT": {
+      "opTypeName": "Sargento Legionario",
+      "weapons": {
+        "IMP-LOTD-SGT-BP": {
+          "wepName": "Pistola bólter"
+        },
+        "IMP-LOTD-SGT-PP": {
+          "wepName": "Pistola de plasma",
+          "profiles": {
+            "IMP-LOTD-SGT-PP-0": {
+              "profileName": "Estándar"
+            },
+            "IMP-LOTD-SGT-PP-1": {
+              "profileName": "Sobrecarga"
+            }
+          }
+        },
+        "IMP-LOTD-SGT-BB": {
+          "wepName": "Hoja llameante"
+        },
+        "IMP-LOTD-SGT-CS": {
+          "wepName": "Espada sierra"
+        }
+      },
+      "abilities": {
+        "IMP-LOTD-SGT-A-GOR": {
+          "abilityName": "Asidero en la realidad",
+          "description": "Aumenta en 1 el nivel de PIROMORTIS de este agente. Siempre que este agente reaccione, puedes cambiar antes su orden."
+        },
+        "IMP-LOTD-SGT-A-IH": {
+          "abilityName": "Halo de hierro",
+          "description": "Una vez por batalla, cuando un dado de ataque inflija Daño normal a este agente, puedes ignorar ese daño infligido."
+        }
+      }
+    },
+    "IMP-LOTD-GNR": {
+      "opTypeName": "Artillero Legionario",
+      "weapons": {
+        "IMP-LOTD-GNR-BP": {
+          "wepName": "Pistola bólter"
+        },
+        "IMP-LOTD-GNR-MG": {
+          "wepName": "Rifle de fusión"
+        },
+        "IMP-LOTD-GNR-PG": {
+          "wepName": "Rifle de plasma",
+          "profiles": {
+            "IMP-LOTD-GNR-PG-0": {
+              "profileName": "Estándar"
+            },
+            "IMP-LOTD-GNR-PG-1": {
+              "profileName": "Sobrecarga"
+            }
+          }
+        },
+        "IMP-LOTD-GNR-SW": {
+          "wepName": "Armas espectrales"
+        }
+      },
+      "abilities": {}
+    },
+    "IMP-LOTD-ANC": {
+      "opTypeName": "Anciano Legionario",
+      "weapons": {
+        "IMP-LOTD-ANC-BG": {
+          "wepName": "Bólter"
+        },
+        "IMP-LOTD-ANC-SW": {
+          "wepName": "Armas espectrales"
+        }
+      },
+      "abilities": {
+        "IMP-LOTD-ANC-A-VM": {
+          "abilityName": "Vexilla Mortis",
+          "description": "Una vez por punto de inflexión, cuando un agente LEGIÓN DE LOS CONDENADOS amigo visible para este agente y a 6\" o menos de él sea activado o se materialice, puedes usar esta regla. Si lo haces, hasta el final del punto de inflexión, aumenta en 1 el nivel de PIROMORTIS de ese agente amigo."
+        },
+        "IMP-LOTD-ANC-A-IB": {
+          "abilityName": "Portador del icono",
+          "description": "Siempre que se determine el control de un marcador, considera que el atributo LPA de este agente es 1 punto superior. Ten en cuenta que esto no es un cambio en su atributo LPA, así que cualquier cambio es acumulativo con esto."
+        }
+      }
+    },
+    "IMP-LOTD-INC": {
+      "opTypeName": "Incinerador Legionario",
+      "weapons": {
+        "IMP-LOTD-INC-BP": {
+          "wepName": "Pistola bólter"
+        },
+        "IMP-LOTD-INC-HF": {
+          "wepName": "Lanzallamas pesado",
+          "profiles": {
+            "IMP-LOTD-INC-HF-0": {
+              "profileName": "Estándar"
+            },
+            "IMP-LOTD-INC-HF-1": {
+              "profileName": "Diluvio"
+            }
+          }
+        },
+        "IMP-LOTD-INC-SW": {
+          "wepName": "Armas espectrales"
+        }
+      },
+      "abilities": {
+        "IMP-LOTD-INC-A-BV": {
+          "abilityName": "Vanguardia ardiente",
+          "description": "Cuando este agente se materialice, ignora la regla de armas Pesada de las armas de su ficha de datos hasta el final de esa activación."
+        },
+        "IMP-LOTD-INC-A-TOR0": {
+          "abilityName": "*Ráfaga 0\"",
+          "description": "Ten en cuenta que Ráfaga 0\" significa que no puedes seleccionar objetivos secundarios, pero esta arma sigue teniendo la regla de armas Ráfaga a todos los demás efectos de reglas, p. ej. la regla Fortaleza Compacta (ver Zona de aniquilación: Volkus, Libro básico de Kill Team)."
+        }
+      }
+    },
+    "IMP-LOTD-SPEC": {
+      "opTypeName": "Legionario Espectral",
+      "weapons": {
+        "IMP-LOTD-SPEC-BG": {
+          "wepName": "Bólter"
+        },
+        "IMP-LOTD-SPEC-SW": {
+          "wepName": "Armas espectrales"
+        }
+      },
+      "abilities": {
+        "IMP-LOTD-SPEC-A-FV": {
+          "abilityName": "Venganza llameante",
+          "description": "Cuando este agente se materialice, puedes hacer una de las siguientes cosas:\n- Se considera que este agente realiza la acción Correr en lugar de la acción Reposicionarse, lo que tiene prioridad sobre las reglas normales de Llegar en la hora de necesidad.\n- Aumenta en 1 el nivel de PIROMORTIS de este agente hasta el final de esa activación."
+        }
+      }
+    }
+  }
+}

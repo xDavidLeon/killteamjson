@@ -50,6 +50,16 @@
         "Esta acción se considera una acción de Combatir. Un agente no puede realizar esta acción estando en la zona de control de un agente enemigo, o si su peana no toca una puerta."
       ],
       "name": "Combatir en Puerta"
+    },
+    "ACTION-BUNKER-FIGHT": {
+      "effects": [
+        "Combate con el agente activo.",
+        "En el paso de Elegir agente enemigo, elige en su lugar un agente enemigo como sigue (mientras dure esta acción, se considera que los agentes están dentro de la zona de control uno de otro):\n- Si el agente activo no guarnece un búnker, está en el suelo de la zona de aniquilación y tiene la entrada de un búnker en su zona de control, elige un agente enemigo que guarnezca ese búnker.\n- Si el agente activo guarnece un búnker, elige un agente enemigo en el suelo de la zona de aniquilación que esté a 2\" o menos de la entrada de ese búnker."
+      ],
+      "conditions": [
+        "Esta acción se considera una acción de Combatir. Un agente no puede realizar esta acción estando en la zona de control de un agente enemigo. No puede realizar esta acción a menos que guarnezca un búnker, o que esté en el suelo de la zona de aniquilación y la entrada de un búnker esté en su zona de control."
+      ],
+      "name": "Combate en búnker"
     }
   }
 }

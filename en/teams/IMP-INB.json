@@ -2,7 +2,7 @@
   "factionId": "IMP",
   "killteamId": "IMP-INB",
   "version": "November '26",
-  "classified": true,
+  "classified": false,
   "season": "Gallowdark",
   "file": "https://assets.warhammer-community.com/eng_02-12_kill_team_team_rules_imperial_navy_breachers-e8pz95sg80-n949wv0uht.pdf",
   "killteamName": "Imperial Navy Breachers",
