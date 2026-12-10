@@ -1,0 +1,389 @@
+{
+  "ops": [
+    {
+      "id": "OP-CRIT-2026-01",
+      "type": "crit-op",
+      "packs": [
+        "Approved Ops: 2026"
+      ],
+      "title": "Secure",
+      "reveal": null,
+      "additionalRules": null,
+      "actions": [
+        "ACTION-CRIT-2026-SECURE"
+      ],
+      "victoryPoints": "At the end of each turning point after the first:\n - If any objective markers are secured by your kill team, you score 1VP.\n - If more objective markers are secured by your kill team than your opponent's kill team, you score 1VP."
+    },
+    {
+      "id": "OP-CRIT-2026-02",
+      "type": "crit-op",
+      "packs": [
+        "Approved Ops: 2026"
+      ],
+      "title": "Loot",
+      "reveal": null,
+      "additionalRules": null,
+      "actions": [
+        "ACTION-CRIT-2026-LOOT"
+      ],
+      "victoryPoints": "Whenever a friendly operative performs the Loot action, you score 1VP (to a maximum of 2VP per turning point)."
+    },
+    {
+      "id": "OP-CRIT-2026-03",
+      "type": "crit-op",
+      "packs": [
+        "Approved Ops: 2026"
+      ],
+      "title": "Transmission",
+      "reveal": null,
+      "additionalRules": null,
+      "actions": [
+        "ACTION-CRIT-2026-INITIATE-TRANSMISSION"
+      ],
+      "victoryPoints": "At the end of each turning point after the first:\n - If friendly operatives control any transmitting objective markers, you score 1VP.\n - If friendly operatives control more transmitting objective markers than enemy operatives do, you score 1VP.\nYou cannot score more than 2VP from this op per turning point."
+    },
+    {
+      "id": "OP-TAC-2026-INFILTRATION-01",
+      "type": "tac-op",
+      "packs": [
+        "Approved Ops: 2026"
+      ],
+      "title": "Sabotage",
+      "archetype": "Infiltration",
+      "reveal": "The first time a friendly operative performs the Sabotage action.",
+      "additionalRules": "At the end of each turning point, each of your Sabotage mission markers enemy operatives control is disabled until friendly operatives control it.",
+      "actions": [
+        "ACTION-TAC-2026-SABOTAGE"
+      ],
+      "victoryPoints": "At the end of each turning point after the first, after determining disabled Sabotage markers, you score 1VP for each of your Sabotage markers that isn't disabled."
+    },
+    {
+      "id": "OP-TAC-2026-INFILTRATION-02",
+      "type": "tac-op",
+      "packs": [
+        "Approved Ops: 2026"
+      ],
+      "title": "Place Devices",
+      "archetype": "Infiltration",
+      "reveal": "The first time a friendly operative performs the Place Device action.",
+      "additionalRules": "Operatives can perform the Pick Up Marker action upon your Device mission markers.\nWhenever an operative does so, that mission marker is destroyed (remove it from the battle).",
+      "actions": [
+        "ACTION-TAC-2026-PLACE-DEVICE"
+      ],
+      "victoryPoints": "At the end of each turning point after the first, for each of your Device mission markers that's in the killzone and within 4\" of an enemy operative that contests an objective marker, you score 1VP.\nIt cannot be the same enemy operative for both Device mission markers."
+    },
+    {
+      "id": "OP-TAC-2026-INFILTRATION-03",
+      "type": "tac-op",
+      "packs": [
+        "Approved Ops: 2026"
+      ],
+      "title": "Intercept Enemy Plans",
+      "archetype": "Infiltration",
+      "reveal": "The first time a friendly operative performs the Intercept Enemy Plans action.",
+      "additionalRules": null,
+      "actions": [
+        "ACTION-TAC-2026-INTERCEPT-ENEMY-PLANS"
+      ],
+      "victoryPoints": "At the end of each turning point, remove your Plan mission markers (including those being carried); for each that friendly operatives control when you do, you score 1VP."
+    },
+    {
+      "id": "OP-TAC-2026-RECON-01",
+      "type": "tac-op",
+      "packs": [
+        "Approved Ops: 2026"
+      ],
+      "title": "Scout Ahead",
+      "archetype": "Recon",
+      "reveal": "When you first use this STRATEGIC GAMBIT.",
+      "additionalRules": "As a STRATEGIC GAMBIT in each turning point after the first, select three friendly operatives.\nYou cannot select operatives that are ignored for the kill op. Your opponent then selects two of those operatives to be your scouts for the turning point (if there are only one or two friendly operatives that aren't incapacitated, they automatically become your scouts).",
+      "actions": [],
+      "victoryPoints": "At the end of each turning point after the first, if both of your scouts are wholly within your opponent's territory, not within control range of enemy operatives, and not within 6\" of each other, you score 1VP.\nAt the end of each turning point after the first, for each of your scouts within 4\" of your opponent's drop zone, not within control range of enemy operatives, and not within 6\" of each other, you score 1VP.\nYou cannot score more than 2VP from this op per turning point."
+    },
+    {
+      "id": "OP-TAC-2026-RECON-02",
+      "type": "tac-op",
+      "packs": [
+        "Approved Ops: 2026"
+      ],
+      "title": "Flare Signal",
+      "archetype": "Recon",
+      "reveal": "When you first use this STRATEGIC GAMBIT.",
+      "additionalRules": "As a STRATEGIC GAMBIT in each turning point after the first, place two of your Flare Site mission markers:\n - Wholly within your opponent's territory\n - More than 2\" from the centreline and neutral killzone edges\n - More than 3\" from your other Flare Site markers",
+      "actions": [
+        "ACTION-TAC-2026-FLARE"
+      ],
+      "victoryPoints": "Whenever one of your Flare Site mission markers is fired, you score 1VP.\nYou cannot score more than 2VP from this op per turning point."
+    },
+    {
+      "id": "OP-TAC-2026-RECON-03",
+      "type": "tac-op",
+      "packs": [
+        "Approved Ops: 2026"
+      ],
+      "title": "Scan Enemy Position",
+      "archetype": "Recon",
+      "reveal": "The first time a friendly operative performs the Scan Enemies action.",
+      "additionalRules": null,
+      "actions": [
+        "ACTION-TAC-2026-SCAN-ENEMIES"
+      ],
+      "victoryPoints": "At the end of each turning point after the first, you can remove any of your Scanner mission markers friendly operatives control. If the total number of Scan points on those mission markers was 6 or more, you score 1VP. If the total was 8 or more, you score 2VP instead."
+    },
+    {
+      "id": "OP-TAC-2026-SECURITY-01",
+      "type": "tac-op",
+      "packs": [
+        "Approved Ops: 2026"
+      ],
+      "title": "Seekers",
+      "archetype": "Security",
+      "reveal": "When you first use this STRATEGIC GAMBIT.",
+      "additionalRules": "As a STRATEGIC GAMBIT in each turning point after the first, select three friendly operatives.\nYou cannot select operatives that are ignored for the kill op. Your opponent then selects two of those operatives to be your seekers for the turning point (if there are only one or two friendly operatives that aren't incapacitated, they automatically become your seekers).",
+      "actions": [],
+      "victoryPoints": "At the end of each turning point, for each objective marker that's contested by one or more friendly seeker operatives that aren't within control range of enemy operatives, you score 1VP. Note that each seeker must contest a different objective to score 2VP from this op."
+    },
+    {
+      "id": "OP-TAC-2026-SECURITY-02",
+      "type": "tac-op",
+      "packs": [
+        "Approved Ops: 2026"
+      ],
+      "title": "Secure Perimeter",
+      "archetype": "Security",
+      "reveal": "As a STRATEGIC GAMBIT in the second turning point.",
+      "additionalRules": null,
+      "actions": [],
+      "victoryPoints": "At the end of each turning point after the first, if no enemy operatives are wholly within your territory, you score 1VP.\nAt the end of each turning point after the first, if the total APL stat of friendly operatives within 1\" of the centreline is greater than that of enemy operatives, you score 1VP."
+    },
+    {
+      "id": "OP-TAC-2026-SECURITY-03",
+      "type": "tac-op",
+      "packs": [
+        "Approved Ops: 2026"
+      ],
+      "title": "Ritual",
+      "archetype": "Security",
+      "reveal": "When you first use this STRATEGIC GAMBIT.",
+      "additionalRules": "As a STRATEGIC GAMBIT in the second turning point, place your Ritual Site mission marker in the killzone. It must be placed wholly within your opponent's territory, and it cannot be within 5\" of a neutral killzone edge.\nWhenever determining control of your Ritual Site marker, ignore friendly operatives within control range of enemy operatives (your opponent determines control normally).",
+      "actions": [],
+      "victoryPoints": "At the end of each turning point after the first, if friendly operatives control your Ritual Site mission marker, you score 1VP; if this is true and no enemy operatives contest that marker, you score an additional 1VP."
+    },
+    {
+      "id": "OP-TAC-2026-SEEKANDDESTROY-01",
+      "type": "tac-op",
+      "packs": [
+        "Approved Ops: 2026"
+      ],
+      "title": "Targeted for Elimination",
+      "archetype": "Seek & Destroy",
+      "reveal": "When you first use this STRATEGIC GAMBIT.",
+      "additionalRules": "As a STRATEGIC GAMBIT in each turning point after the first, select three enemy operatives.\nYou cannot select operatives that are ignored for the kill op. Your opponent then selects two of those operatives to be your targets for the turning point (if there are only one or two enemy operatives that aren't incapacitated, they automatically become your targets).",
+      "actions": [],
+      "victoryPoints": "Whenever a friendly operative incapacitates one of your targets for this turning point, you score 1VP."
+    },
+    {
+      "id": "OP-TAC-2026-SEEKANDDESTROY-02",
+      "type": "tac-op",
+      "packs": [
+        "Approved Ops: 2026"
+      ],
+      "title": "Blood Rites",
+      "archetype": "Seek & Destroy",
+      "reveal": "When you first use this STRATEGIC GAMBIT.",
+      "additionalRules": "As a STRATEGIC GAMBIT in the second turning point, place your three Ceremony mission markers in the killzone. They cannot be placed within 4\" of each other.\nWhenever an enemy operative that isn't ignored for the kill op is incapacitated, select one of your Ceremony mission markers within 3\" of it that isn't blooded to become blooded.",
+      "actions": [
+        "ACTION-TAC-2026-BLOOD-RITUAL"
+      ],
+      "victoryPoints": "At the end of the battle, for each of your Ritual mission markers that is blooded, you score 1VP.\nFor each of those markers which is also anointed, you score an additional 1VP."
+    },
+    {
+      "id": "OP-TAC-2026-SEEKANDDESTROY-03",
+      "type": "tac-op",
+      "packs": [
+        "Approved Ops: 2026"
+      ],
+      "title": "Trophies",
+      "archetype": "Seek & Destroy",
+      "reveal": "The first time you place a Trophy marker.",
+      "additionalRules": "Up to six times per battle, whenever any enemy operative that isn't ignored for the kill op is incapacitated, you can use this rule. If you do, before it's removed from the killzone, place one of your Trophy mission markers within its control range.",
+      "actions": [
+        "ACTION-TAC-2026-CLAIM-TROPHY"
+      ],
+      "victoryPoints": "Whenever a friendly operative performs the Claim Trophy action, you score 1VP.\nYou cannot score more than 2VP from this op per turning point."
+    }
+  ],
+  "actions": [
+    {
+      "id": "ACTION-CRIT-2026-SECURE",
+      "type": "mission",
+      "seq": 301,
+      "AP": 1,
+      "name": "Secure",
+      "description": null,
+      "effects": [
+        "One objective marker the active operative controls is secured by your kill team until the enemy kill team secures that objective marker."
+      ],
+      "conditions": [
+        "An operative cannot perform this action during the first turning point, or while within control range of an enemy operative. "
+      ],
+      "packs": [
+        "Approved Ops: 2026"
+      ]
+    },
+    {
+      "id": "ACTION-CRIT-2026-LOOT",
+      "type": "mission",
+      "seq": 302,
+      "AP": 1,
+      "name": "Loot",
+      "description": null,
+      "effects": [
+        "One objective marker the active operative controls is looted."
+      ],
+      "conditions": [
+        "An operative cannot perform this action during the first turning point, while within control range of an enemy operative, or if that objective marker has already been looted during this turning point. "
+      ],
+      "packs": [
+        "Approved Ops: 2026"
+      ]
+    },
+    {
+      "id": "ACTION-CRIT-2026-INITIATE-TRANSMISSION",
+      "type": "mission",
+      "seq": 303,
+      "AP": 1,
+      "name": "Initiate Transmission",
+      "description": null,
+      "effects": [
+        "One objective marker the active operative controls is transmitting until the start of the next turning point."
+      ],
+      "conditions": [
+        "An operative cannot perform this action during the first turning point, or while within control range of an enemy operative."
+      ],
+      "packs": [
+        "Approved Ops: 2026"
+      ]
+    },
+    {
+      "id": "ACTION-TAC-2026-SABOTAGE",
+      "type": "mission",
+      "seq": 304,
+      "AP": 1,
+      "name": "Sabotage",
+      "description": null,
+      "effects": [
+        "Place one of your Sabotage mission markers within the active operative's control range, wholly within your opponent's territory, and within 1\" of Heavy terrain. It cannot be the same terrain feature that's within 1\" of another of your Sabotage mission markers, or in the same room if it's in a killzone that uses the close quarters rules (e.g. Killzone: Tomb World)."
+      ],
+      "conditions": [
+        "An operative cannot perform this action during the first turning point, while within control range of an enemy operative, or if friendly operatives have already performed this action twice."
+      ],
+      "packs": [
+        "Approved Ops: 2026"
+      ]
+    },
+    {
+      "id": "ACTION-TAC-2026-PLACE-DEVICE",
+      "type": "mission",
+      "seq": 305,
+      "AP": 1,
+      "name": "Place Device",
+      "description": null,
+      "effects": [
+        "Place one of your Device mission markers within the active operative's control range."
+      ],
+      "conditions": [
+        "An operative cannot perform this action during the first turning point, while within control range of an enemy operative, or if there are already two of your Device mission markers in the killzone or being carried."
+      ],
+      "packs": [
+        "Approved Ops: 2026"
+      ]
+    },
+    {
+      "id": "ACTION-TAC-2026-INTERCEPT-ENEMY-PLANS",
+      "type": "mission",
+      "seq": 306,
+      "AP": 1,
+      "name": "Intercept Enemy Plans",
+      "description": null,
+      "effects": [
+        "Select one enemy operative that's a valid target for and within 3\" of the active operative. That enemy operative is intercepted until the end of the turning point and the active operative is now carrying one of your Plan mission markers."
+      ],
+      "conditions": [
+        "An operative cannot perform this action during the first turning point, while within control range of an enemy operative, if it's already carrying a marker, if friendly operatives have already performed this action twice during the turning point, or if the selected enemy operative is already intercepted."
+      ],
+      "packs": [
+        "Approved Ops: 2026"
+      ]
+    },
+    {
+      "id": "ACTION-TAC-2026-FLARE",
+      "type": "mission",
+      "seq": 307,
+      "AP": 1,
+      "name": "Flare",
+      "description": null,
+      "effects": [
+        "One of your Flare Site mission markers the active operative contests is fired."
+      ],
+      "conditions": [
+        "An operative cannot perform this action while within control range of an enemy operative, or if that marker has already been fired during the battle."
+      ],
+      "packs": [
+        "Approved Ops: 2026"
+      ]
+    },
+    {
+      "id": "ACTION-TAC-2026-SCAN-ENEMIES",
+      "type": "mission",
+      "seq": 308,
+      "AP": 1,
+      "name": "Scan Enemies",
+      "description": null,
+      "effects": [
+        "Place one of your Scanner mission markers within the active operative's control range.",
+        "That marker gains a number of Scan points equal to the total unmodified APL stat of enemy operatives within 4\" of it."
+      ],
+      "conditions": [
+        "An operative cannot perform this action during the first turning point, while within control range of an enemy operative, while within 6\" of another of your Scanner mission markers, or if friendly operatives have already performed this action twice during this turning point."
+      ],
+      "packs": [
+        "Approved Ops: 2026"
+      ]
+    },
+    {
+      "id": "ACTION-TAC-2026-BLOOD-RITUAL",
+      "type": "mission",
+      "seq": 309,
+      "AP": 1,
+      "name": "Blood Ritual",
+      "description": null,
+      "effects": [
+        "One of your blooded Ceremony mission markers the active operative contests also becomes anointed."
+      ],
+      "conditions": [
+        "An operative cannot perform this action within control range of an enemy operative."
+      ],
+      "packs": [
+        "Approved Ops: 2026"
+      ]
+    },
+    {
+      "id": "ACTION-TAC-2026-CLAIM-TROPHY",
+      "type": "mission",
+      "seq": 310,
+      "AP": 1,
+      "name": "Claim Trophy",
+      "description": null,
+      "effects": [
+        "Remove one of your Trophy markers the active operative controls."
+      ],
+      "conditions": [
+        "An operative cannot perform this action during the first turning point or while within control range of an enemy operative."
+      ],
+      "packs": [
+        "Approved Ops: 2026"
+      ]
+    }
+  ]
+}

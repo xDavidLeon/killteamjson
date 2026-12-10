@@ -434,6 +434,26 @@ def extract_ops_2025(en_doc: dict, es_doc: dict) -> dict:
     return {"locale": "es", "ops": ops}
 
 
+def build_ops_2026() -> dict:
+    c = load_json(EN / "packs" / "ops_2026.json")
+    p = OVER / "packs" / "ops_2026.json"
+    if not p.is_file():
+        return c
+    o = load_json(p)
+    out = copy.deepcopy(c)
+    merge_id_map_array(out["ops"], "id", o.get("ops", {}))
+    merge_id_map_array(out["actions"], "id", o.get("actions", {}))
+    return out
+
+
+def extract_ops_2026(en_doc: dict, es_doc: dict) -> dict:
+    o = extract_ops_2025(en_doc, es_doc)
+    acts = extract_actions_list(en_doc.get("actions", []), es_doc.get("actions", []))
+    if acts:
+        o["actions"] = acts
+    return o
+
+
 def build_packs_actions() -> dict:
     c = load_json(EN / "packs" / "packs_actions.json")
     p = OVER / "packs" / "packs_actions.json"
@@ -638,6 +658,18 @@ def cmd_validate() -> None:
         for oid in load_json(ops_path).get("ops", {}):
             if oid not in en_ids:
                 errs.append(f"ops_2025 overlay: unknown id {oid}")
+    ops26_path = OVER / "packs" / "ops_2026.json"
+    if ops26_path.is_file():
+        en26 = load_json(EN / "packs" / "ops_2026.json")
+        en_ids = {o["id"] for o in en26["ops"]}
+        en_aids = {a["id"] for a in en26["actions"]}
+        doc26 = load_json(ops26_path)
+        for oid in doc26.get("ops", {}):
+            if oid not in en_ids:
+                errs.append(f"ops_2026 overlay: unknown id {oid}")
+        for aid in doc26.get("actions", {}):
+            if aid not in en_aids:
+                errs.append(f"ops_2026 overlay: unknown action id {aid}")
     pa_path = OVER / "packs" / "packs_actions.json"
     if pa_path.is_file():
         en_ids = {a["id"] for a in load_json(EN / "packs" / "packs_actions.json")["actions"]}
@@ -679,6 +711,7 @@ def cmd_build() -> None:
     save_json(ES / "universal_actions.json", build_universal_actions())
     save_json(ES / "universal_equipment.json", build_universal_equipment())
     save_json(ES / "packs" / "ops_2025.json", build_ops_2025())
+    save_json(ES / "packs" / "ops_2026.json", build_ops_2026())
     save_json(ES / "packs" / "packs_actions.json", build_packs_actions())
     save_json(ES / "rules_key.json", build_rules_key())
     save_json(ES / "rules_sequence.json", build_rules_sequence())
@@ -701,6 +734,7 @@ def cmd_extract() -> None:
     save_json(OVER / "universal_equipment.json", extract_universal_equipment(load_json(EN / "universal_equipment.json"), load_json(ES / "universal_equipment.json")))
     (OVER / "packs").mkdir(parents=True, exist_ok=True)
     save_json(OVER / "packs" / "ops_2025.json", extract_ops_2025(load_json(EN / "packs" / "ops_2025.json"), load_json(ES / "packs" / "ops_2025.json")))
+    save_json(OVER / "packs" / "ops_2026.json", extract_ops_2026(load_json(EN / "packs" / "ops_2026.json"), load_json(ES / "packs" / "ops_2026.json")))
     save_json(OVER / "packs" / "packs_actions.json", extract_universal_actions(load_json(EN / "packs" / "packs_actions.json"), load_json(ES / "packs" / "packs_actions.json")))
     rk = extract_rules_key(load_json(EN / "rules_key.json"), load_json(ES / "rules_key.json"))
     save_json(OVER / "rules_key.json", rk)
@@ -727,6 +761,7 @@ def cmd_verify() -> None:
         ("universal_actions.json", lambda: stable_json(build_universal_actions()) == stable_json(load_json(ES / "universal_actions.json"))),
         ("universal_equipment.json", lambda: stable_json(build_universal_equipment()) == stable_json(load_json(ES / "universal_equipment.json"))),
         ("packs/ops_2025.json", lambda: stable_json(build_ops_2025()) == stable_json(load_json(ES / "packs" / "ops_2025.json"))),
+        ("packs/ops_2026.json", lambda: stable_json(build_ops_2026()) == stable_json(load_json(ES / "packs" / "ops_2026.json"))),
         ("packs/packs_actions.json", lambda: stable_json(build_packs_actions()) == stable_json(load_json(ES / "packs" / "packs_actions.json"))),
         ("rules_key.json", lambda: stable_json(build_rules_key()) == stable_json(load_json(ES / "rules_key.json"))),
         ("rules_sequence.json", lambda: stable_json(build_rules_sequence()) == stable_json(load_json(ES / "rules_sequence.json"))),

@@ -1,0 +1,179 @@
+{
+  "locale": "es",
+  "ops": {
+    "OP-CRIT-2026-01": {
+      "title": "Asegurar",
+      "victoryPoints": "Al final de cada punto de inflexión tras el primero:\n - Si algún marcador de objetivo está asegurado por tu comando, obtienes 1PV.\n - Si hay más marcadores de objetivo asegurados por tu comando que por el comando de tu oponente, obtienes 1PV."
+    },
+    "OP-CRIT-2026-02": {
+      "title": "Saquear",
+      "victoryPoints": "Cada vez que un agente amigo realiza la acción de Saquear, obtienes 1PV, hasta un máximo de 2PV por punto de inflexión."
+    },
+    "OP-CRIT-2026-03": {
+      "title": "Transmisión",
+      "victoryPoints": "Al final de cada punto de inflexión tras el primero:\n - Si los agentes amigos controlan algún marcador de objetivo que esté transmitiendo, obtienes 1PV.\n - Si los agentes amigos controlan más marcadores de objetivo que estén transmitiendo que los agentes enemigos, obtienes 1PV.\nNo puedes obtener más de 2PV por esta operación por punto de inflexión."
+    },
+    "OP-TAC-2026-INFILTRATION-01": {
+      "title": "Sabotaje",
+      "reveal": "La primera vez que un agente amigo realiza la acción Sabotear.",
+      "additionalRules": "Al final de cada punto de inflexión, cada uno de tus marcadores de misión de Sabotaje que controlen agentes enemigos queda desactivado hasta que lo controlen agentes amigos.",
+      "victoryPoints": "Al final de cada punto de inflexión tras el primero, tras determinar qué marcadores de Sabotaje están desactivados, ganas 1PV por cada uno de tus marcadores de Sabotaje que no esté desactivado."
+    },
+    "OP-TAC-2026-INFILTRATION-02": {
+      "title": "Colocar dispositivos",
+      "reveal": "La primera vez que un agente amigo realiza la acción Colocar dispositivo.",
+      "additionalRules": "Los agentes pueden realizar la acción Recoger marcador sobre tus marcadores de misión de Dispositivo.\nCada vez que un agente lo hace, ese marcador de misión queda destruido (retíralo de la batalla).",
+      "victoryPoints": "Al final de cada punto de inflexión tras el primero, por cada uno de tus marcadores de misión de Dispositivo que esté en la zona de aniquilación y a 4\" o menos de un agente enemigo que dispute un marcador de objetivo, ganas 1PV.\nNo puede ser el mismo agente enemigo para ambos marcadores de misión de Dispositivo."
+    },
+    "OP-TAC-2026-INFILTRATION-03": {
+      "title": "Interceptar los planes enemigos",
+      "reveal": "La primera vez que un agente amigo realiza la acción Interceptar los planes enemigos.",
+      "victoryPoints": "Al final de cada punto de inflexión, retira tus marcadores de misión de Plan (incluidos los que se estén transportando); por cada uno que controlen agentes amigos cuando lo hagas, ganas 1PV."
+    },
+    "OP-TAC-2026-RECON-01": {
+      "title": "Explorar el terreno",
+      "reveal": "Cuando uses por primera vez este GAMBITO ESTRATÉGICO.",
+      "additionalRules": "Como GAMBITO ESTRATÉGICO en cada punto de inflexión tras el primero, selecciona tres agentes amigos.\nNo puedes seleccionar agentes que se ignoren para la operación de aniquilación. Después, tu oponente selecciona dos de esos agentes para que sean tus exploradores durante el punto de inflexión (si solo hay uno o dos agentes amigos que no estén incapacitados, se convierten automáticamente en tus exploradores).",
+      "victoryPoints": "Al final de cada punto de inflexión tras el primero, si tus dos exploradores están completamente en el territorio de tu oponente, fuera de la zona de control de agentes enemigos y a más de 6\" el uno del otro, ganas 1PV.\nAl final de cada punto de inflexión tras el primero, por cada uno de tus exploradores a 4\" o menos de la zona de despliegue de tu oponente, fuera de la zona de control de agentes enemigos y a más de 6\" el uno del otro, ganas 1PV.\nNo puedes ganar más de 2PV por esta operación en cada punto de inflexión."
+    },
+    "OP-TAC-2026-RECON-02": {
+      "title": "Señal de bengala",
+      "reveal": "Cuando uses por primera vez este GAMBITO ESTRATÉGICO.",
+      "additionalRules": "Como GAMBITO ESTRATÉGICO en cada punto de inflexión tras el primero, coloca dos de tus marcadores de misión de Punto de bengala:\n - Completamente en el territorio de tu oponente\n - A más de 2\" de la línea central y de los bordes neutrales de la zona de aniquilación\n - A más de 3\" de tus otros marcadores de Punto de bengala",
+      "victoryPoints": "Cada vez que se dispara uno de tus marcadores de misión de Punto de bengala, ganas 1PV.\nNo puedes ganar más de 2PV por esta operación en cada punto de inflexión."
+    },
+    "OP-TAC-2026-RECON-03": {
+      "title": "Escanear la posición enemiga",
+      "reveal": "La primera vez que un agente amigo realiza la acción Escanear enemigos.",
+      "victoryPoints": "Al final de cada punto de inflexión tras el primero, puedes retirar cualquiera de tus marcadores de misión de Escáner que controlen agentes amigos. Si el total de puntos de Escaneo de esos marcadores de misión era 6 o más, ganas 1PV. Si el total era 8 o más, ganas 2PV en su lugar."
+    },
+    "OP-TAC-2026-SECURITY-01": {
+      "title": "Buscadores",
+      "reveal": "Cuando uses por primera vez este GAMBITO ESTRATÉGICO.",
+      "additionalRules": "Como GAMBITO ESTRATÉGICO en cada punto de inflexión tras el primero, selecciona tres agentes amigos.\nNo puedes seleccionar agentes que se ignoren para la operación de aniquilación. Después, tu oponente selecciona dos de esos agentes para que sean tus buscadores durante el punto de inflexión (si solo hay uno o dos agentes amigos que no estén incapacitados, se convierten automáticamente en tus buscadores).",
+      "victoryPoints": "Al final de cada punto de inflexión, por cada marcador de objetivo disputado por uno o más agentes buscadores amigos que no estén en la zona de control de agentes enemigos, ganas 1PV. Ten en cuenta que cada buscador debe disputar un objetivo distinto para ganar 2PV por esta operación."
+    },
+    "OP-TAC-2026-SECURITY-02": {
+      "title": "Asegurar el perímetro",
+      "reveal": "Como GAMBITO ESTRATÉGICO en el segundo punto de inflexión.",
+      "victoryPoints": "Al final de cada punto de inflexión tras el primero, si ningún agente enemigo está completamente en tu territorio, ganas 1PV.\nAl final de cada punto de inflexión tras el primero, si el atributo LPA total de los agentes amigos a 1\" o menos de la línea central es mayor que el de los agentes enemigos, ganas 1PV."
+    },
+    "OP-TAC-2026-SECURITY-03": {
+      "title": "Ritual",
+      "reveal": "Cuando uses por primera vez este GAMBITO ESTRATÉGICO.",
+      "additionalRules": "Como GAMBITO ESTRATÉGICO en el segundo punto de inflexión, coloca tu marcador de misión de Lugar ritual en la zona de aniquilación. Debe colocarse completamente en el territorio de tu oponente y no puede estar a 5\" o menos de un borde neutral de la zona de aniquilación.\nAl determinar el control de tu marcador de Lugar ritual, ignora a los agentes amigos que estén en la zona de control de agentes enemigos (tu oponente determina el control con normalidad).",
+      "victoryPoints": "Al final de cada punto de inflexión tras el primero, si los agentes amigos controlan tu marcador de misión de Lugar ritual, ganas 1PV; si esto se cumple y ningún agente enemigo disputa ese marcador, ganas 1PV adicional."
+    },
+    "OP-TAC-2026-SEEKANDDESTROY-01": {
+      "title": "Objetivo a eliminar",
+      "reveal": "Cuando uses por primera vez este GAMBITO ESTRATÉGICO.",
+      "additionalRules": "Como GAMBITO ESTRATÉGICO en cada punto de inflexión tras el primero, selecciona tres agentes enemigos.\nNo puedes seleccionar agentes que se ignoren para la operación de aniquilación. Después, tu oponente selecciona dos de esos agentes para que sean tus objetivos durante el punto de inflexión (si solo hay uno o dos agentes enemigos que no estén incapacitados, se convierten automáticamente en tus objetivos).",
+      "victoryPoints": "Cada vez que un agente amigo incapacita a uno de tus objetivos de este punto de inflexión, ganas 1PV."
+    },
+    "OP-TAC-2026-SEEKANDDESTROY-02": {
+      "title": "Ritos de sangre",
+      "reveal": "Cuando uses por primera vez este GAMBITO ESTRATÉGICO.",
+      "additionalRules": "Como GAMBITO ESTRATÉGICO en el segundo punto de inflexión, coloca tus tres marcadores de misión de Ceremonia en la zona de aniquilación. No pueden colocarse a 4\" o menos unos de otros.\nCada vez que un agente enemigo que no se ignore para la operación de aniquilación es incapacitado, selecciona uno de tus marcadores de misión de Ceremonia a 3\" o menos de él que no esté ensangrentado para que quede ensangrentado.",
+      "victoryPoints": "Al final de la batalla, por cada uno de tus marcadores de misión de Ritual que esté ensangrentado, ganas 1PV.\nPor cada uno de esos marcadores que además esté ungido, ganas 1PV adicional."
+    },
+    "OP-TAC-2026-SEEKANDDESTROY-03": {
+      "title": "Trofeos",
+      "reveal": "La primera vez que colocas un marcador de Trofeo.",
+      "additionalRules": "Hasta seis veces por batalla, cada vez que cualquier agente enemigo que no se ignore para la operación de aniquilación es incapacitado, puedes usar esta regla. Si lo haces, antes de retirarlo de la zona de aniquilación, coloca uno de tus marcadores de misión de Trofeo en su zona de control.",
+      "victoryPoints": "Cada vez que un agente amigo realiza la acción Reclamar trofeo, ganas 1PV.\nNo puedes ganar más de 2PV por esta operación en cada punto de inflexión."
+    }
+  },
+  "actions": {
+    "ACTION-CRIT-2026-SECURE": {
+      "name": "Asegurar",
+      "effects": [
+        "Un marcador de objetivo que controle el agente activo queda asegurado por tu comando hasta que el comando enemigo asegure ese marcador de objetivo."
+      ],
+      "conditions": [
+        "Un agente no puede realizar esta acción durante el primer punto de inflexión, o estando en la zona de control de un agente enemigo."
+      ]
+    },
+    "ACTION-CRIT-2026-LOOT": {
+      "name": "Saquear",
+      "effects": [
+        "Un marcador de objetivo que controle el agente activo queda saqueado."
+      ],
+      "conditions": [
+        "Un agente no puede realizar esta acción durante el primer punto de inflexión, estando en la zona de control de un agente enemigo, o si ese marcador de objetivo ya ha sido saqueado durante este punto de inflexión."
+      ]
+    },
+    "ACTION-CRIT-2026-INITIATE-TRANSMISSION": {
+      "name": "Iniciar transmisión",
+      "effects": [
+        "Un marcador de objetivo que controle el agente activo está transmitiendo hasta el inicio del siguiente punto de inflexión."
+      ],
+      "conditions": [
+        "Un agente no puede realizar esta acción durante el primer punto de inflexión, o estando en la zona de control de un agente enemigo."
+      ]
+    },
+    "ACTION-TAC-2026-SABOTAGE": {
+      "name": "Sabotear",
+      "effects": [
+        "Coloca uno de tus marcadores de misión de Sabotaje en la zona de control del agente activo, completamente en el territorio de tu oponente y a 1\" o menos de terreno Pesado. No puede ser el mismo elemento de terreno que esté a 1\" o menos de otro de tus marcadores de misión de Sabotaje, ni la misma sala si está en una zona de aniquilación que use las reglas de combate en espacios reducidos (p. ej., Zona de aniquilación: Mundo tumba)."
+      ],
+      "conditions": [
+        "Un agente no puede realizar esta acción durante el primer punto de inflexión, estando en la zona de control de un agente enemigo, o si los agentes amigos ya han realizado esta acción dos veces."
+      ]
+    },
+    "ACTION-TAC-2026-PLACE-DEVICE": {
+      "name": "Colocar dispositivo",
+      "effects": [
+        "Coloca uno de tus marcadores de misión de Dispositivo en la zona de control del agente activo."
+      ],
+      "conditions": [
+        "Un agente no puede realizar esta acción durante el primer punto de inflexión, estando en la zona de control de un agente enemigo, o si ya hay dos de tus marcadores de misión de Dispositivo en la zona de aniquilación o siendo transportados."
+      ]
+    },
+    "ACTION-TAC-2026-INTERCEPT-ENEMY-PLANS": {
+      "name": "Interceptar los planes enemigos",
+      "effects": [
+        "Selecciona un agente enemigo que sea un objetivo válido para el agente activo y esté a 3\" o menos de él. Ese agente enemigo queda interceptado hasta el final del punto de inflexión y el agente activo pasa a transportar uno de tus marcadores de misión de Plan."
+      ],
+      "conditions": [
+        "Un agente no puede realizar esta acción durante el primer punto de inflexión, estando en la zona de control de un agente enemigo, si ya transporta un marcador, si los agentes amigos ya han realizado esta acción dos veces durante el punto de inflexión, o si el agente enemigo seleccionado ya está interceptado."
+      ]
+    },
+    "ACTION-TAC-2026-FLARE": {
+      "name": "Bengala",
+      "effects": [
+        "Se dispara uno de tus marcadores de misión de Punto de bengala que dispute el agente activo."
+      ],
+      "conditions": [
+        "Un agente no puede realizar esta acción estando en la zona de control de un agente enemigo, o si ese marcador ya se ha disparado durante la batalla."
+      ]
+    },
+    "ACTION-TAC-2026-SCAN-ENEMIES": {
+      "name": "Escanear enemigos",
+      "effects": [
+        "Coloca uno de tus marcadores de misión de Escáner en la zona de control del agente activo.",
+        "Ese marcador obtiene un número de puntos de Escaneo igual al atributo LPA total sin modificar de los agentes enemigos a 4\" o menos de él."
+      ],
+      "conditions": [
+        "Un agente no puede realizar esta acción durante el primer punto de inflexión, estando en la zona de control de un agente enemigo, estando a 6\" o menos de otro de tus marcadores de misión de Escáner, o si los agentes amigos ya han realizado esta acción dos veces durante este punto de inflexión."
+      ]
+    },
+    "ACTION-TAC-2026-BLOOD-RITUAL": {
+      "name": "Ritual de sangre",
+      "effects": [
+        "Uno de tus marcadores de misión de Ceremonia ensangrentados que dispute el agente activo queda además ungido."
+      ],
+      "conditions": [
+        "Un agente no puede realizar esta acción estando en la zona de control de un agente enemigo."
+      ]
+    },
+    "ACTION-TAC-2026-CLAIM-TROPHY": {
+      "name": "Reclamar trofeo",
+      "effects": [
+        "Retira uno de tus marcadores de Trofeo que controle el agente activo."
+      ],
+      "conditions": [
+        "Un agente no puede realizar esta acción durante el primer punto de inflexión o estando en la zona de control de un agente enemigo."
+      ]
+    }
+  }
+}
