@@ -1,0 +1,370 @@
+{
+  "killteamId": "ORK-NOBZ",
+  "locale": "es",
+  "team": {
+    "killteamName": "Peña de Noblez",
+    "description": "Las Peñas de Noblez las forman los orkos más duros, furiosos y letales de un Kaudillo. Cada miembro de semejante reunión es un bruto salvaje que se ha abierto paso a golpes hasta hacerse con el control de su propia peña, antes de ser juntado de cualquier manera con otros asesinos igual de formidables, cada uno con sus métodos favoritos de sembrar la destrucción.",
+    "composition": "Un equipo de exterminio PEÑA DE NOBLEZ está compuesto por:\n\n- 1 agente PEÑA DE NOBLEZ JEFE MATÓN con una opción de cada una de las siguientes:\n  - Rebanadora perzonalizada o garra d'energía\n  - Kombi-kobete o akribillador perzonalizado\n  - O la siguiente opción:\n    - Akribillador pezado perzonalizado; pinchatontoz\n- 1 agente PEÑA DE NOBLEZ GROT BOMBARDERO\n- 1 agente PEÑA DE NOBLEZ GROT ARMERO\n- 1 agente PEÑA DE NOBLEZ GROT KUCHILLERO\n- 4 agentes PEÑA DE NOBLEZ elegidos de la siguiente lista:\n  - NOBLE JEFE con una opción de cada una de las siguientes:\n    - Rebanadora perzonalizada o garra d'energía\n    - Kombi-kobete o akribillador perzonalizado\n  - JEFE DAKKA\n  - JEFE TAJADOR\n  - JEFE GARRA\n  - JEFE ATIZADOR con una de las siguientes opciones:\n    - Kombi-kobete; partejetaz\n    - Akribillador perzonalizado; partejetaz\n  - JEFE ACHICHARRADOR\n\nSalvo los agentes NOBLE JEFE, tu equipo de exterminio solo puede incluir a cada agente de esta lista una vez."
+  },
+  "ploys": {
+    "ORK-NOBZ-S-DDD": {
+      "ployName": "¡Dakka! ¡Dakka! ¡Dakka!",
+      "description": "Las armas a distancia de los agentes PEÑA DE NOBLEZ amigos tienen la regla de armas Castigadora."
+    },
+    "ORK-NOBZ-S-WAAAGH": {
+      "ployName": "¡Waaagh!",
+      "description": "Las armas de combate de los agentes PEÑA DE NOBLEZ amigos tienen la regla de armas Equilibrada."
+    },
+    "ORK-NOBZ-S-GSI": {
+      "ployName": "Al turrón",
+      "description": "Un agente PEÑA DE NOBLEZ amigo que tenga una orden de Trabarse (salvo GROT) puede realizar inmediatamente una de las siguientes acciones gratuitas:\n- Combatir.\n- Tajar (solo JEFE TAJADOR).\n- Atizar (solo JEFE ATIZADOR)."
+    },
+    "ORK-NOBZ-S-OINB": {
+      "ployName": "A loz orkoz nunka ze loz vence",
+      "description": "Siempre que un agente dispare contra un agente PEÑA DE NOBLEZ amigo (salvo GROT):\n- Por cada dado de ataque que se guarde sin tirarlo durante esa secuencia, puedes guardar uno de tus dados de defensa sin tirarlo como el mismo tipo de éxito (es decir, normal o crítico). Incluye en este recuento las salvaciones por cobertura guardadas, y no puedes guardar más dados de los que hayas reunido.\n- Por cada dado de ataque que se repita durante esa secuencia, puedes repetir uno de tus dados de defensa.\n- Por cada dado de ataque fallado que se guarde como éxito durante esa secuencia (p. ej. como resultado de la regla de armas Castigadora), puedes guardar uno de tus fallos como el mismo tipo de éxito (es decir, normal o crítico)."
+    },
+    "ORK-NOBZ-T-UFAS": {
+      "ployName": "Con ganaz de bronka",
+      "description": "Usa este ardid de tiroteo al final de una acción Combatir o Disparar de un agente enemigo en la que se haya infligido daño a un agente PEÑA DE NOBLEZ amigo (salvo GROT) sin incapacitarlo. Si ese agente amigo tiene una orden de Trabarse y es visible para ese agente enemigo y está a 2\" o menos de él, inflige D3+1 daños a ese agente enemigo."
+    },
+    "ORK-NOBZ-T-LG": {
+      "ployName": "Grot con zuerte",
+      "description": "Usa este ardid de tiroteo después de tirar tus dados de ataque o de defensa por un agente PEÑA DE NOBLEZ GROT amigo, antes de repetir ninguno de ellos. Puedes cambiar uno de esos dados para que coincida con el resultado de otro de esa secuencia (incluidos los de tu oponente); después debes descartar todos tus fallos (no pueden repetirse ni guardarse como éxito si no lo son, p. ej. como resultado de la regla de armas Castigadora)."
+    },
+    "ORK-NOBZ-T-DU": {
+      "ployName": "Zakudir",
+      "description": "Usa este ardid de tiroteo cuando un agente PEÑA DE NOBLEZ amigo (salvo GROT) esté combatiendo, al final del paso de Tirar dados de ataque. Los jugadores no pueden bloquear durante esa secuencia."
+    },
+    "ORK-NOBZ-T-EWG": {
+      "ployName": "¡Allá vamoz!",
+      "description": "Usa este ardid de tiroteo durante la activación de un agente PEÑA DE NOBLEZ amigo (salvo GROT), después de que haya realizado la acción Cargar y haya incapacitado a un agente enemigo durante la acción Combatir, y ya no esté en la zona de control de agentes enemigos. Ese agente amigo puede realizar inmediatamente una acción Cargar gratuita usando la distancia de movimiento que le quedara de esa primera acción Cargar. Para ello, ese agente puede realizar dos acciones Cargar durante su activación. El agente no puede haber realizado ninguna otra acción durante esta activación (pero puede hacerlo después de resolver la acción Cargar gratuita)."
+    }
+  },
+  "equipments": {
+    "ORK-NOBZ-EQ-BP": {
+      "eqName": "Eztandartez de jefe",
+      "description": "Puedes ignorar cualquier cambio en el atributo LPA de los agentes PEÑA DE NOBLEZ amigos, y el atributo Impactar de sus armas no puede ser peor que 5+. Esto excluye a los agentes GROT."
+    },
+    "ORK-NOBZ-EQ-SS": {
+      "eqName": "Garrapato karroñero",
+      "description": "Siempre que se active un agente enemigo mientras sea visible para un agente PEÑA DE NOBLEZ amigo (salvo GROT) y esté a 6\" o menos de él, puedes usar esta regla. Si lo haces, tira un D6. Si el resultado es superior al atributo LPA de ese agente enemigo, resta 1 a su atributo LPA hasta el final de esa activación y no puedes usar esta regla durante el resto de la batalla."
+    },
+    "ORK-NOBZ-EQ-MS": {
+      "eqName": "Ezpezial del Mek",
+      "description": "Una vez por punto de inflexión, cuando un agente PEÑA DE NOBLEZ amigo realice la acción Disparar y selecciones un arma akribillador (salvo el akribillador pezado perzonalizado) o una piztola, puedes usar esta regla. Si lo haces:\n- Hasta el final de esa acción, suma 1 a ambos atributos de Daño de esa arma.\n- Por cada dado de ataque que descartes como fallo, inflige 1 daño a ese agente al final de esa acción.\n\nNo puedes usar esta regla al repetir una secuencia de disparo mediante la regla ¡Déjame probar eze! del agente GROT ARMERO."
+    },
+    "ORK-NOBZ-EQ-EA": {
+      "eqName": "Armadura pezada",
+      "description": "Resta 1\" al atributo Movimiento de los agentes PEÑA DE NOBLEZ amigos y mejora en 1 su atributo Salvación. Esto excluye a los agentes GROT."
+    }
+  },
+  "teamAbilities": {
+    "ORK-NOBZ-TA-MMR": {
+      "abilityName": "El máz fuerte manda",
+      "description": "Cada agente PEÑA DE NOBLEZ amigo (salvo GROT) puede realizar dos acciones Combatir durante cada una de sus activaciones.\n\nSiempre que se fuera a infligir daño a un agente PEÑA DE NOBLEZ amigo (salvo GROT), o cuando reúnas tus dados de ataque o de defensa para él, puedes hacer cada una de las siguientes cosas:\n- Si tiene una orden de Ocultarse, puedes cambiarla a Trabarse.\n- Puede obtener una de tus fichas de Kabreo (si no tiene ya una).\n\nSiempre que se inflija daño a un agente PEÑA DE NOBLEZ amigo que tenga una orden de Trabarse (salvo el de la regla de armas Devastadora y el Daño crítico de un dado de ataque), puedes retirar su ficha de Kabreo para ignorar D6 de ese daño.\n\nSiempre que un agente PEÑA DE NOBLEZ amigo que tenga una orden de Trabarse esté combatiendo o contraatacando y golpees, puedes retirar su ficha de Kabreo para infligir D3 daños adicionales.\n\nUn agente no puede obtener fichas de Kabreo y que se le retiren durante la misma acción (o viceversa)."
+    },
+    "ORK-NOBZ-TA-AR": {
+      "abilityName": "Kanijo munizionero",
+      "description": "Siempre que un agente PEÑA DE NOBLEZ GROT amigo tenga una orden de Ocultarse y esté en cobertura, no puede ser seleccionado como objetivo válido, lo que tiene prioridad sobre todas las demás reglas (p. ej. Buscadora, terreno Aventajado) excepto estar a 2\" o menos.\n\nSiempre que un agente PEÑA DE NOBLEZ amigo (salvo GROT) sea visible para un agente PEÑA DE NOBLEZ GROT amigo y esté a 3\" o menos de él, ese primer agente amigo puede realizar dos acciones Disparar durante cada una de sus activaciones, pero debe seleccionarse un arma akribillador para al menos una de ellas.\n\nUn arma akribillador es cualquier arma a distancia (o perfil de arma) que incluya «akribillador» en su nombre, p. ej. akribillador perzonalizado, kombi-kobete (akribillador), etc. Ten en cuenta que el perfil kombi-kobete (kobete) no es un arma akribillador."
+    }
+  },
+  "opTypes": {
+    "ORK-NOBZ-KILLA": {
+      "opTypeName": "Jefe Matón",
+      "weapons": {
+        "ORK-NOBZ-KILLA-KR": {
+          "wepName": "Kombi-kobete",
+          "profiles": {
+            "ORK-NOBZ-KILLA-KR-0": {
+              "profileName": "Kobete"
+            },
+            "ORK-NOBZ-KILLA-KR-1": {
+              "profileName": "Akribillador"
+            }
+          }
+        },
+        "ORK-NOBZ-KILLA-KBS": {
+          "wepName": "Akribillador pezado perzonalizado",
+          "profiles": {
+            "ORK-NOBZ-KILLA-KBS-0": {
+              "profileName": "Concentrado"
+            },
+            "ORK-NOBZ-KILLA-KBS-1": {
+              "profileName": "Barrido"
+            }
+          }
+        },
+        "ORK-NOBZ-KILLA-KS": {
+          "wepName": "Akribillador perzonalizado"
+        },
+        "ORK-NOBZ-KILLA-GS": {
+          "wepName": "Pinchatontoz"
+        },
+        "ORK-NOBZ-KILLA-KC": {
+          "wepName": "Rebanadora perzonalizada"
+        },
+        "ORK-NOBZ-KILLA-PK": {
+          "wepName": "Garra d'energía"
+        }
+      },
+      "abilities": {
+        "ORK-NOBZ-KILLA-A-SMA": {
+          "abilityName": "¡Dejad de hazer el tonto!",
+          "description": "APOYO. GAMBITO ESTRATÉGICO si este agente está en la zona de aniquilación. Selecciona un agente PEÑA DE NOBLEZ amigo (salvo GROT) visible para este agente y a 6\" o menos de él para que obtenga una de tus fichas de Kabreo (si no tiene ya una)."
+        },
+        "ORK-NOBZ-KILLA-A-GM": {
+          "abilityName": "Amenaza verde",
+          "description": "Una vez por batalla puedes hacer una de las siguientes cosas:\n- Cuando este agente esté combatiendo, después de resolver tu primer dado de ataque durante esa secuencia, puedes resolver otro inmediatamente (antes que tu oponente). No puedes retirar la ficha de Kabreo de este agente (si la tiene) para ninguno de esos dados.\n- Cuando este agente esté disparando con un arma akribillador, después de tirar tus dados de ataque pero antes de repetir tiradas, por cada éxito que guardes de tu primera tirada puedes reunir y tirar un dado de ataque adicional; durante esa secuencia tus dados de ataque no pueden repetirse ni guardarse como éxito si no lo son (p. ej. como resultado de la regla de armas Castigadora)."
+        }
+      }
+    },
+    "ORK-NOBZ-BOSS": {
+      "opTypeName": "Noble Jefe",
+      "weapons": {
+        "ORK-NOBZ-BOSS-KR": {
+          "wepName": "Kombi-kobete",
+          "profiles": {
+            "ORK-NOBZ-BOSS-KR-0": {
+              "profileName": "Kobete"
+            },
+            "ORK-NOBZ-BOSS-KR-1": {
+              "profileName": "Akribillador"
+            }
+          }
+        },
+        "ORK-NOBZ-BOSS-KS": {
+          "wepName": "Akribillador perzonalizado"
+        },
+        "ORK-NOBZ-BOSS-KC": {
+          "wepName": "Rebanadora perzonalizada"
+        },
+        "ORK-NOBZ-BOSS-PK": {
+          "wepName": "Garra d'energía"
+        }
+      },
+      "abilities": {
+        "ORK-NOBZ-BOSS-A-KUS": {
+          "abilityName": "Perzonalizado",
+          "description": "Al final del paso de Seleccionar agentes, si uno o más de estos agentes son seleccionados para el despliegue, selecciona una de las siguientes reglas de armas para que la tengan sus rebanadoras perzonalizadas (si las hay) durante la batalla: Brutal, Letal 5+, Desgarradora. Ten en cuenta que se hace una única selección para todos los agentes PEÑA DE NOBLEZ NOBLE JEFE amigos."
+        }
+      }
+    },
+    "ORK-NOBZ-DAKKA": {
+      "opTypeName": "Jefe Dakka",
+      "weapons": {
+        "ORK-NOBZ-DAKKA-KSS": {
+          "wepName": "Akribilladorez perzonalizadoz",
+          "profiles": {
+            "ORK-NOBZ-DAKKA-KSS-0": {
+              "profileName": "Concentrado"
+            },
+            "ORK-NOBZ-DAKKA-KSS-1": {
+              "profileName": "Salva"
+            },
+            "ORK-NOBZ-DAKKA-KSS-2": {
+              "profileName": "Rociada"
+            }
+          }
+        },
+        "ORK-NOBZ-DAKKA-FI": {
+          "wepName": "Puñoz"
+        }
+      },
+      "abilities": {}
+    },
+    "ORK-NOBZ-HACKA": {
+      "opTypeName": "Jefe Tajador",
+      "weapons": {
+        "ORK-NOBZ-HACKA-SL": {
+          "wepName": "Piztola"
+        },
+        "ORK-NOBZ-HACKA-UC": {
+          "wepName": "Rebanadora enorme"
+        }
+      },
+      "abilities": {
+        "ORK-NOBZ-HACKA-A-AU": {
+          "abilityName": "Bien blindao",
+          "description": "Siempre que un agente enemigo dispare contra este agente, o este agente esté combatiendo o contraatacando, tu oponente no puede guardar resultados de dados de ataque inferiores a 6 como éxitos críticos (p. ej. como resultado de las reglas de armas Letal, Desgarradora o Severa)."
+        }
+      },
+      "actions": {
+        "ORK-NOBZ-HACKA-ACT-HACK": {
+          "name": "Tajar",
+          "effects": [
+            "Inflige 2D3 daños a cada otro agente visible para este agente y a 2\" o menos de él, en el orden que elijas (tira por separado para cada uno)."
+          ],
+          "conditions": [
+            "A efectos de las restricciones de acciones y de realizar dos acciones Combatir según la regla de facción El máz fuerte manda, esta acción se considera una acción Combatir. Este agente no puede realizar esta acción mientras tenga una orden de Ocultarse."
+          ]
+        }
+      }
+    },
+    "ORK-NOBZ-KLAW": {
+      "opTypeName": "Jefe Garra",
+      "weapons": {
+        "ORK-NOBZ-KLAW-PKS": {
+          "wepName": "Garraz d'energía"
+        }
+      },
+      "abilities": {
+        "ORK-NOBZ-KLAW-A-GE": {
+          "abilityName": "¡Agárraloz!",
+          "description": "Siempre que un agente enemigo fuera a realizar la acción Retroceder mientras esté en la zona de control de este agente, puedes usar esta regla. Si lo haces, tira un D6 y suma 1 al resultado por cada una de las siguientes condiciones que se cumpla:\n- Ese agente enemigo tiene un atributo Heridas de 8 o menos.\n- Este agente ha infligido daño a ese agente enemigo durante la batalla con sus garraz d'energía.\n\nCon un 4+, ese agente enemigo no puede realizar esa acción durante esa activación/reacción (los PA gastados en ella no se devuelven)."
+        },
+        "ORK-NOBZ-KLAW-A-KH": {
+          "abilityName": "Manoz de garra",
+          "description": "Este agente no puede realizar ninguna acción que no sea Brecha (Zona de aniquilación: Mundo Necrópolis), Cargar, Correr, Retroceder, Combatir, Operar escotilla y Reposicionarse. No puede usar ningún arma que no esté en su ficha de datos."
+        }
+      }
+    },
+    "ORK-NOBZ-KLOB": {
+      "opTypeName": "Jefe Atizador",
+      "weapons": {
+        "ORK-NOBZ-KLOB-KR": {
+          "wepName": "Kombi-kobete",
+          "profiles": {
+            "ORK-NOBZ-KLOB-KR-0": {
+              "profileName": "Kobete"
+            },
+            "ORK-NOBZ-KLOB-KR-1": {
+              "profileName": "Akribillador"
+            }
+          }
+        },
+        "ORK-NOBZ-KLOB-KS": {
+          "wepName": "Akribillador perzonalizado"
+        },
+        "ORK-NOBZ-KLOB-GOB": {
+          "wepName": "Partejetaz"
+        }
+      },
+      "abilities": {
+        "ORK-NOBZ-KLOB-A-AG": {
+          "abilityName": "Tío duro",
+          "description": "Siempre que este agente esté combatiendo o contraatacando, el Daño normal y crítico de 3 o más le inflige 1 daño menos."
+        }
+      },
+      "actions": {
+        "ORK-NOBZ-KLOB-ACT-KLOBBER": {
+          "name": "Atizar",
+          "effects": [
+            "Selecciona un agente enemigo en la zona de control de este agente. Inflígele D3 daños y, hasta el final de su siguiente activación, resta 1 a su atributo LPA y está atizado.",
+            "Siempre que un agente enemigo esté atizado, los agentes amigos pueden entrar en su zona de control y salir de ella, y tener únicamente agentes enemigos atizados en su zona de control no impide a los agentes amigos realizar las acciones Cargar, Correr y Reposicionarse."
+          ],
+          "conditions": [
+            "A efectos de las restricciones de acciones y de realizar dos acciones Combatir según la regla de facción El máz fuerte manda, esta acción se considera una acción Combatir. Este agente no puede realizar esta acción mientras tenga una orden de Ocultarse."
+          ]
+        }
+      }
+    },
+    "ORK-NOBZ-SKOR": {
+      "opTypeName": "Jefe Achicharrador",
+      "weapons": {
+        "ORK-NOBZ-SKOR-BS": {
+          "wepName": "Gran achicharrador",
+          "profiles": {
+            "ORK-NOBZ-SKOR-BS-0": {
+              "profileName": "Kemar"
+            },
+            "ORK-NOBZ-SKOR-BS-1": {
+              "profileName": "Concentrado"
+            },
+            "ORK-NOBZ-SKOR-BS-2": {
+              "profileName": "Ráfaga"
+            }
+          }
+        },
+        "ORK-NOBZ-SKOR-FT": {
+          "wepName": "Depózito de kombuztible"
+        },
+        "ORK-NOBZ-SKOR-SL": {
+          "wepName": "Piztola"
+        },
+        "ORK-NOBZ-SKOR-GS": {
+          "wepName": "Pinchatontoz"
+        }
+      },
+      "abilities": {}
+    },
+    "ORK-NOBZ-BOMB": {
+      "opTypeName": "Grot Bombardero",
+      "weapons": {
+        "ORK-NOBZ-BOMB-BOB": {
+          "wepName": "Zaco de bombaz"
+        },
+        "ORK-NOBZ-BOMB-SL": {
+          "wepName": "Piztola"
+        },
+        "ORK-NOBZ-BOMB-FI": {
+          "wepName": "Puñoz"
+        }
+      },
+      "abilities": {
+        "ORK-NOBZ-BOMB-A-ES": {
+          "abilityName": "Paloz explozivoz",
+          "description": "Este agente puede usar granadas frag y krak (ver equipo universal, y ten en cuenta que esta regla no mejora el atributo Impactar, a diferencia de Granadero y reglas similares de otros agentes). Hacerlo no cuenta para los usos limitados que tengas (es decir, si también seleccionas esas granadas del equipo para otros agentes). Si este agente realiza la acción Disparar y se selecciona su arma a distancia zaco de bombaz, pierde esta regla durante el resto de la batalla."
+        },
+        "ORK-NOBZ-BOMB-A-BOOM": {
+          "abilityName": "¡Bum!",
+          "description": "Si este agente queda incapacitado durante una batalla en la que no haya usado su zaco de bombaz, tira un D6, o dos D6 si lo deseas. Si algún resultado es un 4+, este agente realiza una acción Disparar gratuita con su zaco de bombaz antes de ser retirado de la zona de aniquilación (si es necesario, cambia su orden para hacerlo). Este agente puede realizar la acción Disparar con esta arma mientras esté en la zona de control de un agente enemigo. No selecciones un objetivo válido para esa acción. En su lugar, este agente es siempre el objetivo principal y no puede estar en cobertura ni oscurecido."
+        }
+      }
+    },
+    "ORK-NOBZ-GUN": {
+      "opTypeName": "Grot Armero",
+      "weapons": {
+        "ORK-NOBZ-GUN-KR": {
+          "wepName": "Kombi-kobete",
+          "profiles": {
+            "ORK-NOBZ-GUN-KR-0": {
+              "profileName": "Kobete"
+            },
+            "ORK-NOBZ-GUN-KR-1": {
+              "profileName": "Akribillador"
+            }
+          }
+        },
+        "ORK-NOBZ-GUN-FI": {
+          "wepName": "Puñoz"
+        }
+      },
+      "abilities": {
+        "ORK-NOBZ-GUN-A-ODM": {
+          "abilityName": "¡Eh! ¡Ezo ez mío!",
+          "description": "Siempre que este agente realice una acción Disparar mientras sea visible para un agente PEÑA DE NOBLEZ amigo (salvo GROT) y esté a 6\" o menos de él, si seleccionas un arma de la ficha de datos de este agente para usarla, inflige 2D3 daños a este agente al final de esa acción."
+        },
+        "ORK-NOBZ-GUN-A-LMT": {
+          "abilityName": "¡Déjame probar eze!",
+          "description": "Una vez por punto de inflexión, después de que un agente PEÑA DE NOBLEZ amigo (salvo GROT) visible para este agente y a 3\" o menos de él realice la acción Disparar pero no inflija daño a agentes enemigos durante esa acción, puedes usar esta regla. Si lo haces, repite esa secuencia de disparo con un kombi-kobete (akribillador) de la ficha de datos del agente PEÑA DE NOBLEZ NOBLE JEFE (sigue aplicando cualquier regla pertinente, p. ej. si el agente que dispara está herido). Ten en cuenta que repetir la secuencia no es una acción Disparar adicional."
+        }
+      }
+    },
+    "ORK-NOBZ-KNIFE": {
+      "opTypeName": "Grot Kuchillero",
+      "weapons": {
+        "ORK-NOBZ-KNIFE-KN": {
+          "wepName": "Kuchillo",
+          "profiles": {
+            "ORK-NOBZ-KNIFE-KN-0": {
+              "profileName": "Tajo"
+            },
+            "ORK-NOBZ-KNIFE-KN-1": {
+              "profileName": "Puñalada"
+            }
+          }
+        }
+      },
+      "abilities": {
+        "ORK-NOBZ-KNIFE-A-SN": {
+          "abilityName": "Taimado",
+          "description": "Este agente puede mover a través de agentes enemigos y mover dentro de su zona de control. Puede realizar la acción Cargar mientras tenga una orden de Ocultarse y, durante la acción Cargar, puede salir de la zona de control de agentes enemigos. Ten en cuenta que aun así debe terminar el movimiento cumpliendo todos los requisitos de ese movimiento."
+        },
+        "ORK-NOBZ-KNIFE-A-DF": {
+          "abilityName": "Luchador artero",
+          "description": "Siempre que este agente esté combatiendo o contraatacando, después de que golpees, puedes usar esta regla (antes de que se resuelva el siguiente dado, si lo hay). Si lo haces, termina esa secuencia (se descartan los dados de ataque restantes) y realiza inmediatamente una acción Correr o Retroceder gratuita de hasta 3\" con este agente (después termina la acción Combatir). Este agente puede hacerlo aunque haya realizado una acción que le impida realizar la acción Correr o Retroceder."
+        }
+      }
+    }
+  }
+}

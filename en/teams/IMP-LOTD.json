@@ -1,0 +1,691 @@
+{
+  "factionId": "IMP",
+  "killteamId": "IMP-LOTD",
+  "version": "December '26",
+  "classified": true,
+  "season": "Armageddon",
+  "file": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_legion_of_the_damned-wj2pzgsick-ozvjapek9i.pdf",
+  "killteamName": "Legion Of The Damned",
+  "description": "Reliable accounts of the Legion of the Damned in battle are few and far between. However, the fragmentary reports that do exist are similar in their description of the revenant warriors that comprise their ranks.\nThe Legion of the Damned are said to appear as if materialising from thin air when the Imperium's citizens and soldiers find themselves in greatest peril, wreathed in sulphurous witchfire.",
+  "composition": "A LEGION OF THE DAMNED kill team is composed of:\n\n- 1 LEGION OF THE DAMNED SERGEANT operative with one of the following options:\n  - Bolt pistol; blazing blade\n  - Plasma pistol; chainsword\n- 7 LEGION OF THE DAMNED operatives selected from the following list:\n  - GUNNER with one of the following options:\n    - Bolt pistol; meltagun; spectral weapons\n    - Bolt pistol; plasma gun; spectral weapons\n  - ANCIENT\n  - INCINERATOR\n  - SPECTRAL\n\nOther than SPECTRAL operatives, your kill team can only include each operative on this list once.",
+  "archetypes": [
+    "Seek & Destroy",
+    "Security"
+  ],
+  "ploys": [
+    {
+      "ployId": "IMP-LOTD-S-DB",
+      "killteamId": "IMP-LOTD",
+      "ployType": "S",
+      "seq": 1,
+      "ployName": "Damnation Bolts",
+      "description": "Whenever a friendly LEGION OF THE DAMNED operative is shooting with a bolt pistol or boltgun, if its PYROMORTIS level is equal to or higher than the target's APL stat, that friendly operative's weapons have the Lethal 5+ weapon rule."
+    },
+    {
+      "ployId": "IMP-LOTD-S-BM",
+      "killteamId": "IMP-LOTD",
+      "ployType": "S",
+      "seq": 2,
+      "ployName": "Burning Malice",
+      "description": "You gain a number of Malice points equal to the turning point number (to a maximum of 4). Whenever a friendly LEGION OF THE DAMNED operative is shooting against or fighting against an enemy operative, after you roll your attack dice, but before re-rolls, if the number of your successes is less than that friendly operative's PYROMORTIS level, you can spend one of your Malice points to re-roll one of your attack dice. At the end of the turning point, discard your Malice points."
+    },
+    {
+      "ployId": "IMP-LOTD-S-UR",
+      "killteamId": "IMP-LOTD",
+      "ployType": "S",
+      "seq": 3,
+      "ployName": "Undying Revenants",
+      "description": "One friendly LEGION OF THE DAMNED operative can immediately regain up to x lost wounds. X is that operative's PYROMORTIS level."
+    },
+    {
+      "ployId": "IMP-LOTD-S-SM",
+      "killteamId": "IMP-LOTD",
+      "ployType": "S",
+      "seq": 4,
+      "ployName": "Supernatural Might",
+      "description": "Whenever a friendly LEGION OF THE DAMNED operative is fighting, add 1 to the Atk stat of its melee weapons (to a maximum of 5)."
+    },
+    {
+      "ployId": "IMP-LOTD-T-SF",
+      "killteamId": "IMP-LOTD",
+      "ployType": "T",
+      "seq": 5,
+      "ployName": "Strike Fear",
+      "description": "Use this firefight ploy when a friendly LEGION OF THE DAMNED operative incapacitates an enemy operative. Select one other enemy operative visible to and within 3\" of that incapacitated enemy operative (or vice versa). Subtract 1 from that selected enemy operative's APL stat until the end of its next activation."
+    },
+    {
+      "ployId": "IMP-LOTD-T-EM",
+      "killteamId": "IMP-LOTD",
+      "ployType": "T",
+      "seq": 6,
+      "ployName": "Eternal Martyrs",
+      "description": "Use this firefight ploy at the end of a friendly LEGION OF THE DAMNED operative's activation if it has an Engage order and didn't fail a dematerialise test (Pyromortis faction rule, take that test first if relevant). Inflict D3 PSYCHIC damage on that friendly operative and each enemy operative visible to and within 2\" of it (roll separately for each)."
+    },
+    {
+      "ployId": "IMP-LOTD-T-SPF",
+      "killteamId": "IMP-LOTD",
+      "ployType": "T",
+      "seq": 7,
+      "ployName": "Spectral Forms",
+      "description": "Use this firefight ploy during a friendly LEGION OF THE DAMNED operative's activation, when it performs an action in which it moves. Until the end of that action, subtract 2\" from its Move stat and that operative can move through parts of terrain features as if they weren't there, but must end those moves in a location it can be placed."
+    },
+    {
+      "ployId": "IMP-LOTD-T-TEW",
+      "killteamId": "IMP-LOTD",
+      "ployType": "T",
+      "seq": 8,
+      "ployName": "The Emperor's Wrath",
+      "description": "Use this firefight ploy after rolling your attack dice for a friendly LEGION OF THE DAMNED operative, if it's shooting against, fighting against or retaliating against an enemy operative that's within your territory. That friendly operative's weapons have the Ceaseless weapon rule until the end of that sequence; if it's an activation during which that friendly operative also materialised, its weapons have the Relentless weapon rule until the end of that sequence instead."
+    }
+  ],
+  "equipments": [
+    {
+      "eqId": "IMP-LOTD-EQ-GS",
+      "killteamId": "IMP-LOTD",
+      "seq": 1,
+      "eqName": "Gheist Shells",
+      "description": "Once per turning point, when a friendly LEGION OF THE DAMNED operative is performing the Shoot action and you select a bolt pistol or boltgun, you can use this rule. If you do, until the end of the action, that weapon has the Saturate and 1\" Devastating 1 weapon rules."
+    },
+    {
+      "eqId": "IMP-LOTD-EQ-ITS",
+      "killteamId": "IMP-LOTD",
+      "seq": 2,
+      "eqName": "Imperial Tarot Scryer",
+      "description": "In the Ready step of each Strategy phase, roll three D6: if two or more results are the same, you gain 1CP. Then, if three results are the same, or once you've gained 2CP from this rule, you cannot use this rule for the rest of the battle."
+    },
+    {
+      "eqId": "IMP-LOTD-EQ-SOE",
+      "killteamId": "IMP-LOTD",
+      "seq": 3,
+      "eqName": "Seals Of Execration",
+      "description": "Once per turning point, when a friendly LEGION OF THE DAMNED operative is shooting, fighting or retaliating, if you roll two or more fails, you can discard one of them to retain another as a normal success instead."
+    },
+    {
+      "eqId": "IMP-LOTD-EQ-GF",
+      "killteamId": "IMP-LOTD",
+      "seq": 4,
+      "eqName": "Ghostly Flames",
+      "description": "Once per turning point, when an enemy operative ends the Charge action with friendly LEGION OF THE DAMNED operatives within its control range, you can use this rule. If you do, inflict D3 damage on that enemy operative."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "abilityId": "IMP-LOTD-TA-AITON",
+      "abilityName": "Arrive In Time Of Need",
+      "description": "When setting up a LEGION OF THE DAMNED kill team before the battle, one friendly LEGION OF THE DAMNED SERGEANT operative and one other friendly LEGION OF THE DAMNED operative must be set up as normal. All other friendly LEGION OF THE DAMNED operatives must be set up in reserve: place them to one side instead of in the killzone.\n\nAs a STRATEGIC GAMBIT in the first, second and third turning points, place two of your Manifestation markers wholly within your manifestation range. Your manifestation range is a number of inches horizontally from your drop zone equal to twice the turning point number.\n\nIn the Firefight phase, friendly LEGION OF THE DAMNED operatives in reserve are activated as normal, but they cannot do so until there are no other friendly operatives in the killzone eligible to be activated. Whenever you activate such an operative in reserve, it materialises. To do so, set it up in the killzone in a location it can be placed as follows (it's no longer in reserve):\n- Wholly within your manifestation range and contesting one of your Manifestation markers, or wholly within your drop zone.\n- If it's set up outside your drop zone or within control range of an enemy operative, give it an Engage order; otherwise, give it an order of your choice.\n\nThe operative is treated as performing the Reposition action (spend the AP accordingly). Then, remove one of your Manifestation markers (it must be the one within that operative's control range, unless that operative was set up wholly within your drop zone), then continue its activation as normal.\n\nYou cannot set up more than two operatives per turning point as a result of this rule, and once you have done so expend all other friendly LEGION OF THE DAMNED operatives in reserve."
+    },
+    {
+      "abilityId": "IMP-LOTD-TA-PYRO",
+      "abilityName": "Pyromortis",
+      "description": "Each friendly LEGION OF THE DAMNED operative has a PYROMORTIS level. The level is equal to the turning point number (to a maximum of 4). Each friendly LEGION OF THE DAMNED operative has additional rules determined by their PYROMORTIS level. These are cumulative, so if a friendly operative has a PYROMORTIS level of 3, it has the additional rules for levels 1 and 2 as well. A friendly LEGION OF THE DAMNED operative's PYROMORTIS level cannot be higher than 4, and it cannot be increased by more than 1 higher than the turning point number.\n\n**PYROMORTIS level 1**  \nNone.\n\n**PYROMORTIS level 2**  \nThis operative's APL stat becomes 3 (any current and future changes are applied to this new stat).\n\nThis operative can counteract regardless of its order.\n\n**PYROMORTIS level 3**  \nDuring this operative's activation, it can perform either two Shoot actions or two Fight actions. If it's two Shoot actions, a bolt pistol or boltgun must be selected for at least one of them.\n\n**PYROMORTIS level 4**  \nAdd 1 to both Dmg stats of this operative's weapons.\n\nAt the end of each activation/counteraction, if this operative incapacitated one or more operatives, it takes a dematerialise test. To do so, roll one D3 for each enemy operative it incapacitated during that activation/counteraction. If any result is a 1, do the following in order:\n- PSYCHIC. Inflict D3 damage on each enemy operative visible to and within 2\" of this operative (roll separately for each).\n- Incapacitate this operative."
+    }
+  ],
+  "opTypes": [
+    {
+      "opTypeId": "IMP-LOTD-SGT",
+      "killteamId": "IMP-LOTD",
+      "seq": 1,
+      "opTypeName": "Legionnaire Sergeant",
+      "MOVE": "6\"",
+      "APL": 2,
+      "SAVE": "3+",
+      "WOUNDS": 13,
+      "keywords": "LEGION OF THE DAMNED, IMPERIUM, ADEPTUS ASTARTES, LEADER, SERGEANT",
+      "basesize": 32,
+      "weapons": [
+        {
+          "wepId": "IMP-LOTD-SGT-BP",
+          "opTypeId": "IMP-LOTD-SGT",
+          "seq": 1,
+          "wepName": "Bolt Pistol",
+          "profiles": [
+            {
+              "wepprofileId": "IMP-LOTD-SGT-BP-0",
+              "wepType": "R",
+              "wepId": "IMP-LOTD-SGT-BP",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "IMP-LOTD-SGT-PP",
+          "opTypeId": "IMP-LOTD-SGT",
+          "seq": 2,
+          "wepName": "Plasma Pistol",
+          "profiles": [
+            {
+              "wepprofileId": "IMP-LOTD-SGT-PP-0",
+              "wepType": "R",
+              "wepId": "IMP-LOTD-SGT-PP",
+              "seq": 0,
+              "profileName": "Standard",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "3/5",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 8
+                },
+                {
+                  "id": "WR-UNIV-PIERCING",
+                  "number": 1
+                }
+              ]
+            },
+            {
+              "wepprofileId": "IMP-LOTD-SGT-PP-1",
+              "wepType": "R",
+              "wepId": "IMP-LOTD-SGT-PP",
+              "seq": 1,
+              "profileName": "Supercharge",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "4/5",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 8
+                },
+                {
+                  "id": "WR-UNIV-HOT"
+                },
+                {
+                  "id": "WR-UNIV-LETHAL",
+                  "number": 5
+                },
+                {
+                  "id": "WR-UNIV-PIERCING",
+                  "number": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "IMP-LOTD-SGT-BB",
+          "opTypeId": "IMP-LOTD-SGT",
+          "seq": 3,
+          "wepName": "Blazing Blade",
+          "profiles": [
+            {
+              "wepprofileId": "IMP-LOTD-SGT-BB-0",
+              "wepType": "M",
+              "wepId": "IMP-LOTD-SGT-BB",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "5",
+              "HIT": "3+",
+              "DMG": "4/6",
+              "WR": [
+                {
+                  "id": "WR-UNIV-LETHAL",
+                  "number": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "IMP-LOTD-SGT-CS",
+          "opTypeId": "IMP-LOTD-SGT",
+          "seq": 4,
+          "wepName": "Chainsword",
+          "profiles": [
+            {
+              "wepprofileId": "IMP-LOTD-SGT-CS-0",
+              "wepType": "M",
+              "wepId": "IMP-LOTD-SGT-CS",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "5",
+              "HIT": "3+",
+              "DMG": "4/5",
+              "WR": []
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "abilityId": "IMP-LOTD-SGT-A-GOR",
+          "opTypeId": "IMP-LOTD-SGT",
+          "abilityName": "Grasp Of Reality",
+          "description": "Increase this operative's PYROMORTIS level by 1. Whenever this operative counteracts, you can change its order first."
+        },
+        {
+          "abilityId": "IMP-LOTD-SGT-A-IH",
+          "opTypeId": "IMP-LOTD-SGT",
+          "abilityName": "Iron Halo",
+          "description": "Once per battle, when an attack dice inflicts Normal Dmg on this operative, you can ignore that inflicted damage."
+        }
+      ]
+    },
+    {
+      "opTypeId": "IMP-LOTD-GNR",
+      "killteamId": "IMP-LOTD",
+      "seq": 2,
+      "opTypeName": "Legionnaire Gunner",
+      "MOVE": "6\"",
+      "APL": 2,
+      "SAVE": "3+",
+      "WOUNDS": 12,
+      "keywords": "LEGION OF THE DAMNED, IMPERIUM, ADEPTUS ASTARTES, GUNNER",
+      "basesize": 32,
+      "weapons": [
+        {
+          "wepId": "IMP-LOTD-GNR-BP",
+          "opTypeId": "IMP-LOTD-GNR",
+          "seq": 1,
+          "wepName": "Bolt Pistol",
+          "profiles": [
+            {
+              "wepprofileId": "IMP-LOTD-GNR-BP-0",
+              "wepType": "R",
+              "wepId": "IMP-LOTD-GNR-BP",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "IMP-LOTD-GNR-MG",
+          "opTypeId": "IMP-LOTD-GNR",
+          "seq": 2,
+          "wepName": "Meltagun",
+          "profiles": [
+            {
+              "wepprofileId": "IMP-LOTD-GNR-MG-0",
+              "wepType": "R",
+              "wepId": "IMP-LOTD-GNR-MG",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "6/3",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 6
+                },
+                {
+                  "id": "WR-UNIV-DEVASTATING",
+                  "number": 4
+                },
+                {
+                  "id": "WR-UNIV-PIERCING",
+                  "number": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "IMP-LOTD-GNR-PG",
+          "opTypeId": "IMP-LOTD-GNR",
+          "seq": 3,
+          "wepName": "Plasma Gun",
+          "profiles": [
+            {
+              "wepprofileId": "IMP-LOTD-GNR-PG-0",
+              "wepType": "R",
+              "wepId": "IMP-LOTD-GNR-PG",
+              "seq": 0,
+              "profileName": "Standard",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "4/6",
+              "WR": [
+                {
+                  "id": "WR-UNIV-PIERCING",
+                  "number": 1
+                }
+              ]
+            },
+            {
+              "wepprofileId": "IMP-LOTD-GNR-PG-1",
+              "wepType": "R",
+              "wepId": "IMP-LOTD-GNR-PG",
+              "seq": 1,
+              "profileName": "Supercharge",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "5/6",
+              "WR": [
+                {
+                  "id": "WR-UNIV-HOT"
+                },
+                {
+                  "id": "WR-UNIV-LETHAL",
+                  "number": 5
+                },
+                {
+                  "id": "WR-UNIV-PIERCING",
+                  "number": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "IMP-LOTD-GNR-SW",
+          "opTypeId": "IMP-LOTD-GNR",
+          "seq": 4,
+          "wepName": "Spectral Weapons",
+          "profiles": [
+            {
+              "wepprofileId": "IMP-LOTD-GNR-SW-0",
+              "wepType": "M",
+              "wepId": "IMP-LOTD-GNR-SW",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-BRUTAL"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "opTypeId": "IMP-LOTD-ANC",
+      "killteamId": "IMP-LOTD",
+      "seq": 3,
+      "opTypeName": "Legionnaire Ancient",
+      "MOVE": "6\"",
+      "APL": 2,
+      "SAVE": "3+",
+      "WOUNDS": 12,
+      "keywords": "LEGION OF THE DAMNED, IMPERIUM, ADEPTUS ASTARTES, ANCIENT",
+      "basesize": 32,
+      "weapons": [
+        {
+          "wepId": "IMP-LOTD-ANC-BG",
+          "opTypeId": "IMP-LOTD-ANC",
+          "seq": 1,
+          "wepName": "Boltgun",
+          "profiles": [
+            {
+              "wepprofileId": "IMP-LOTD-ANC-BG-0",
+              "wepType": "R",
+              "wepId": "IMP-LOTD-ANC-BG",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "3/4",
+              "WR": []
+            }
+          ]
+        },
+        {
+          "wepId": "IMP-LOTD-ANC-SW",
+          "opTypeId": "IMP-LOTD-ANC",
+          "seq": 2,
+          "wepName": "Spectral Weapons",
+          "profiles": [
+            {
+              "wepprofileId": "IMP-LOTD-ANC-SW-0",
+              "wepType": "M",
+              "wepId": "IMP-LOTD-ANC-SW",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-BRUTAL"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "abilityId": "IMP-LOTD-ANC-A-VM",
+          "opTypeId": "IMP-LOTD-ANC",
+          "abilityName": "Vexilla Mortis",
+          "description": "Once per turning point, when a friendly LEGION OF THE DAMNED operative visible to and within 6\" of this operative either is activated or materialises, you can use this rule. If you do, until the end of the turning point, increase that friendly operative's PYROMORTIS level by 1."
+        },
+        {
+          "abilityId": "IMP-LOTD-ANC-A-IB",
+          "opTypeId": "IMP-LOTD-ANC",
+          "abilityName": "Icon Bearer",
+          "description": "Whenever determining control of a marker, treat this operative's APL stat as 1 higher. Note this isn't a change to its APL stat, so any changes are cumulative with this."
+        }
+      ]
+    },
+    {
+      "opTypeId": "IMP-LOTD-INC",
+      "killteamId": "IMP-LOTD",
+      "seq": 4,
+      "opTypeName": "Legionnaire Incinerator",
+      "MOVE": "6\"",
+      "APL": 2,
+      "SAVE": "3+",
+      "WOUNDS": 12,
+      "keywords": "LEGION OF THE DAMNED, IMPERIUM, ADEPTUS ASTARTES, INCINERATOR",
+      "basesize": 32,
+      "weapons": [
+        {
+          "wepId": "IMP-LOTD-INC-BP",
+          "opTypeId": "IMP-LOTD-INC",
+          "seq": 1,
+          "wepName": "Bolt Pistol",
+          "profiles": [
+            {
+              "wepprofileId": "IMP-LOTD-INC-BP-0",
+              "wepType": "R",
+              "wepId": "IMP-LOTD-INC-BP",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "IMP-LOTD-INC-HF",
+          "opTypeId": "IMP-LOTD-INC",
+          "seq": 2,
+          "wepName": "Heavy Flamer",
+          "profiles": [
+            {
+              "wepprofileId": "IMP-LOTD-INC-HF-0",
+              "wepType": "R",
+              "wepId": "IMP-LOTD-INC-HF",
+              "seq": 0,
+              "profileName": "Standard",
+              "ATK": "5",
+              "HIT": "2+",
+              "DMG": "3/3",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 8
+                },
+                {
+                  "id": "WR-UNIV-HEAVY",
+                  "details": "Reposition"
+                },
+                {
+                  "id": "WR-UNIV-SATURATE"
+                },
+                {
+                  "id": "WR-UNIV-TORRENT",
+                  "number": 2
+                }
+              ]
+            },
+            {
+              "wepprofileId": "IMP-LOTD-INC-HF-1",
+              "wepType": "R",
+              "wepId": "IMP-LOTD-INC-HF",
+              "seq": 1,
+              "profileName": "Deluge",
+              "ATK": "4",
+              "HIT": "2+",
+              "DMG": "3/3",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 4
+                },
+                {
+                  "id": "WR-UNIV-HEAVY",
+                  "details": "Reposition"
+                },
+                {
+                  "id": "WR-UNIV-SATURATE"
+                },
+                {
+                  "id": "WR-UNIV-SEEK",
+                  "details": "Light"
+                },
+                {
+                  "id": "WR-UNIV-TORRENT",
+                  "number": 0
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "IMP-LOTD-INC-SW",
+          "opTypeId": "IMP-LOTD-INC",
+          "seq": 3,
+          "wepName": "Spectral Weapons",
+          "profiles": [
+            {
+              "wepprofileId": "IMP-LOTD-INC-SW-0",
+              "wepType": "M",
+              "wepId": "IMP-LOTD-INC-SW",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-BRUTAL"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "abilityId": "IMP-LOTD-INC-A-BV",
+          "opTypeId": "IMP-LOTD-INC",
+          "abilityName": "Burning Vanguard",
+          "description": "When this operative materialises, ignore the Heavy weapon rule of weapons on its datacard until the end of that activation."
+        },
+        {
+          "abilityId": "IMP-LOTD-INC-A-TOR0",
+          "opTypeId": "IMP-LOTD-INC",
+          "abilityName": "*Torrent 0\"",
+          "description": "Note that Torrent 0\" means you cannot select secondary targets, but this weapon still has the Torrent weapon rule for all other rules purposes, e.g. the Condensed Stronghold rule (see Killzone: Volkus, Kill Team Core Book)."
+        }
+      ]
+    },
+    {
+      "opTypeId": "IMP-LOTD-SPEC",
+      "killteamId": "IMP-LOTD",
+      "seq": 5,
+      "opTypeName": "Spectral Legionnaire",
+      "MOVE": "6\"",
+      "APL": 2,
+      "SAVE": "3+",
+      "WOUNDS": 12,
+      "keywords": "LEGION OF THE DAMNED, IMPERIUM, ADEPTUS ASTARTES, SPECTRAL",
+      "basesize": 32,
+      "weapons": [
+        {
+          "wepId": "IMP-LOTD-SPEC-BG",
+          "opTypeId": "IMP-LOTD-SPEC",
+          "seq": 1,
+          "wepName": "Boltgun",
+          "profiles": [
+            {
+              "wepprofileId": "IMP-LOTD-SPEC-BG-0",
+              "wepType": "R",
+              "wepId": "IMP-LOTD-SPEC-BG",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "3/4",
+              "WR": []
+            }
+          ]
+        },
+        {
+          "wepId": "IMP-LOTD-SPEC-SW",
+          "opTypeId": "IMP-LOTD-SPEC",
+          "seq": 2,
+          "wepName": "Spectral Weapons",
+          "profiles": [
+            {
+              "wepprofileId": "IMP-LOTD-SPEC-SW-0",
+              "wepType": "M",
+              "wepId": "IMP-LOTD-SPEC-SW",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-BRUTAL"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "abilityId": "IMP-LOTD-SPEC-A-FV",
+          "opTypeId": "IMP-LOTD-SPEC",
+          "abilityName": "Flaming Vengeance",
+          "description": "When this operative materialises, you can do one of the following:\n- This operative is treated as performing the Dash action instead of the Reposition action, taking precedence over the normal Arrive in Time of Need rules.\n- Increase this operative's PYROMORTIS level by 1 until the end of that activation."
+        }
+      ]
+    }
+  ]
+}

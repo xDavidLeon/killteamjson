@@ -1,0 +1,1306 @@
+{
+  "factionId": "ORK",
+  "killteamId": "ORK-NOBZ",
+  "version": "December '26",
+  "classified": true,
+  "season": "Armageddon",
+  "file": "https://assets.warhammer-community.com/eng_09-12_kill_team_team_rules_nobz_mob-vlroswi1qu-kypyw8wxyg.pdf",
+  "killteamName": "Nobz Mob",
+  "description": "Nobz Mobs are formed from the hardest, angriest and deadliest of a Warboss' Orks. Every member of such a gathering is a savage brute who has bludgeoned his way to control of his own mob, before being cobbled together with other equally formidable killers who have their own favoured methods of sowing destruction.",
+  "composition": "A NOBZ MOB kill team is composed of:\n\n- 1 NOBZ MOB KILLA BOSS operative with one option from each of the following:\n  - Kustom choppa or power klaw\n  - Kombi-rokkit or kustom shoota\n  - Or the following option:\n    - Kustom big shoota; gitstikka\n- 1 NOBZ MOB BOMB GROT operative\n- 1 NOBZ MOB GUN GROT operative\n- 1 NOBZ MOB KNIFE GROT operative\n- 4 NOBZ MOB operatives selected from the following list:\n  - BOSS NOB with one option from each of the following:\n    - Kustom choppa or power klaw\n    - Kombi-rokkit or kustom shoota\n  - DAKKA BOSS\n  - HACKA BOSS\n  - KLAW BOSS\n  - KLOBBER BOSS with one of the following options:\n    - Kombi-rokkit; gobsmakka\n    - Kustom shoota; gobsmakka\n  - SKORCHA BOSS\n\nOther than BOSS NOB operatives, your kill team can only include each operative on this list once.",
+  "archetypes": [
+    "Seek & Destroy",
+    "Security"
+  ],
+  "ploys": [
+    {
+      "ployId": "ORK-NOBZ-S-DDD",
+      "killteamId": "ORK-NOBZ",
+      "ployType": "S",
+      "seq": 1,
+      "ployName": "Dakka! Dakka! Dakka!",
+      "description": "Friendly NOBZ MOB operatives' ranged weapons have the Punishing weapon rule."
+    },
+    {
+      "ployId": "ORK-NOBZ-S-WAAAGH",
+      "killteamId": "ORK-NOBZ",
+      "ployType": "S",
+      "seq": 2,
+      "ployName": "Waaagh!",
+      "description": "Friendly NOBZ MOB operatives' melee weapons have the Balanced weapon rule."
+    },
+    {
+      "ployId": "ORK-NOBZ-S-GSI",
+      "killteamId": "ORK-NOBZ",
+      "ployType": "S",
+      "seq": 3,
+      "ployName": "Get Stuck In",
+      "description": "One friendly NOBZ MOB operative that has an Engage order (excluding GROT) can immediately perform one of the following free actions:\n- Fight.\n- Hack (HACKA BOSS only).\n- Klobber (KLOBBER BOSS only)."
+    },
+    {
+      "ployId": "ORK-NOBZ-S-OINB",
+      "killteamId": "ORK-NOBZ",
+      "ployType": "S",
+      "seq": 4,
+      "ployName": "Orks Is Never Beaten",
+      "description": "Whenever an operative is shooting a friendly NOBZ MOB operative (excluding GROT):\n- For each attack dice that's retained without rolling it during that sequence, you can retain one of your defence dice without rolling as the same kind of success (i.e. normal or critical). Include retained cover saves in this count, and you cannot retain more dice than you collected.\n- For each attack dice that's re-rolled during that sequence, you can re-roll one of your defence dice.\n- For each failed attack dice that's retained as a success during that sequence (e.g. as a result of the Punishing weapon rule), you can retain one of your fails as the same kind of success (i.e. normal or critical)."
+    },
+    {
+      "ployId": "ORK-NOBZ-T-UFAS",
+      "killteamId": "ORK-NOBZ",
+      "ployType": "T",
+      "seq": 5,
+      "ployName": "Up For A Scrap",
+      "description": "Use this firefight ploy at the end of an enemy operative's Fight or Shoot action in which damage was inflicted on a friendly NOBZ MOB operative (excluding GROT) without incapacitating it. If that friendly operative has an Engage order and is visible to and within 2\" of that enemy operative, inflict D3+1 damage on that enemy operative."
+    },
+    {
+      "ployId": "ORK-NOBZ-T-LG",
+      "killteamId": "ORK-NOBZ",
+      "ployType": "T",
+      "seq": 6,
+      "ployName": "Lucky Grot",
+      "description": "Use this firefight ploy after rolling your attack or defence dice for a friendly NOBZ MOB GROT operative, before you re-roll any of them. You can change one of those dice to match the result of another in that sequence (including your opponent's), then you must discard all of your fails (they cannot be re-rolled or retained as a success if they aren't, e.g. as a result of the Punishing weapon rule)."
+    },
+    {
+      "ployId": "ORK-NOBZ-T-DU",
+      "killteamId": "ORK-NOBZ",
+      "ployType": "T",
+      "seq": 7,
+      "ployName": "Duff Up",
+      "description": "Use this firefight ploy when a friendly NOBZ MOB operative (excluding GROT) is fighting, at the end of the Roll Attack Dice step. Players cannot block during that sequence."
+    },
+    {
+      "ployId": "ORK-NOBZ-T-EWG",
+      "killteamId": "ORK-NOBZ",
+      "ployType": "T",
+      "seq": 8,
+      "ployName": "'Ere We Go!",
+      "description": "Use this firefight ploy during a friendly NOBZ MOB operative's activation (excluding GROT), after it's performed the Charge action and incapacitated an enemy operative during the Fight action, and is no longer within control range of enemy operatives. That friendly operative can immediately perform a free Charge action using any remaining move distance it had from that first Charge action. That operative can perform two Charge actions during its activation to do so. The operative cannot have performed any other actions during this activation (but can do so after resolving the free Charge action)."
+    }
+  ],
+  "equipments": [
+    {
+      "eqId": "ORK-NOBZ-EQ-BP",
+      "killteamId": "ORK-NOBZ",
+      "seq": 1,
+      "eqName": "Bosspoles",
+      "description": "You can ignore any changes to the APL stat of friendly NOBZ MOB operatives and the Hit stat of their weapons cannot be worse than 5+. This excludes GROT operatives."
+    },
+    {
+      "eqId": "ORK-NOBZ-EQ-SS",
+      "killteamId": "ORK-NOBZ",
+      "seq": 2,
+      "eqName": "Skav Squig",
+      "description": "Whenever an enemy operative is activated while visible to and within 6\" of a friendly NOBZ MOB operative (excluding GROT), you can use this rule. If you do, roll one D6. If the result is higher than that enemy operative's APL stat, subtract 1 from its APL stat until the end of that activation and you cannot use this rule for the rest of the battle."
+    },
+    {
+      "eqId": "ORK-NOBZ-EQ-MS",
+      "killteamId": "ORK-NOBZ",
+      "seq": 3,
+      "eqName": "Mek Speshul",
+      "description": "Once per turning point, when a friendly NOBZ MOB operative performs the Shoot action and you select a shoota weapon (excluding kustom big shoota) or slugga, you can use this rule. If you do:\n- Until the end of that action, add 1 to both Dmg stats of that weapon.\n- For each attack dice you discard as a fail, inflict 1 damage on that operative at the end of that action.\n\nYou cannot use this rule when repeating a shooting sequence using the GUN GROT operative's Let Me Try Dat One! rule."
+    },
+    {
+      "eqId": "ORK-NOBZ-EQ-EA",
+      "killteamId": "ORK-NOBZ",
+      "seq": 4,
+      "eqName": "'Eavy Armour",
+      "description": "Subtract 1\" from the Move stat of friendly NOBZ MOB operatives and improve their Save stat by 1. This excludes GROT operatives."
+    }
+  ],
+  "teamAbilities": [
+    {
+      "abilityId": "ORK-NOBZ-TA-MMR",
+      "abilityName": "Might Makes Right",
+      "description": "Each friendly NOBZ MOB operative (excluding GROT) can perform two Fight actions during each of their activations.\n\nWhenever damage would be inflicted on a friendly NOBZ MOB operative (excluding GROT), or when you collect your attack or defence dice for it, you can do each of the following:\n- If it has a Conceal order, you can change it to Engage.\n- It can gain one of your Riled tokens (if it doesn't already have one).\n\nWhenever damage is inflicted on a friendly NOBZ MOB operative that has an Engage order (excluding from the Devastating weapon rule and Critical Dmg from an attack dice), you can remove its Riled token to ignore D6 of that damage.\n\nWhenever a friendly NOBZ MOB operative that has an Engage order is fighting or retaliating and you strike, you can remove its Riled token to inflict D3 additional damage.\n\nAn operative cannot gain Riled tokens and have them removed during the same action (or vice versa)."
+    },
+    {
+      "abilityId": "ORK-NOBZ-TA-AR",
+      "abilityName": "Ammo Runt",
+      "description": "Whenever a friendly NOBZ MOB GROT operative has a Conceal order and is in cover, it cannot be selected as a valid target, taking precedence over all other rules (e.g. Seek, Vantage terrain) except being within 2\".\n\nWhenever a friendly NOBZ MOB operative (excluding GROT) is visible to and within 3\" of a friendly NOBZ MOB GROT operative, that first friendly operative can perform two Shoot actions during each of its activations, but a shoota weapon must be selected for at least one of them.\n\nA shoota weapon is any ranged weapon (or weapon profile) that includes 'shoota' in its name, e.g. kustom shoota, kombi-rokkit (shoota), etc. Note that the kombi-rokkit (rokkit) profile is not a shoota weapon."
+    }
+  ],
+  "opTypes": [
+    {
+      "opTypeId": "ORK-NOBZ-KILLA",
+      "killteamId": "ORK-NOBZ",
+      "seq": 1,
+      "opTypeName": "Killa Boss",
+      "MOVE": "6\"",
+      "APL": 3,
+      "SAVE": "5+",
+      "WOUNDS": 16,
+      "keywords": "NOBZ MOB, ORK, LEADER, KILLA BOSS",
+      "basesize": 40,
+      "weapons": [
+        {
+          "wepId": "ORK-NOBZ-KILLA-KR",
+          "opTypeId": "ORK-NOBZ-KILLA",
+          "seq": 1,
+          "wepName": "Kombi-rokkit",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-KILLA-KR-0",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-KILLA-KR",
+              "seq": 0,
+              "profileName": "Rokkit",
+              "ATK": "6",
+              "HIT": "5+",
+              "DMG": "4/5",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 8
+                },
+                {
+                  "id": "WR-UNIV-BLAST",
+                  "number": 1
+                },
+                {
+                  "id": "WR-UNIV-LIMITED",
+                  "number": 1
+                }
+              ]
+            },
+            {
+              "wepprofileId": "ORK-NOBZ-KILLA-KR-1",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-KILLA-KR",
+              "seq": 1,
+              "profileName": "Shoota",
+              "ATK": "5",
+              "HIT": "5+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-BALANCED"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-KILLA-KBS",
+          "opTypeId": "ORK-NOBZ-KILLA",
+          "seq": 2,
+          "wepName": "Kustom Big Shoota",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-KILLA-KBS-0",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-KILLA-KBS",
+              "seq": 0,
+              "profileName": "Focused",
+              "ATK": "5",
+              "HIT": "4+",
+              "DMG": "4/5",
+              "WR": [
+                {
+                  "id": "WR-UNIV-CEASELESS"
+                }
+              ]
+            },
+            {
+              "wepprofileId": "ORK-NOBZ-KILLA-KBS-1",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-KILLA-KBS",
+              "seq": 1,
+              "profileName": "Sweeping",
+              "ATK": "4",
+              "HIT": "4+",
+              "DMG": "4/5",
+              "WR": [
+                {
+                  "id": "WR-UNIV-CEASELESS"
+                },
+                {
+                  "id": "WR-UNIV-TORRENT",
+                  "number": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-KILLA-KS",
+          "opTypeId": "ORK-NOBZ-KILLA",
+          "seq": 3,
+          "wepName": "Kustom Shoota",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-KILLA-KS-0",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-KILLA-KS",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "5",
+              "HIT": "5+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-CEASELESS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-KILLA-GS",
+          "opTypeId": "ORK-NOBZ-KILLA",
+          "seq": 4,
+          "wepName": "Gitstikka",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-KILLA-GS-0",
+              "wepType": "M",
+              "wepId": "ORK-NOBZ-KILLA-GS",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "4/5",
+              "WR": []
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-KILLA-KC",
+          "opTypeId": "ORK-NOBZ-KILLA",
+          "seq": 5,
+          "wepName": "Kustom Choppa",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-KILLA-KC-0",
+              "wepType": "M",
+              "wepId": "ORK-NOBZ-KILLA-KC",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "5",
+              "HIT": "3+",
+              "DMG": "4/5",
+              "WR": [
+                {
+                  "id": "WR-UNIV-LETHAL",
+                  "number": 5
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-KILLA-PK",
+          "opTypeId": "ORK-NOBZ-KILLA",
+          "seq": 6,
+          "wepName": "Power Klaw",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-KILLA-PK-0",
+              "wepType": "M",
+              "wepId": "ORK-NOBZ-KILLA-PK",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "5/7",
+              "WR": [
+                {
+                  "id": "WR-UNIV-BRUTAL"
+                },
+                {
+                  "id": "WR-UNIV-SHOCK"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "abilityId": "ORK-NOBZ-KILLA-A-SMA",
+          "opTypeId": "ORK-NOBZ-KILLA",
+          "abilityName": "Stop Mukkin' About!",
+          "description": "SUPPORT. STRATEGIC GAMBIT if this operative is in the killzone. Select one friendly NOBZ MOB operative (excluding GROT) visible to and within 6\" of this operative to gain one of your Riled tokens (if it doesn't already have one)."
+        },
+        {
+          "abilityId": "ORK-NOBZ-KILLA-A-GM",
+          "opTypeId": "ORK-NOBZ-KILLA",
+          "abilityName": "Green Menace",
+          "description": "Once per battle you can do one of the following:\n- When this operative is fighting, after resolving your first attack dice during that sequence, you can immediately resolve another (before your opponent). You cannot remove this operative's Riled token (if any) for either of those dice.\n- When this operative is shooting with a shoota weapon, after rolling your attack dice but before re-rolls, for each success you retain from your first roll, you can collect and roll one additional attack dice; your attack dice cannot be re-rolled or retained as a success if they aren't during that sequence (e.g. as a result of the Punishing weapon rule)."
+        }
+      ]
+    },
+    {
+      "opTypeId": "ORK-NOBZ-BOSS",
+      "killteamId": "ORK-NOBZ",
+      "seq": 2,
+      "opTypeName": "Boss Nob",
+      "MOVE": "6\"",
+      "APL": 3,
+      "SAVE": "5+",
+      "WOUNDS": 15,
+      "keywords": "NOBZ MOB, ORK, BOSS NOB",
+      "basesize": 40,
+      "weapons": [
+        {
+          "wepId": "ORK-NOBZ-BOSS-KR",
+          "opTypeId": "ORK-NOBZ-BOSS",
+          "seq": 1,
+          "wepName": "Kombi-rokkit",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-BOSS-KR-0",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-BOSS-KR",
+              "seq": 0,
+              "profileName": "Rokkit",
+              "ATK": "6",
+              "HIT": "5+",
+              "DMG": "4/5",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 8
+                },
+                {
+                  "id": "WR-UNIV-BLAST",
+                  "number": 1
+                },
+                {
+                  "id": "WR-UNIV-LIMITED",
+                  "number": 1
+                }
+              ]
+            },
+            {
+              "wepprofileId": "ORK-NOBZ-BOSS-KR-1",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-BOSS-KR",
+              "seq": 1,
+              "profileName": "Shoota",
+              "ATK": "5",
+              "HIT": "5+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-BALANCED"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-BOSS-KS",
+          "opTypeId": "ORK-NOBZ-BOSS",
+          "seq": 2,
+          "wepName": "Kustom Shoota",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-BOSS-KS-0",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-BOSS-KS",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "5",
+              "HIT": "5+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-CEASELESS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-BOSS-KC",
+          "opTypeId": "ORK-NOBZ-BOSS",
+          "seq": 3,
+          "wepName": "Kustom Choppa",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-BOSS-KC-0",
+              "wepType": "M",
+              "wepId": "ORK-NOBZ-BOSS-KC",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "5",
+              "HIT": "3+",
+              "DMG": "4/5",
+              "WR": []
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-BOSS-PK",
+          "opTypeId": "ORK-NOBZ-BOSS",
+          "seq": 4,
+          "wepName": "Power Klaw",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-BOSS-PK-0",
+              "wepType": "M",
+              "wepId": "ORK-NOBZ-BOSS-PK",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "5/7",
+              "WR": [
+                {
+                  "id": "WR-UNIV-BRUTAL"
+                },
+                {
+                  "id": "WR-UNIV-SHOCK"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "abilityId": "ORK-NOBZ-BOSS-A-KUS",
+          "opTypeId": "ORK-NOBZ-BOSS",
+          "abilityName": "Kustom",
+          "description": "At the end of the Select Operatives step, if one or more of these operatives are selected for deployment, select one of the following weapon rules for their kustom choppas (if any) to have for the battle: Brutal, Lethal 5+, Rending. Note that one selection is made for all friendly NOBZ MOB BOSS NOB operatives."
+        }
+      ]
+    },
+    {
+      "opTypeId": "ORK-NOBZ-DAKKA",
+      "killteamId": "ORK-NOBZ",
+      "seq": 3,
+      "opTypeName": "Dakka Boss",
+      "MOVE": "6\"",
+      "APL": 3,
+      "SAVE": "5+",
+      "WOUNDS": 15,
+      "keywords": "NOBZ MOB, ORK, DAKKA BOSS",
+      "basesize": 40,
+      "weapons": [
+        {
+          "wepId": "ORK-NOBZ-DAKKA-KSS",
+          "opTypeId": "ORK-NOBZ-DAKKA",
+          "seq": 1,
+          "wepName": "Kustom Shootas",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-DAKKA-KSS-0",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-DAKKA-KSS",
+              "seq": 0,
+              "profileName": "Focused",
+              "ATK": "5",
+              "HIT": "4+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RELENTLESS"
+                }
+              ]
+            },
+            {
+              "wepprofileId": "ORK-NOBZ-DAKKA-KSS-1",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-DAKKA-KSS",
+              "seq": 1,
+              "profileName": "Salvo",
+              "ATK": "5",
+              "HIT": "4+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-ORK-NOBZ-SALVO"
+                }
+              ]
+            },
+            {
+              "wepprofileId": "ORK-NOBZ-DAKKA-KSS-2",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-DAKKA-KSS",
+              "seq": 2,
+              "profileName": "Spray",
+              "ATK": "5",
+              "HIT": "5+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-HEAVY",
+                  "details": "Reposition"
+                },
+                {
+                  "id": "WR-ORK-NOBZ-SPRAY"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-DAKKA-FI",
+          "opTypeId": "ORK-NOBZ-DAKKA",
+          "seq": 2,
+          "wepName": "Fists",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-DAKKA-FI-0",
+              "wepType": "M",
+              "wepId": "ORK-NOBZ-DAKKA-FI",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "3/4",
+              "WR": []
+            }
+          ]
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "opTypeId": "ORK-NOBZ-HACKA",
+      "killteamId": "ORK-NOBZ",
+      "seq": 4,
+      "opTypeName": "Hacka Boss",
+      "MOVE": "6\"",
+      "APL": 3,
+      "SAVE": "5+",
+      "WOUNDS": 15,
+      "keywords": "NOBZ MOB, ORK, HACKA BOSS",
+      "basesize": 40,
+      "weapons": [
+        {
+          "wepId": "ORK-NOBZ-HACKA-SL",
+          "opTypeId": "ORK-NOBZ-HACKA",
+          "seq": 1,
+          "wepName": "Slugga",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-HACKA-SL-0",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-HACKA-SL",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "5+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-HACKA-UC",
+          "opTypeId": "ORK-NOBZ-HACKA",
+          "seq": 2,
+          "wepName": "'Uge Choppa",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-HACKA-UC-0",
+              "wepType": "M",
+              "wepId": "ORK-NOBZ-HACKA-UC",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "5",
+              "HIT": "4+",
+              "DMG": "6/7",
+              "WR": []
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "abilityId": "ORK-NOBZ-HACKA-A-AU",
+          "opTypeId": "ORK-NOBZ-HACKA",
+          "abilityName": "Armoured Up",
+          "description": "Whenever an enemy operative is shooting this operative, or this operative is fighting or retaliating, your opponent cannot retain attack dice results of less than 6 as critical successes (e.g. as a result of the Lethal, Rending or Severe weapon rules)."
+        }
+      ],
+      "actions": [
+        {
+          "id": "ORK-NOBZ-HACKA-ACT-HACK",
+          "type": "ability",
+          "seq": 0,
+          "AP": 1,
+          "name": "Hack",
+          "description": null,
+          "effects": [
+            "Inflict 2D3 damage on each other operative visible to and within 2\" of this operative in an order of your choice (roll separately for each)."
+          ],
+          "conditions": [
+            "For the purposes of action restrictions and performing two Fight actions in the Might Makes Right faction rule, this action is treated as a Fight action. This operative cannot perform this action while it has a Conceal order."
+          ]
+        }
+      ]
+    },
+    {
+      "opTypeId": "ORK-NOBZ-KLAW",
+      "killteamId": "ORK-NOBZ",
+      "seq": 5,
+      "opTypeName": "Klaw Boss",
+      "MOVE": "6\"",
+      "APL": 3,
+      "SAVE": "5+",
+      "WOUNDS": 15,
+      "keywords": "NOBZ MOB, ORK, KLAW BOSS",
+      "basesize": 40,
+      "weapons": [
+        {
+          "wepId": "ORK-NOBZ-KLAW-PKS",
+          "opTypeId": "ORK-NOBZ-KLAW",
+          "seq": 1,
+          "wepName": "Power Klaws",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-KLAW-PKS-0",
+              "wepType": "M",
+              "wepId": "ORK-NOBZ-KLAW-PKS",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "5/7",
+              "WR": [
+                {
+                  "id": "WR-UNIV-BRUTAL"
+                },
+                {
+                  "id": "WR-UNIV-CEASELESS"
+                },
+                {
+                  "id": "WR-UNIV-SHOCK"
+                },
+                {
+                  "id": "WR-ORK-NOBZ-SQUEEZE"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "abilityId": "ORK-NOBZ-KLAW-A-GE",
+          "opTypeId": "ORK-NOBZ-KLAW",
+          "abilityName": "Grab 'Em",
+          "description": "Whenever an enemy operative would perform the Fall Back action while within control range of this operative, you can use this rule. If you do, roll one D6, adding 1 to the result for each of the following that are true:\n- That enemy operative has a Wounds stat of 8 or less.\n- This operative has inflicted damage on that enemy operative during the battle with its power klaws.\n\nOn a 4+, that enemy operative cannot perform that action during that activation/counteraction (the AP spent on it isn't refunded)."
+        },
+        {
+          "abilityId": "ORK-NOBZ-KLAW-A-KH",
+          "opTypeId": "ORK-NOBZ-KLAW",
+          "abilityName": "Klaw Hands",
+          "description": "This operative cannot perform any actions other than Breach (Killzone: Tomb World), Charge, Dash, Fall Back, Fight, Operate Hatch and Reposition. It cannot use any weapons that aren't on its datacard."
+        }
+      ]
+    },
+    {
+      "opTypeId": "ORK-NOBZ-KLOB",
+      "killteamId": "ORK-NOBZ",
+      "seq": 6,
+      "opTypeName": "Klobber Boss",
+      "MOVE": "6\"",
+      "APL": 3,
+      "SAVE": "5+",
+      "WOUNDS": 15,
+      "keywords": "NOBZ MOB, ORK, KLOBBER BOSS",
+      "basesize": 40,
+      "weapons": [
+        {
+          "wepId": "ORK-NOBZ-KLOB-KR",
+          "opTypeId": "ORK-NOBZ-KLOB",
+          "seq": 1,
+          "wepName": "Kombi-rokkit",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-KLOB-KR-0",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-KLOB-KR",
+              "seq": 0,
+              "profileName": "Rokkit",
+              "ATK": "6",
+              "HIT": "5+",
+              "DMG": "4/5",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 8
+                },
+                {
+                  "id": "WR-UNIV-BLAST",
+                  "number": 1
+                },
+                {
+                  "id": "WR-UNIV-LIMITED",
+                  "number": 1
+                }
+              ]
+            },
+            {
+              "wepprofileId": "ORK-NOBZ-KLOB-KR-1",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-KLOB-KR",
+              "seq": 1,
+              "profileName": "Shoota",
+              "ATK": "5",
+              "HIT": "5+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-BALANCED"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-KLOB-KS",
+          "opTypeId": "ORK-NOBZ-KLOB",
+          "seq": 2,
+          "wepName": "Kustom Shoota",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-KLOB-KS-0",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-KLOB-KS",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "5",
+              "HIT": "5+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-CEASELESS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-KLOB-GOB",
+          "opTypeId": "ORK-NOBZ-KLOB",
+          "seq": 3,
+          "wepName": "Gobsmakka",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-KLOB-GOB-0",
+              "wepType": "M",
+              "wepId": "ORK-NOBZ-KLOB-GOB",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "5",
+              "HIT": "3+",
+              "DMG": "4/5",
+              "WR": [
+                {
+                  "id": "WR-UNIV-SHOCK"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "abilityId": "ORK-NOBZ-KLOB-A-AG",
+          "opTypeId": "ORK-NOBZ-KLOB",
+          "abilityName": "'Ard Git",
+          "description": "Whenever this operative is fighting or retaliating, Normal and Critical Dmg of 3 or more inflicts 1 less damage on it."
+        }
+      ],
+      "actions": [
+        {
+          "id": "ORK-NOBZ-KLOB-ACT-KLOBBER",
+          "type": "ability",
+          "seq": 0,
+          "AP": 1,
+          "name": "Klobber",
+          "description": null,
+          "effects": [
+            "Select one enemy operative within this operative's control range. Inflict D3 damage on it and, until the end of its next activation, subtract 1 from its APL stat and it's klobbered.",
+            "Whenever an enemy operative is klobbered, friendly operatives can move into and leave its control range, and having only klobbered enemy operatives within their control range doesn't prevent friendly operatives from performing the Charge, Dash and Reposition action."
+          ],
+          "conditions": [
+            "For the purposes of action restrictions and performing two Fight actions in the Might Makes Right faction rule, this action is treated as a Fight action. This operative cannot perform this action while it has a Conceal order."
+          ]
+        }
+      ]
+    },
+    {
+      "opTypeId": "ORK-NOBZ-SKOR",
+      "killteamId": "ORK-NOBZ",
+      "seq": 7,
+      "opTypeName": "Skorcha Boss",
+      "MOVE": "6\"",
+      "APL": 3,
+      "SAVE": "5+",
+      "WOUNDS": 15,
+      "keywords": "NOBZ MOB, ORK, SKORCHA BOSS",
+      "basesize": 40,
+      "weapons": [
+        {
+          "wepId": "ORK-NOBZ-SKOR-BS",
+          "opTypeId": "ORK-NOBZ-SKOR",
+          "seq": 1,
+          "wepName": "Big Skorcha",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-SKOR-BS-0",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-SKOR-BS",
+              "seq": 0,
+              "profileName": "Burn",
+              "ATK": "5",
+              "HIT": "3+",
+              "DMG": "3/3",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 6
+                },
+                {
+                  "id": "WR-UNIV-HEAVY",
+                  "details": "Dash"
+                },
+                {
+                  "id": "WR-UNIV-SATURATE"
+                },
+                {
+                  "id": "WR-UNIV-TORRENT",
+                  "number": 0
+                },
+                {
+                  "id": "WR-ORK-NOBZ-BURN"
+                }
+              ]
+            },
+            {
+              "wepprofileId": "ORK-NOBZ-SKOR-BS-1",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-SKOR-BS",
+              "seq": 1,
+              "profileName": "Focused",
+              "ATK": "5",
+              "HIT": "2+",
+              "DMG": "4/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 8
+                },
+                {
+                  "id": "WR-UNIV-HEAVY",
+                  "details": "Reposition"
+                },
+                {
+                  "id": "WR-UNIV-SATURATE"
+                },
+                {
+                  "id": "WR-UNIV-TORRENT",
+                  "number": 0
+                }
+              ]
+            },
+            {
+              "wepprofileId": "ORK-NOBZ-SKOR-BS-2",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-SKOR-BS",
+              "seq": 2,
+              "profileName": "Torrent",
+              "ATK": "5",
+              "HIT": "2+",
+              "DMG": "3/3",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 12
+                },
+                {
+                  "id": "WR-UNIV-HEAVY",
+                  "details": "Reposition"
+                },
+                {
+                  "id": "WR-UNIV-SATURATE"
+                },
+                {
+                  "id": "WR-UNIV-TORRENT",
+                  "number": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-SKOR-FT",
+          "opTypeId": "ORK-NOBZ-SKOR",
+          "seq": 2,
+          "wepName": "Fuel Tank",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-SKOR-FT-0",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-SKOR-FT",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "4/5",
+              "WR": [
+                {
+                  "id": "WR-UNIV-BLAST",
+                  "number": 2
+                },
+                {
+                  "id": "WR-UNIV-SATURATE"
+                },
+                {
+                  "id": "WR-ORK-NOBZ-KABOOM"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-SKOR-SL",
+          "opTypeId": "ORK-NOBZ-SKOR",
+          "seq": 3,
+          "wepName": "Slugga",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-SKOR-SL-0",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-SKOR-SL",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "5+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-SKOR-GS",
+          "opTypeId": "ORK-NOBZ-SKOR",
+          "seq": 4,
+          "wepName": "Gitstikka",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-SKOR-GS-0",
+              "wepType": "M",
+              "wepId": "ORK-NOBZ-SKOR-GS",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "3+",
+              "DMG": "4/5",
+              "WR": []
+            }
+          ]
+        }
+      ],
+      "abilities": []
+    },
+    {
+      "opTypeId": "ORK-NOBZ-BOMB",
+      "killteamId": "ORK-NOBZ",
+      "seq": 8,
+      "opTypeName": "Bomb Grot",
+      "MOVE": "6\"",
+      "APL": 2,
+      "SAVE": "5+",
+      "WOUNDS": 5,
+      "keywords": "NOBZ MOB, ORK, GROT, BOMB",
+      "basesize": 25,
+      "weapons": [
+        {
+          "wepId": "ORK-NOBZ-BOMB-BOB",
+          "opTypeId": "ORK-NOBZ-BOMB",
+          "seq": 1,
+          "wepName": "Bag Of Bombs",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-BOMB-BOB-0",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-BOMB-BOB",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "6",
+              "HIT": "4+",
+              "DMG": "4/5",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 2
+                },
+                {
+                  "id": "WR-UNIV-BLAST",
+                  "number": 2
+                },
+                {
+                  "id": "WR-UNIV-LIMITED",
+                  "number": 1
+                },
+                {
+                  "id": "WR-UNIV-SATURATE"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-BOMB-SL",
+          "opTypeId": "ORK-NOBZ-BOMB",
+          "seq": 2,
+          "wepName": "Slugga",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-BOMB-SL-0",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-BOMB-SL",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "4",
+              "HIT": "4+",
+              "DMG": "3/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 8
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-BOMB-FI",
+          "opTypeId": "ORK-NOBZ-BOMB",
+          "seq": 3,
+          "wepName": "Fists",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-BOMB-FI-0",
+              "wepType": "M",
+              "wepId": "ORK-NOBZ-BOMB-FI",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "3",
+              "HIT": "5+",
+              "DMG": "1/2",
+              "WR": []
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "abilityId": "ORK-NOBZ-BOMB-A-ES",
+          "opTypeId": "ORK-NOBZ-BOMB",
+          "abilityName": "Explody Sticks",
+          "description": "This operative can use frag and krak grenades (see universal equipment, and note that the Hit stat isn't improved by this rule, unlike the Grenadier and similar rules on other operatives). Doing so doesn't count towards any limited uses you have (i.e. if you also select those grenades from equipment for other operatives). If this operative performs the Shoot action and its bag of bombs ranged weapon is selected, it loses this rule for the rest of the battle."
+        },
+        {
+          "abilityId": "ORK-NOBZ-BOMB-A-BOOM",
+          "opTypeId": "ORK-NOBZ-BOMB",
+          "abilityName": "Boom!",
+          "description": "If this operative is incapacitated during a battle in which it hasn't used its bag of bombs, roll one D6, or two D6 if you wish. If any result is a 4+, this operative performs a free Shoot action with its bag of bombs before it's removed from the killzone (if necessary, change its order to do so). This operative can perform the Shoot action with this weapon while within control range of an enemy operative. Don't select a valid target for that action. Instead, this operative is always the primary target and cannot be in cover or obscured."
+        }
+      ]
+    },
+    {
+      "opTypeId": "ORK-NOBZ-GUN",
+      "killteamId": "ORK-NOBZ",
+      "seq": 9,
+      "opTypeName": "Gun Grot",
+      "MOVE": "6\"",
+      "APL": 2,
+      "SAVE": "5+",
+      "WOUNDS": 5,
+      "keywords": "NOBZ MOB, ORK, GROT, GUN",
+      "basesize": 25,
+      "weapons": [
+        {
+          "wepId": "ORK-NOBZ-GUN-KR",
+          "opTypeId": "ORK-NOBZ-GUN",
+          "seq": 1,
+          "wepName": "Kombi-rokkit",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-GUN-KR-0",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-GUN-KR",
+              "seq": 0,
+              "profileName": "Rokkit",
+              "ATK": "6",
+              "HIT": "4+",
+              "DMG": "4/5",
+              "WR": [
+                {
+                  "id": "WR-UNIV-RANGE",
+                  "number": 8
+                },
+                {
+                  "id": "WR-UNIV-BLAST",
+                  "number": 1
+                },
+                {
+                  "id": "WR-UNIV-LIMITED",
+                  "number": 1
+                }
+              ]
+            },
+            {
+              "wepprofileId": "ORK-NOBZ-GUN-KR-1",
+              "wepType": "R",
+              "wepId": "ORK-NOBZ-GUN-KR",
+              "seq": 1,
+              "profileName": "Shoota",
+              "ATK": "5",
+              "HIT": "4+",
+              "DMG": "3/4",
+              "WR": []
+            }
+          ]
+        },
+        {
+          "wepId": "ORK-NOBZ-GUN-FI",
+          "opTypeId": "ORK-NOBZ-GUN",
+          "seq": 2,
+          "wepName": "Fists",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-GUN-FI-0",
+              "wepType": "M",
+              "wepId": "ORK-NOBZ-GUN-FI",
+              "seq": 0,
+              "profileName": "",
+              "ATK": "3",
+              "HIT": "5+",
+              "DMG": "1/2",
+              "WR": []
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "abilityId": "ORK-NOBZ-GUN-A-ODM",
+          "opTypeId": "ORK-NOBZ-GUN",
+          "abilityName": "Oi! Dat's Mine!",
+          "description": "Whenever this operative performs a Shoot action while visible to and within 6\" of a friendly NOBZ MOB operative (excluding GROT), if you select a weapon from this operative's datacard to use, inflict 2D3 damage on this operative at the end of that action."
+        },
+        {
+          "abilityId": "ORK-NOBZ-GUN-A-LMT",
+          "opTypeId": "ORK-NOBZ-GUN",
+          "abilityName": "Let Me Try Dat One!",
+          "description": "Once per turning point, after a friendly NOBZ MOB operative (excluding GROT) visible to and within 3\" of this operative performs the Shoot action, but inflicts no damage on enemy operatives during that action, you can use this rule. If you do, repeat that shooting sequence with a kombi-rokkit (shoota) from the NOBZ MOB BOSS NOB operative's datacard (still apply any relevant rules, e.g. if the operative that's shooting is injured). Note that repeating the sequence is not an additional Shoot action."
+        }
+      ]
+    },
+    {
+      "opTypeId": "ORK-NOBZ-KNIFE",
+      "killteamId": "ORK-NOBZ",
+      "seq": 10,
+      "opTypeName": "Knife Grot",
+      "MOVE": "6\"",
+      "APL": 2,
+      "SAVE": "5+",
+      "WOUNDS": 5,
+      "keywords": "NOBZ MOB, ORK, GROT, KNIFE",
+      "basesize": 25,
+      "weapons": [
+        {
+          "wepId": "ORK-NOBZ-KNIFE-KN",
+          "opTypeId": "ORK-NOBZ-KNIFE",
+          "seq": 1,
+          "wepName": "Knife",
+          "profiles": [
+            {
+              "wepprofileId": "ORK-NOBZ-KNIFE-KN-0",
+              "wepType": "M",
+              "wepId": "ORK-NOBZ-KNIFE-KN",
+              "seq": 0,
+              "profileName": "Slash",
+              "ATK": "3",
+              "HIT": "5+",
+              "DMG": "1/4",
+              "WR": []
+            },
+            {
+              "wepprofileId": "ORK-NOBZ-KNIFE-KN-1",
+              "wepType": "M",
+              "wepId": "ORK-NOBZ-KNIFE-KN",
+              "seq": 1,
+              "profileName": "Stab",
+              "ATK": "1",
+              "HIT": "2+",
+              "DMG": "2/4",
+              "WR": [
+                {
+                  "id": "WR-UNIV-LETHAL",
+                  "number": 4
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "abilities": [
+        {
+          "abilityId": "ORK-NOBZ-KNIFE-A-SN",
+          "opTypeId": "ORK-NOBZ-KNIFE",
+          "abilityName": "Sneaky",
+          "description": "This operative can move through enemy operatives and move within control range of them. It can perform the Charge action while it has a Conceal order and during the Charge action can leave enemy operatives' control range. Note that it must still end the move following all requirements for that move."
+        },
+        {
+          "abilityId": "ORK-NOBZ-KNIFE-A-DF",
+          "opTypeId": "ORK-NOBZ-KNIFE",
+          "abilityName": "Devious Fighter",
+          "description": "Whenever this operative is fighting or retaliating, after you strike, you can use this rule (before the next dice is resolved, if any). If you do, end that sequence (any remaining attack dice are discarded) and immediately perform a free Dash or Fall Back action up to 3\" with this operative (then the Fight action ends). This operative can do so even if it's performed an action that prevents it from performing the Dash or Fall Back action."
+        }
+      ]
+    }
+  ],
+  "weapon_rules": [
+    {
+      "id": "WR-ORK-NOBZ-SALVO",
+      "name": "Salvo",
+      "team": "ORK-NOBZ",
+      "description": "Select up to two different valid targets that aren't within control range of friendly operatives. Shoot with this weapon against both of them in an order of your choice (roll each sequence separately)."
+    },
+    {
+      "id": "WR-ORK-NOBZ-SPRAY",
+      "name": "Spray",
+      "team": "ORK-NOBZ",
+      "description": "Select any number of different valid targets that aren't within control range of friendly operatives. Shoot with this weapon against all of them in an order of your choice (roll each sequence separately)."
+    },
+    {
+      "id": "WR-ORK-NOBZ-SQUEEZE",
+      "name": "Squeeze",
+      "team": "ORK-NOBZ",
+      "description": "At the end of the Resolve Attack Dice step, if neither operative in this sequence is incapacitated, you can use this rule. If you do, you and your opponent roll-off, except you roll a number of D6 equal to the number of times you struck with a critical success during this sequence, then select the highest single result. If you win, inflict damage on the enemy operative equal to the difference between the dice results (to a maximum of 6 damage in total per sequence); if it's a tie (i.e. don't re-roll ties) or you lose, there's no effect. Repeat this process until you've inflicted 6 damage in total, until you roll the same as your opponent or lower, or until the enemy operative is incapacitated (whichever comes first)."
+    },
+    {
+      "id": "WR-ORK-NOBZ-BURN",
+      "name": "Burn",
+      "team": "ORK-NOBZ",
+      "description": "Don't select a valid target. Instead, place a 40mm Burn marker wholly within 6\" of this operative, then shoot against each visible operative within its burn zone; they aren't in cover but can be obscured. Roll each sequence separately in order of closest operative to furthest. The burn zone is the Burn marker and the area between it and this operative. Torrent 0\" means you cannot select secondary targets outside of its burn zone, but this weapon still has the Torrent weapon rule for all other rules purposes, e.g. the Condensed Stronghold rule (see Killzone: Volkus, Kill Team Core Book)."
+    },
+    {
+      "id": "WR-ORK-NOBZ-KABOOM",
+      "name": "Kaboom!",
+      "team": "ORK-NOBZ",
+      "description": "This weapon cannot be selected as normal. Instead, if this operative is incapacitated, roll one D6, or two D6 if you wish. If any result is a 4+, this operative performs a free Shoot action with this weapon before it's removed from the killzone (if necessary, change its order to do so). This operative can perform the Shoot action with this weapon while within control range of an enemy operative. Don't select a valid target. Instead, this operative is always the primary target and cannot be in cover or obscured."
+    }
+  ]
+}
