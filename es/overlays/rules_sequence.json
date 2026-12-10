@@ -10,6 +10,7 @@
         "Desempate: El ganador decide quién tiene la iniciativa.",
         "El jugador con la iniciativa elige una zona de descenso. Su oponente usa la otra zona de descenso y recibe la carta de iniciativa Repite tu tirada de iniciativa (explicada en el paso 4)."
       ],
+      "summary": "Elegid comandos, montad la zona de aniquilación, la operación crítica y los objetivos, y desempatad por la iniciativa y las zonas de descenso.",
       "name": "Montar la Batalla"
     },
     "2": {
@@ -19,6 +20,7 @@
         "Cada jugador comienza con 2PM.",
         "Cada jugador elige en secreto una operación táctica de uno de los arquetipos de su comando (Infiltración, Reconocimiento, Seguridad o Buscar y destruir, según se especifiquen en las reglas de su comando)."
       ],
+      "summary": "Elegid en secreto los agentes, hasta cuatro opciones de equipo y una operación táctica. Cada jugador empieza con 2PM.",
       "name": "Elegir Agentes"
     },
     "3": {
@@ -26,6 +28,7 @@
         "Empezando por el jugador con la iniciativa, los jugadores se alternan para desplegar una pieza de equipo que se despliegue antes de la batalla (p. ej. escaleras). Nota: se hace pieza de equipo a pieza de equipo, no opción a opción.",
         "Empezando por el jugador con la iniciativa, los jugadores se alternan para desplegar un tercio (redondeado al alza) de su comando. Cuando un jugador despliega un agente, lo debe hacer completamente en su zona de descenso y le debe dar una orden de ocultarse."
       ],
+      "summary": "Alternaos para desplegar el equipo y luego un tercio del comando cada vez, con orden de ocultarse.",
       "name": "Desplegar Agentes"
     },
     "4": {
@@ -40,7 +43,22 @@
         "Durante la fase de Tiroteo, los jugadores se alternan para activar agentes amigos preparados, empezando por el jugador con la iniciativa. Siempre que se active un agente, primero elige su orden (Trabarse u Ocultarse). A continuación realiza acciones y, mientras lo hace, se le considera el agente activo. Cada acción cuesta PA, y no puedes gastar más PA durante la activación de un agente de los que marque su NPA. Salvo que se especifique lo contrario, un agente no puede realizar la misma acción más de una vez durante su activación. Cuando el agente termina de realizar acciones, queda usado (ficha de orden con el lado de usado arriba). Cuando todos los agentes están usados, termina el punto de inflexión.",
         "Cada jugador puede obtener un máximo de 6PV por cada operación."
       ],
-      "name": "Librar la batalla"
+      "summary": "Cuatro puntos de inflexión. Cada uno empieza con un desempate por la iniciativa, seguido de la fase de Estrategia y la fase de Tiroteo.",
+      "name": "Librar la batalla",
+      "sections": {
+        "initiative": {
+          "name": "Iniciativa"
+        },
+        "strategy": {
+          "name": "Puntos de inflexión y fase de Estrategia"
+        },
+        "firefight": {
+          "name": "Fase de Tiroteo"
+        },
+        "scoring": {
+          "name": "Puntuación"
+        }
+      }
     },
     "5": {
       "description": [
@@ -48,7 +66,19 @@
         "Al final de la batalla, todos los jugadores revelan sus operaciones primarias de manera simultánea. Obtienen PV adicionales igual a la mitad de lo que puntuaron con esa operación (redondeando al alza).",
         "El jugador con más PV es el ganador. Si hay empate, la batalla acaba en empate."
       ],
+      "summary": "Tras cuatro puntos de inflexión, revelad las operaciones primarias y sumad otra vez la mitad de sus PV. Gana quien tenga más PV.",
       "name": "Fin de la Batalla"
     }
+  },
+  "killOp": {
+    "name": "Operación de asesinato",
+    "description": [
+      "Empiezas sin grado de asesinato. A medida que los agentes enemigos quedan incapacitados, tu grado de asesinato sube hasta llegar a 5.",
+      "Cada vez que alcanzas un nuevo grado de asesinato, obtienes 1PV.",
+      "Al final de la batalla, si tu grado de asesinato es mayor que el de tu oponente, obtienes 1PV."
+    ],
+    "tableDescription": "Cuántos agentes enemigos deben quedar incapacitados para alcanzar cada grado de asesinato. Usa la fila del número inicial de agentes enemigos.",
+    "gradeLabel": "Grado de asesinato",
+    "rowLabel": "Agentes enemigos iniciales"
   }
 }

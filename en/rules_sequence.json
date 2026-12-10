@@ -5,6 +5,7 @@
         "id": 1,
         "icon": "⚡",
         "name": "Set up the Battle",
+        "summary": "Pick kill teams, set up the killzone, crit op and objectives, then roll off for initiative and drop zones.",
         "description": [
           "Each player selects a kill team for the battle.",
           "Determine the killzone and set up terrain features. Ensure terrain types are specified.",
@@ -17,6 +18,7 @@
         "id": 2,
         "icon": "♟",
         "name": "Select Operatives",
+        "summary": "Secretly pick operatives, up to four equipment options and a tac op. Each player starts with 2CP.",
         "description": [
           "Each player secretly selects their operatives for the battle, adhering to the selection requirements in their kill team's rules. They then reveal their selections simultaneously.",
           "Each player secretly selects up to four equipment options. Each option cannot be selected more than once per player. They then reveal their selections simultaneously.",
@@ -28,6 +30,7 @@
         "id": 3,
         "icon": "🔥",
         "name": "Set Up Operatives",
+        "summary": "Alternate setting up equipment, then one third of your kill team at a time, on Conceal orders.",
         "description": [
           "Each player alternates setting up an item of equipment that's set up before the battle (ladders, etc.), starting with the player with initiative. Note: it's item by item, not option by option.",
           "Each player alternates setting up one third of their kill team (rounding up), starting with the player with initiative. When a player sets up an operative, it must be wholly within their drop zone and must be given a Conceal order."
@@ -37,6 +40,7 @@
         "id": 4,
         "icon": "🕒",
         "name": "Play the battle",
+        "summary": "Four turning points. Each one starts with an initiative roll-off, then a Strategy phase and a Firefight phase.",
         "description": [
           "To determine initiative during each turning point (including the first), the players roll off (ties are not re-rolled). Starting with the player that lost the roll-off, each player alternates either using an initiative card to alter the result of their roll or passing, until they both pass in succession.",
           "If player(s) would use their kill team rules to affect the roll-off, they must do so before playing initiative cards, starting with the player that's losing the roll-off.",
@@ -48,18 +52,48 @@
           "During the Firefight phase, the players alternate activating ready friendly operatives, starting with the player who has initiative. Whenever an operative activates, first select its order (Engage or Conceal). It then performs actions, and is known as the active operative while doing so. Each action costs AP, and you cannot spend more AP during an operative’s activation than its APL. Unless otherwise specified, an operative cannot perform the same action more than once during its activation. When the operative has finished performing actions, it’s expended (order token expended side up). When all operatives are expended, the turning point ends.",
           "Each player can score a maximum of 6VP for each operation."
 
+        ],
+        "sections": [
+          { "id": "initiative", "name": "Initiative", "items": [0, 1, 2, 3] },
+          { "id": "strategy", "name": "Turning points and Strategy phase", "items": [4, 5, 6] },
+          { "id": "firefight", "name": "Firefight phase", "items": [7] },
+          { "id": "scoring", "name": "Scoring", "items": [8] }
         ]
       },
       {
         "id": 5,
         "icon": "🏆",
         "name": "End the Battle",
+        "summary": "After four turning points, reveal primary ops and score half their VP again. Most VP wins.",
         "description": [
           "The battle ends after four turning points have been completed. If a player has no operatives in the killzone but the battle has not ended, the other player completes the remaining turning points until the battle ends.",
           "At the end of the battle, all players simultaneously reveal their primary operations. They score additional VP equal to half what they scored for that operation (rounding up).",
           "The player with the most VP is the winner. If players are tied, the battle is a draw."
         ]
       }
-    ]
-  }
-  
+    ],
+    "killOp": {
+      "name": "Kill Op",
+      "description": [
+        "You start without a kill grade. As enemy operatives are incapacitated, your kill grade goes up until it reaches 5.",
+        "Whenever you move to a new kill grade, you score 1VP.",
+        "At the end of the battle, if your kill grade is higher than your opponent's, you score 1VP."
+      ],
+      "tableDescription": "How many enemy operatives must be incapacitated to reach each kill grade. Use the row for the starting number of enemy operatives.",
+      "gradeLabel": "Kill grade",
+      "rowLabel": "Starting enemy operatives",
+      "grades": [1, 2, 3, 4, 5],
+      "rows": [
+        { "operatives": 5, "kills": [1, 2, 3, 4, 5] },
+        { "operatives": 6, "kills": [1, 2, 3, 5, 6] },
+        { "operatives": 7, "kills": [1, 3, 4, 6, 7] },
+        { "operatives": 8, "kills": [2, 3, 5, 6, 8] },
+        { "operatives": 9, "kills": [2, 4, 5, 7, 9] },
+        { "operatives": 10, "kills": [2, 4, 6, 8, 10] },
+        { "operatives": 11, "kills": [2, 4, 7, 9, 11] },
+        { "operatives": 12, "kills": [2, 5, 7, 10, 12] },
+        { "operatives": 13, "kills": [3, 5, 8, 10, 13] },
+        { "operatives": 14, "kills": [3, 6, 8, 11, 14] }
+      ]
+    }
+}

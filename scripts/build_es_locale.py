@@ -508,7 +508,19 @@ def build_rules_sequence() -> dict:
             sid = int(sid_key) if isinstance(sid_key, str) else sid_key
             if sid not in steps_by_id:
                 raise KeyError(f"unknown step id {sid_key}")
+            patch = dict(patch)
+            sec_patch = patch.pop("sections", None)
             steps_by_id[sid].update(patch)
+            if sec_patch:
+                secs_by_id = {sec["id"]: sec for sec in steps_by_id[sid].get("sections", [])}
+                for sec_id, sec_p in sec_patch.items():
+                    if sec_id not in secs_by_id:
+                        raise KeyError(f"unknown section {sec_id} in step {sid_key}")
+                    secs_by_id[sec_id].update(sec_p)
+    if "killOp" in o:
+        if "killOp" not in out:
+            raise KeyError("killOp overlay without canonical killOp")
+        out["killOp"].update(o["killOp"])
     return out
 
 
@@ -523,11 +535,23 @@ def extract_rules_sequence(en_doc: dict, es_doc: dict) -> dict:
         if sid not in es_st:
             continue
         ss = es_st[sid]
-        p = diff_keys(s, ss, frozenset({"name", "description"}))
+        p = diff_keys(s, ss, frozenset({"name", "summary", "description"}))
+        es_secs = {sec["id"]: sec for sec in ss.get("sections", [])}
+        sec_p = {}
+        for sec in s.get("sections", []):
+            d = diff_keys(sec, es_secs.get(sec["id"], {}), frozenset({"name"}))
+            if d:
+                sec_p[sec["id"]] = d
+        if sec_p:
+            p["sections"] = sec_p
         if p:
             steps[str(sid)] = p
     if steps:
         o["steps"] = steps
+    if "killOp" in en_doc and "killOp" in es_doc:
+        k = diff_keys(en_doc["killOp"], es_doc["killOp"], frozenset({"name", "description", "tableDescription", "gradeLabel", "rowLabel"}))
+        if k:
+            o["killOp"] = k
     return o
 
 
@@ -684,11 +708,16 @@ def cmd_validate() -> None:
                 errs.append(f"rules_key overlay: unknown id {rid}")
     rs_path = OVER / "rules_sequence.json"
     if rs_path.is_file():
-        en_steps = {s["id"] for s in load_json(EN / "rules_sequence.json")["steps"]}
-        for sk in load_json(rs_path).get("steps", {}):
+        en_steps = {s["id"]: s for s in load_json(EN / "rules_sequence.json")["steps"]}
+        for sk, sp in load_json(rs_path).get("steps", {}).items():
             sid = int(sk) if str(sk).isdigit() else sk
             if sid not in en_steps:
                 errs.append(f"rules_sequence overlay: unknown step {sk}")
+                continue
+            en_secs = {sec["id"] for sec in en_steps[sid].get("sections", [])}
+            for sec_id in (sp.get("sections") or {}):
+                if sec_id not in en_secs:
+                    errs.append(f"rules_sequence overlay: unknown section {sec_id} in step {sk}")
     rt_path = OVER / "rules_terrain.json"
     if rt_path.is_file():
         en_ids = {e["id"] for e in load_json(EN / "rules_terrain.json")["rules_terrain"]}
