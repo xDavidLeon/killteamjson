@@ -318,8 +318,7 @@
                             "DMG": "4/6",
                             "WR": [
                                 {
-                                    "id": "WR-SHARED-SHIELD",
-                                    "name": "Shield"
+                                    "id": "WR-SHARED-SHIELD"
                                 }
                             ]
                         },

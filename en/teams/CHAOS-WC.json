@@ -1326,7 +1326,7 @@
               "DMG": "3/4",
               "WR": [
                 {
-                  "id": "WR-CHAOS-BLD-SHIELD"
+                  "id": "WR-CHAOS-WC-SHIELD"
                 }
               ]
             }
@@ -1377,6 +1377,12 @@
       "id": "WR-CHAOS-WC-MINDBURN",
       "name": "Mindburn",
       "description": " In the Resolve Attack Dice step, if you inflict damage with any critical successes, the operative this weapon is being used against gains one of your Mindburn tokens (if it does not already have one)\nuntil the end of its next activation, until it's incapacitated or until a friendly operative uses this weapon again (whichever comes first).\nWhenever an operative has one of your Mindburn tokens, worsen the Hit stat of its weapons by 1 (this is not cumulative with being injured).",
+      "team": "CHAOS-WC"
+    },
+    {
+      "id": "WR-CHAOS-WC-SHIELD",
+      "name": "Shield",
+      "description": "This operative has a 4+ Save stat, and whenever it's fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
       "team": "CHAOS-WC"
     }
   ]

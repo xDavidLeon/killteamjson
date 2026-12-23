@@ -466,7 +466,7 @@
                   "id": "WR-UNIV-SILENT"
                 },
                 {
-                  "id": "WR-IMP-DKK-DETONATE"
+                  "id": "WR-IMP-PHO-DETONATE"
                 }
               ]
             }
@@ -497,7 +497,7 @@
           "abilityId": "IMP-PHO-INFSAB-A-DET",
           "opTypeId": "IMP-PHO-INFSAB",
           "abilityName": "*Detonate",
-          "description": "Don't select a valid target. Instead, shoot against each operative within 2\" of your Explosives marker, unless Heavy terrain is wholly intervening between that operative and that marker.\nEach of those operatives cannot be in cover or obscured.\nRoll each sequence separately in an order of your choice.\nThis weapon cannot be selected if your Explosives marker is not in the killzone.\nAt the end of the action, remove your Explosives marker from the killzone."
+          "description": "Don't select a valid target. Instead, shoot against each operative within 2\" of your Explosives marker, unless Heavy terrain is wholly intervening between that operative and that marker.\nEach of those operatives cannot be in cover or obscured.\nRoll each sequence separately in an order of your choice.\nThis weapon cannot be selected if your Explosives marker is not in the killzone.\nAt the end of the action, remove your Explosives marker from the killzone.\nIn a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), this weapon has the Lethal 5+ weapon rule."
         },
         {
           "abilityId": "IMP-PHO-INFSAB-A-OS",
@@ -1282,6 +1282,12 @@
       "id": "WR-IMP-PHO-CUSTOM",
       "name": "Custom",
       "description": "At the end of the Select Operatives step, if this operative is selected for deployment, select up to two of the following weapon rules for this weapon to have for the battle:\n\n- Balanced\n- Lethal 5+\n- Piercing Crits 1\n- Rending\n- Saturate\n",
+      "team": "IMP-PHO"
+    },
+    {
+      "id": "WR-IMP-PHO-DETONATE",
+      "name": "Detonate",
+      "description": "Do not select a valid target. Instead, shoot against each operative within 2\" of your Explosives marker, unless Heavy terrain is wholly intervening between that operative and that marker.\nEach of those operatives cannot be in cover or obscured. Roll each sequence separately in an order of your choice.\nThis weapon cannot be selected if your Explosives marker isn't in the killzone. At the end of the action, remove your Explosives marker from the killzone.\nIn a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), this weapon has the Lethal 5+ weapon rule.",
       "team": "IMP-PHO"
     }
   ]

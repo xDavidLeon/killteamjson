@@ -271,7 +271,7 @@
                   "id": "WR-UNIV-SILENT"
                 },
                 {
-                  "id": "WR-CHAOS-PM-POISON"
+                  "id": "WR-TYR-RAV-POISON"
                 }
               ]
             }
@@ -301,7 +301,7 @@
                   "id": "WR-UNIV-SHOCK"
                 },
                 {
-                  "id": "WR-CHAOS-PM-POISON"
+                  "id": "WR-TYR-RAV-POISON"
                 }
               ]
             }
@@ -469,7 +469,7 @@
                   "number": 2
                 },
                 {
-                  "id": "WR-CHAOS-PM-POISON"
+                  "id": "WR-TYR-RAV-POISON"
                 }
               ]
             },
@@ -492,7 +492,7 @@
                   "number": 1
                 },
                 {
-                  "id": "WR-CHAOS-PM-POISON"
+                  "id": "WR-TYR-RAV-POISON"
                 }
               ]
             }
@@ -690,6 +690,12 @@
       "id": "WR-TYR-RAV-CRUSH",
       "name": "Crush",
       "description": "Whenever you strike, you and your opponent roll-off, adding 1 to your result if the operative this weapon is being used against has a Wounds stat of 9 or less. If you win, inflict additional damage on that operative equal to the difference between the dice results (to a maximum of 3 additional damage).",
+      "team": "TYR-RAV"
+    },
+    {
+      "id": "WR-TYR-RAV-POISON",
+      "name": "Poison",
+      "description": "In the Resolve Attack Dice step, if you inflict damage with any critical successes, the operative this weapon is being used against gains one of your Poison tokens (if it doesn't already have one). Whenever an operative that has one of your Poison tokens is activated, inflict D3 damage on it.",
       "team": "TYR-RAV"
     }
   ]

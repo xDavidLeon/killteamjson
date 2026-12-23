@@ -209,7 +209,7 @@
                   "number": 1
                 },
                 {
-                  "id": "WR-IMP-TEMPAQ-SALVO"
+                  "id": "WR-ORK-WK-SALVO"
                 }
               ]
             }
@@ -377,7 +377,7 @@
                   "number": 1
                 },
                 {
-                  "id": "WR-IMP-DKK-DETONATE"
+                  "id": "WR-ORK-WK-DETONATE"
                 }
               ]
             }
@@ -711,7 +711,7 @@
                   "number": 1
                 },
                 {
-                  "id": "WR-ORK-KOM-EXPLOSIVE"
+                  "id": "WR-ORK-WK-EXPLOSIVE"
                 }
               ]
             }
@@ -767,9 +767,27 @@
   ],
   "weapon_rules": [
     {
+      "id": "WR-ORK-WK-DETONATE",
+      "name": "Detonate",
+      "description": "The first time you would inflict damage on an enemy operative with this weapon profile during the battle, inflict D6+6 damage on that enemy operative and each other operative within its control range if it's a normal success, or 2D6+6 damage if it's a critical success (roll separately for each). Then the action ends and you gain 1 Wrecka point, plus 1 for each operative that was incapacitated during that action. Damage from this weapon rule cannot be ignored or reduced.",
+      "team": "ORK-WK"
+    },
+    {
+      "id": "WR-ORK-WK-EXPLOSIVE",
+      "name": "Explosive",
+      "description": "This operative can perform the Shoot action with this weapon while within control range of an enemy operative.\nDo not select a valid target. Instead, this operative is always the primary target and cannot be in cover or obscured.",
+      "team": "ORK-WK"
+    },
+    {
       "id": "WR-ORK-WK-PULSA",
       "name": "Pulsa",
       "description": "Do not select a valid target. Instead, place your Pulsa marker Visible to this operative, or on Vantage terrain of a terrain feature Visible to this operative.\nThat marker gains 1 Pulsa point, then roll attack dice: \nIt gains 1 additional Pulsa point for each success (to a maximum of 3 additional points). Separately inflict 1D3 damage on each operative wholly within x\" of that marker, where x is that marker's Pulsa points.\nThen the action ends.",
+      "team": "ORK-WK"
+    },
+    {
+      "id": "WR-ORK-WK-SALVO",
+      "name": "Salvo",
+      "description": "Select up to two different valid targets that aren't within control range of friendly operatives. Shoot with this weapon against both primary targets in an order of your choice, then against all remaining secondary targets in the same manner (roll each sequence separately). Each target (primary and secondary) cannot be shot more than once during the action.",
       "team": "ORK-WK"
     },
     {

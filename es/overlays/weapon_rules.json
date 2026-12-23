@@ -95,6 +95,14 @@
     "WR-SHARED-CONCEALED": {
       "description": "Este agente solo puede usar esta arma la primera vez que realiza una acción de Disparar durante la batalla.",
       "name": "Posición oculta"
+    },
+    "WR-SHARED-ANTI-PSYKER": {
+      "description": "Siempre que se use esta arma contra un agente que tenga la clave PSYKER, tiene la regla de armas Letal 5+.",
+      "name": "Anti-PSYKER"
+    },
+    "WR-SHARED-SHIELD": {
+      "description": "Siempre que este agente combata o contraataque con esta arma, cada uno de tus bloqueos puede asignarse para bloquear dos éxitos sin resolver (en lugar de uno).",
+      "name": "Escudo"
     }
   }
 }
