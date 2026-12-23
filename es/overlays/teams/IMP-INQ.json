@@ -525,7 +525,7 @@
       "abilities": {
         "IMP-INQ-INQ-DKK24-SAP-A-DET": {
           "abilityName": "*Detonar",
-          "description": "No elijas un objetivo válido. En su lugar, dispara contra cada agente a 2\" o menos de tu marcador de Mina, salvo que haya terreno Pesado totalmente interpuesto entre ese agente y ese marcador.\nNinguno de esos agentes puede estar en cobertura ni ofuscado. Tira cada secuencia por separado en el orden que elijas.\nEsta arma no puede elegirse si tu marcador de Mina no está en la zona de aniquilación. Al final de la acción, retira tu marcador de Mina de la zona de aniquilación."
+          "description": "No elijas un objetivo válido. En su lugar, dispara contra cada agente a 2\" o menos de tu marcador de Mina, salvo que haya terreno Pesado totalmente interpuesto entre ese agente y ese marcador.\nNinguno de esos agentes puede estar en cobertura ni ofuscado. Tira cada secuencia por separado en el orden que elijas.\nEsta arma no puede elegirse si tu marcador de Mina no está en la zona de aniquilación. Al final de la acción, retira tu marcador de Mina de la zona de aniquilación.\nEn una zona de aniquilación que use las reglas de combate en espacios cerrados (p. ej., Zona de aniquilación: Mundo Necrópolis), esta arma tiene la regla de armas Letal 5+."
         },
         "IMP-INQ-INQ-DKK24-SAP-A-ML": {
           "abilityName": "Minador",
