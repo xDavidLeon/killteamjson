@@ -1831,7 +1831,7 @@
                   "id": "WR-UNIV-SILENT"
                 },
                 {
-                  "id": "WR-IMP-DKK-DETONATE"
+                  "id": "WR-IMP-INQ-DKK24-DETONATE"
                 }
               ]
             }
@@ -3568,7 +3568,7 @@
                   "id": "WR-UNIV-SHOCK"
                 },
                 {
-                  "id": "WR-IMP-AES-REPRESS"
+                  "id": "WR-IMP-INQ-AES24-REPRESS"
                 }
               ]
             }
@@ -4056,7 +4056,7 @@
                   "id": "WR-UNIV-BRUTAL"
                 },
                 {
-                  "id": "WR-CHAOS-BLD-SHIELD"
+                  "id": "WR-SHARED-SHIELD"
                 }
               ]
             }
@@ -4755,7 +4755,7 @@
                   "id": "WR-UNIV-STUN"
                 },
                 {
-                  "id": "WR-IMP-DKK-DETONATE"
+                  "id": "WR-IMP-INQ-INB24-DETONATE"
                 }
               ]
             }
@@ -5528,6 +5528,26 @@
           ]
         }
       ]
+    }
+  ],
+  "weapon_rules": [
+    {
+      "id": "WR-IMP-INQ-AES24-REPRESS",
+      "name": "Repress",
+      "description": "Whenever this operative is using this weapon:\n\n- Each of your blocks can be allocated to block two unresolved successes (instead of one).\n- If this operative is retaliating, you resolve the first attack dice (i.e. defender instead of attacker).\n",
+      "team": "IMP-INQ"
+    },
+    {
+      "id": "WR-IMP-INQ-DKK24-DETONATE",
+      "name": "Detonate",
+      "description": "Do not select a valid target. Instead, shoot against each operative within 2\" of your Mine marker, unless Heavy terrain is wholly intervening between that operative and that marker.\nEach of those operatives cannot be in cover or obscured. Roll each sequence separately in an order of your choice.\nThis weapon cannot be selected if your Mine marker isn't in the killzone. At the end of the action, remove your Mine marker from the killzone.\nIn a killzone that uses the close quarters rules (e.g. Killzone: Tomb World), this weapon has the Lethal 5+ weapon rule.",
+      "team": "IMP-INQ"
+    },
+    {
+      "id": "WR-IMP-INQ-INB24-DETONATE",
+      "name": "Detonate",
+      "description": "Do not select a valid target. Instead, a friendly INQUISITORIAL AGENT GHEISTSKULL operative is always the primary target and cannot be in cover or obscured. If that operative isn't in the killzone, you cannot select this weapon.",
+      "team": "IMP-INQ"
     }
   ]
 }

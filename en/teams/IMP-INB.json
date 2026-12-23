@@ -559,7 +559,7 @@
                   "id": "WR-UNIV-BRUTAL"
                 },
                 {
-                  "id": "WR-CHAOS-BLD-SHIELD"
+                  "id": "WR-SHARED-SHIELD"
                 }
               ]
             }
@@ -1219,7 +1219,7 @@
                   "id": "WR-UNIV-STUN"
                 },
                 {
-                  "id": "WR-IMP-DKK-DETONATE"
+                  "id": "WR-IMP-INB-DETONATE"
                 }
               ]
             }
@@ -1305,6 +1305,14 @@
           ]
         }
       ]
+    }
+  ],
+  "weapon_rules": [
+    {
+      "id": "WR-IMP-INB-DETONATE",
+      "name": "Detonate",
+      "description": "Do not select a valid target. Instead, a friendly IMPERIAL NAVY BREACHER GHEISTSKULL operative is always the primary target and cannot be in cover or obscured. If that operative isn't in the killzone, you cannot select this weapon.",
+      "team": "IMP-INB"
     }
   ]
 }

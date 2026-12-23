@@ -764,7 +764,7 @@
                   "number": 8
                 },
                 {
-                  "id": "WR-IMP-TEMPAQ-SALVO"
+                  "id": "WR-TAU-FSKB-SALVO"
                 }
               ]
             }
@@ -1062,6 +1062,14 @@
           "description": "Once per turning point, during a friendly WARRIOR operative's activation, you can use the Meat, Piercing Shot or Toxin Shot rule (see faction equipment) for that operative. Doing so doesn't count for its once per turning point limit."
         }
       ]
+    }
+  ],
+  "weapon_rules": [
+    {
+      "id": "WR-TAU-FSKB-SALVO",
+      "name": "Salvo",
+      "description": "Select up to two different valid targets that aren't within control range of friendly operatives. Shoot with this weapon against both of them in an order of your choice (roll each sequence separately).",
+      "team": "TAU-FSKB"
     }
   ]
 }

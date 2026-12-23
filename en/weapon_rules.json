@@ -154,6 +154,25 @@
         "TYR-BBRO",
         "VOT-HKY"
       ]
+    },
+    {
+      "id": "WR-SHARED-ANTI-PSYKER",
+      "name": "Anti-PSYKER",
+      "description": "Whenever this weapon is being used against an operative that has the PSYKER keyword, it has the Lethal 5+ weapon rule.",
+      "team": [
+        "IMP-CI"
+      ]
+    },
+    {
+      "id": "WR-SHARED-SHIELD",
+      "name": "Shield",
+      "description": "Whenever this operative is fighting or retaliating with this weapon, each of your blocks can be allocated to block two unresolved successes (instead of one).",
+      "team": [
+        "IMP-CI",
+        "IMP-DW",
+        "IMP-INB",
+        "IMP-INQ"
+      ]
     }
   ]
 }

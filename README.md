@@ -57,7 +57,7 @@ Weapon profiles contain:
 - `HIT` - *string* - Hit roll requirement (e.g., "3+").
 - `DMG` - *string* - Damage stats in format "normal/critical" (e.g., "3/5").
 - `WR` - *array* - Array of weapon rule objects, each containing:
-  - `id` - *string* - Weapon rule identifier (references `weapon_rules.json`).
+  - `id` - *string* - Weapon rule identifier (defined in `weapon_rules.json` or in this team's own `weapon_rules`, never in another team's file).
   - `number` - *integer | undefined* - Optional numeric parameter for the rule (e.g., range, lethal threshold).
 
 ##### Abilities (`opTypes[].abilities`)

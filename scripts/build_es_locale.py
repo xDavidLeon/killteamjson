@@ -632,6 +632,33 @@ def validate_team_overlay_contents(en_team: dict, ov: dict, label: str) -> List[
     return errs
 
 
+def validate_weapon_rule_refs() -> List[str]:
+    """Every WR id must resolve from weapon_rules.json or the same team's weapon_rules.
+
+    Apps show the raw id otherwise: they do not look into other teams' files.
+    """
+    shared = {r["id"] for r in load_json(EN / "weapon_rules.json")["weapon_rules"]}
+    errs: List[str] = []
+
+    def walk(node: Any, known: set, label: str) -> None:
+        if isinstance(node, dict):
+            for rule in node.get("WR") or []:
+                rid = rule.get("id") if isinstance(rule, dict) else rule
+                if rid not in known:
+                    errs.append(f"{label}: undefined weapon rule {rid} in {node.get('wepprofileId')}")
+            for value in node.values():
+                walk(value, known, label)
+        elif isinstance(node, list):
+            for value in node:
+                walk(value, known, label)
+
+    for p in sorted((EN / "teams").glob("*.json")):
+        team = load_json(p)
+        walk(team, shared | {r["id"] for r in team.get("weapon_rules") or []}, p.name)
+    walk(load_json(EN / "universal_equipment.json"), shared, "universal_equipment.json")
+    return errs
+
+
 def cmd_validate() -> None:
     """Referential checks + optional JSON Schema (pip install jsonschema)."""
     errs: List[str] = []
@@ -650,6 +677,7 @@ def cmd_validate() -> None:
         en = load_json(EN / "teams" / p.name)
         ov = load_json(p)
         errs.extend(validate_team_overlay_contents(en, ov, p.name))
+    errs.extend(validate_weapon_rule_refs())
     wr_path = OVER / "weapon_rules.json"
     if wr_path.is_file():
         en_ids = {w["id"] for w in load_json(EN / "weapon_rules.json")["weapon_rules"]}
